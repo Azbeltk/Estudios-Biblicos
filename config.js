@@ -4,7 +4,7 @@
 window.CONFIG = {
   // URL del Web App de Google Apps Script (ver README → "Recibir las respuestas").
   // Mientras esté vacío, las respuestas solo se guardan en el dispositivo del alumno.
-  endpoint: "",
+  endpoint: "https://script.google.com/macros/s/AKfycbw9uUx5m1NCGuptu3QiaFJexS3l7kXRSssXpNTFbvxv90pYBKiGxDpnnFs5Hveza8zXMw/exec",
 
   titulo: "Estudiemos la Biblia",
   subtitulo: "Iglesia Adventista del Séptimo Día",
