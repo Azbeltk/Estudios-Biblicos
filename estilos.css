@@ -237,3 +237,47 @@ dialog::backdrop{background:rgba(10,25,45,.55)}
   .steps button{padding:8px 10px}
   .navbtns .btn{flex:1}
 }
+
+/* ===== Componentes para los nuevos cursos ===== */
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.cover-arte{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.cover-arte img{display:block;width:100%;max-height:360px;object-fit:contain;background:#fff}
+.cover-arte .in{padding:16px 18px;border-top:1px solid var(--line);background:var(--paper)}
+.cover-arte .est,.cover .est{display:inline-block;background:var(--gold);color:#2a1d00;font-weight:800;border-radius:8px;padding:2px 10px;font-size:.85em;margin-bottom:8px}
+.cover-arte h1{font-size:clamp(1.6em,5vw,2.2em);margin:0 0 .2em;color:var(--navy)}
+.cover-arte p{margin:0;color:var(--muted);font-size:.9em}
+.intro{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:12px 16px;margin:16px 0;font-family:Lora,serif;font-size:1.04em;line-height:1.65}
+.intro p{margin:.5em 0}
+.nota{background:var(--sky-l);border:1px solid #c9def2;border-radius:12px;padding:12px 14px;margin:12px 0;line-height:1.55}
+.hint{font-size:.85em;color:var(--muted);margin:10px 0 4px}
+.opt .dot.sq{border-radius:5px}
+.opt.multi.sel .dot.sq{background:var(--navy);border-color:var(--navy);box-shadow:inset 0 0 0 3px #fff}
+.subs{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.sub .sl{font-weight:600;font-size:.95em;margin-bottom:4px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.blank{margin-top:10px}
+.blank .bt,.fills .fl{font-family:Lora,serif;font-size:1.05em;line-height:2.1;background:#fffaf0;border:1px dashed #dcc9a0;border-radius:10px;padding:10px 14px}
+.fills{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+input.gap{display:inline-block;width:6.5em!important;max-width:100%;padding:2px 8px;margin:0 3px;border-width:0 0 2px;border-radius:6px 6px 0 0;background:#fff;font:inherit;font-family:Inter,sans-serif;font-size:.92em}
+details.exp{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px}
+details.exp summary{cursor:pointer;font-weight:700;color:#7a5200}
+details.exp p{margin:.6em 0;line-height:1.6}
+.vf{display:flex;flex-direction:column;margin-top:10px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.vf .it{display:flex;align-items:center;gap:12px;padding:10px 12px;border-top:1px solid var(--line);flex-wrap:wrap;background:#fff}
+.vf .it:first-child{border-top:none}
+.vf .it .tx{flex:1;min-width:200px}
+.match{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.mrow{display:grid;grid-template-columns:1fr minmax(160px,40%);gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin:10px 0}
+.gallery img{display:block;width:100%;border:1px solid var(--line);border-radius:10px;background:#fff}
+.gallery figure{margin:0}
+.gallery figcaption{display:flex;gap:6px;justify-content:center;margin-top:6px;flex-wrap:wrap}
+.btn.small{min-height:36px;padding:6px 12px;font-size:.85em}
+.libro-btn{display:flex;margin:14px 0;width:100%}
+a.pg{font-weight:600;white-space:nowrap}
+.pag{font-weight:500;color:var(--muted);font-size:.85em}
+.lessons img.arte{object-fit:contain;background:#fff;border:1px solid var(--line)}
+details.recursos{margin:10px 0 30px}
+details.recursos summary{list-style:none;cursor:pointer}
+details.recursos summary h2{margin:0;padding:12px 16px;background:var(--navy);color:#fff;font-size:1.15em}
+details.recursos summary h2::after{content:" ▾";font-size:.8em}
+@media (max-width:560px){ .mrow{grid-template-columns:1fr} }

@@ -1,6 +1,16 @@
 # Estudiemos la Biblia
 
-Sitio de estudios bíblicos por temas (Primeros pasos, Profecía, Familia, Esperanza). Cada lección se responde en línea y las respuestas llegan a una Hoja de Google.
+Sitio de estudios bíblicos por temas. Cada lección se responde en línea y las respuestas llegan a una Hoja de Google.
+
+| Tema | Curso | Lecciones |
+|---|---|---|
+| Primeros pasos | La Fe de Jesús | 20 |
+| Primeros pasos | Yo Creo (niños) | 13 + hojas de actividades |
+| Profecía | Apocalipsis: Revelaciones de esperanza | 21 + recursos adicionales |
+| Familia | Adoración en Familia (traducido del portugués) | 12 |
+| Familia | Emociones | 5 |
+| Esperanza | Vive conociendo a Jesús (jóvenes) | 14 + juegos para imprimir |
+| Esperanza | La Gran Esperanza (guía + libro en PDF) | 11 |
 
 ## Estructura
 
@@ -9,9 +19,10 @@ index.html            ← página principal
 estilos.css / app.js  ← diseño y funcionamiento
 config.js             ← CONFIGURACIÓN (endpoint, títulos, WhatsApp del instructor)
 data/cursos.js        ← catálogo de cursos por tema
-data/la-fe-de-jesus.js← las 20 lecciones de "La Fe de Jesús"
-data/biblia.js        ← textos bíblicos citados (Reina-Valera 1909)
-img/                  ← portadas, esquemas "Ampliando conceptos" y logo
+data/<curso>.js       ← las lecciones de cada curso
+data/biblia.js        ← textos bíblicos citados en todos los cursos (Reina-Valera 1909)
+img/                  ← portadas, esquemas, hojas de actividades y logo
+libros/               ← libro "La gran esperanza" (PDF que se abre por capítulo)
 apps-script/Code.gs   ← receptor de respuestas para Google Sheets
 ```
 
@@ -45,9 +56,14 @@ Si cambia el código del script, vuelva a implementar con **Nueva versión**.
 - Al enviar, si no hay internet, queda en cola y se envía automáticamente después.
 - Botón **Descargar / imprimir PDF** con todas sus respuestas (reemplaza el “enviar PDF” de la versión impresa).
 
-## 4. Agregar los otros cursos
+## 4. Notas sobre los cursos
 
-Los cursos “Yo Creo”, “Apocalipsis”, “Adoración en Familia”, “Emociones”, “Vive Conociendo a Jesús” y “La Gran Esperanza” aparecen como *Próximamente*. Cuando tenga sus lecciones, se generan con el mismo formato que `data/la-fe-de-jesus.js`, se cargan en `index.html` y se marca `disponible: true` en `data/cursos.js`.
+- **Adoración en Familia:** la guía original está en portugués; se tradujo al español. Las citas de Elena G. de White son traducción propia (no la edición oficial en español) y las páginas indicadas corresponden al libro *Bênçãos sem medida*.
+- **La Gran Esperanza:** cada lección tiene un botón para leer el capítulo en `libros/la-gran-esperanza.pdf`, y las menciones de páginas abren el libro en esa página.
+- **Yo Creo / Vive conociendo a Jesús:** sopas de letras, crucigramas y dibujos están como hojas para abrir o imprimir (paso “Actividades”).
+- **Apocalipsis:** cada pregunta tiene su comentario en “Ver comentario”; los cuadros del final del libro están en “Recursos adicionales” en la página del curso.
+- Se corrigieron algunas citas con errores en los originales (por ejemplo Lucas 33:19 → Lucas 22:19, “Deu 6:18” → Deuteronomio 8:18, y capítulos de Apocalipsis mal escritos).
+- Para agregar un curso nuevo: cree `data/<curso>.js` con el mismo formato, cárguelo en `index.html` y agréguelo a `data/cursos.js`.
 
 ## Notas
 
