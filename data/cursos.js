@@ -5,7 +5,7 @@ window.CATALOGO = [
     cursos: [
       { id: "la-fe-de-jesus", titulo: "La Fe de Jesús", imagen: "img/la-fe-de-jesus/curso.jpg",
         desc: "Veinte estudios para descubrir lo que la Biblia enseña sobre Dios, la salvación y la vida cristiana." },
-      { id: "esta-escrito", titulo: "Está Escrito", imagen: "img/esta-escrito/curso.jpg",
+      { id: "esta-escrito", titulo: "Escrito Está", imagen: "img/esta-escrito/curso.jpg",
         desc: "24 lecciones: cada pregunta se responde con la Biblia, con conclusión, decisión personal y estudio adicional." },
       { id: "restaurador-de-la-vida", titulo: "Jesús, Restaurador de la Vida", imagen: "img/restaurador-de-la-vida/curso.jpg",
         desc: "20 estudios que muestran cómo Jesús restaura cada área de la vida: la Biblia, la oración, la salvación, el sábado y más." }
