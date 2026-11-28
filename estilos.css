@@ -292,3 +292,6 @@ details.recursos summary h2::after{content:" ▾";font-size:.8em}
 .pg-refs .lbl{margin:0 0 8px}
 .pg-hint{margin-bottom:18px}
 .pagina .q input[data-a]{width:100%}
+
+/* modo revisión (?revisar) */
+.rev-id{display:inline-block;margin:10px 0 2px;padding:1px 8px;border-radius:6px;background:#ffe9a8;color:#6b4e00;font:700 .72rem Inter,system-ui,sans-serif;letter-spacing:.04em}

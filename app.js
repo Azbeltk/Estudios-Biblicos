@@ -165,6 +165,7 @@ function vistaCurso(cid) {
 /* ---------- Vista: lección ---------- */
 function pasosDe(L) {
   const p = [["portada", "Portada"], ["estudio", "Estudio"]];
+  (L.extras || []).forEach((x, i) => p.push(["x" + i, x.paso || x.titulo]));
   if (L.comp) p.push(["comp", "Complemento"]);
   if (L.actividades && L.actividades.length) p.push(["act", L.actividadesTitulo === "Páginas originales" ? "Páginas" : "Actividades"]);
   p.push(["enviar", "Enviar"]);
@@ -187,6 +188,7 @@ function vistaLeccion(cid, n, paso) {
   if (tipo === "portada") body = portada(L, cu, cid);
   if (tipo === "estudio") body = (L.libro ? libroBtn(L) : "") + estudio(L, R.ans);
   if (tipo === "comp") body = complemento(L, R.ans);
+  if (/^x\d+$/.test(tipo)) body = extraHTML(L.extras[+tipo.slice(1)], R.ans, tipo + "_");
   if (tipo === "act") body = actividades(L, R.ans);
   if (tipo === "enviar") body = enviar(L, cu, R, cid);
   const navb = `<div class="navbtns">
@@ -211,7 +213,7 @@ function portada(L, cu, cid) {
     ? `<div class="cover-arte"><img src="${img}" alt=""><div class="in"><span class="est">LECCIÓN ${pad(L.n)}</span><h1>${esc(L.titulo)}</h1><p>${esc(L.subtitulo || "")}</p></div></div>`
     : `<div class="cover" style="background-image:url('${img}')"><div class="in"><span class="est">ESTUDIO ${pad(L.n)}</span><h1>${esc(L.titulo)}</h1><p>${esc(L.subtitulo || "")}</p></div></div>`;
   const intro = (L.intro || []).length ? `<div class="intro" data-vh>${L.intro.map(p => `<p>${rich(p)}</p>`).join("")}</div>` : "";
-  const extras = [L.comp ? "<li><b>Complemento:</b> profundice el tema, medite un pasaje cada día y comparta su fe.</li>" : "",
+  const extras = [(L.extras || []).map(x => `<li><b>${esc(x.paso || x.titulo)}:</b> ${esc(x.desc || "continúe con esta sección después del estudio.")}</li>`).join(""), L.comp ? "<li><b>Complemento:</b> profundice el tema, medite un pasaje cada día y comparta su fe.</li>" : "",
     (L.actividades || []).length ? (L.actividadesTitulo === "Páginas originales" ? "<li><b>Páginas:</b> el folleto original, con sus dibujos y actividades, para ver o imprimir.</li>" : "<li><b>Actividades:</b> juegos y desafíos para imprimir o completar en papel.</li>") : ""].join("");
   return cover + (L.libro ? libroBtn(L) : "") + intro + `<div class="howto"><b>Cómo realizar este estudio</b><ol>
       <li><b>Estudio:</b> ${L.paginas ? "lea cada página de la lección (toque la imagen para ampliarla); debajo están las citas bíblicas —tóquelas para ver el texto— y los espacios para responder." : "lea cada texto bíblico (aparece debajo de cada pregunta o al tocar la cita) y responda."}</li>${extras}
@@ -249,17 +251,32 @@ function paginas(L, A) {
     </section>`;
   }).join("");
 }
+const REV = /[?&]revisar\b/.test(location.search);   // modo revisión: muestra el n.º de bloque
 function estudio(L, A) {
   if (L.paginas) return paginas(L, A);
+  return itemsHTML(L.items, A, "") + cierre(L, A);
+}
+/* Pasos adicionales (Estudio adicional, Cuestionario…): mismos bloques, claves con prefijo */
+function extraHTML(X, A, px) {
+  return `<div class="block"><h2>${esc(X.titulo)}</h2><div class="in">${X.intro ? `<p class="txt">${rich(X.intro)}</p>` : ""}${itemsHTML(X.items, A, px)}</div></div>`;
+}
+function itemsHTML(items, A, px) {
   let h = "";
-  L.items.forEach((it, idx) => {
-    const ik = "i" + idx;
+  items.forEach((it, idx) => {
+    const ik = px + "i" + idx;
+    if (REV) h += `<div class="rev-id">Bloque ${px ? px.toUpperCase().replace(/_$/, "") + "·" : ""}${idx + 1}</div>`;
     if (it.t === "sec") h += `<div class="sec">${esc(it.x)}</div>`;
     else if (it.t === "lbl") h += `<div class="lbl">${esc(it.x)}</div>`;
     else if (it.t === "txt") h += `<div class="txt" data-vh>${rich(it.x)}</div>`;
     else if (it.t === "quote") h += `<div class="txt quote" data-vh>${rich(it.x)}</div>`;
     else if (it.t === "nota") h += `<div class="nota" data-vh>${rich(it.x)}</div>`;
-    else if (it.t === "open") { const k = "o" + idx; h += `<div class="open"><div data-vh><p>${rich(it.x)}</p></div>${ta(k, A[k])}</div>`; }
+    else if (it.t === "dias") {
+      h += `<div class="list" data-vh>${it.x ? `<h4>${esc(it.x)}</h4>` : ""}${it.q ? `<p class="txt"><i>${rich(it.q)}</i></p>` : ""}</div>` + it.li.map((d, i) => {
+        const kk = `${ik}_${i + 1}`;
+        return `<div class="day"><div data-vh><div class="dh"><span class="dn">${esc((it.etiquetas || [])[i] || "Día " + (i + 1))}</span>${chip(d)}</div></div>${ta(kk, A[kk], it.ph || "¿Qué dice Dios en el texto? ¿Cuál es mi respuesta?")}</div>`;
+      }).join("");
+    }
+    else if (it.t === "open") { const k = px + "o" + idx; h += `<div class="open"><div data-vh><p>${rich(it.x)}</p></div>${ta(k, A[k])}</div>`; }
     else if (it.t === "q") {
       const k = it.k || ("q" + it.n), v = A[k] || "";
       const done = v || (it.sub && it.sub.some((_, i) => A[`${k}_${i + 1}`])) || (it.blank && Object.keys(A).some(x => x.startsWith(k + "_b")));
@@ -312,6 +329,10 @@ function estudio(L, A) {
     else if (it.t === "timeline") h += `<div class="txt">${esc(it.x)}:</div><div class="timeline">${it.steps.map(s => `<div class="st">${esc(s)}</div>`).join("")}</div><div class="timeline-cap">${esc(it.cap)}</div>`;
     else if (it.t === "list") h += `<div class="list" data-vh><h4>${esc(it.x)}</h4><ul>${it.li.map(x => `<li>${rich(x)}</li>`).join("")}</ul></div>`;
   });
+  return h;
+}
+function cierre(L, A) {
+  let h = "";
   if (L.sug && L.sug.length) h += `<div class="sug"><h3>${esc(L.sugTitulo)}</h3>${L.sug.map((s, i) => {
     const v = A["s" + i] || "";
     return `<div class="it"><div class="tx" data-vh>${rich(s)}</div><div class="yn"><button type="button" class="si ${v === "Sí" ? "on" : ""}" data-a="s${i}" data-v="Sí">SÍ</button><button type="button" class="no ${v === "No" ? "on" : ""}" data-a="s${i}" data-v="No">NO</button></div></div>`;
@@ -461,9 +482,10 @@ function recolectar(L, A) {
     (pg.qs || []).forEach((q, j) => add(`Página ${k + 1}`, `${q.n}. ${q.x || "Pregunta " + q.n}`, A[`${pk}q${j + 1}`], (q.refs || []).join("; ")));
     if (A[pk + "_libre"] || !(pg.qs || []).length) add(`Página ${k + 1}`, "Respuestas / notas de la página", A[pk + "_libre"]);
   });
-  L.items.forEach((it, idx) => {
-    const ik = "i" + idx;
+  const coleccion = (items, px, sec) => items.forEach((it, idx) => {
+    const ik = px + "i" + idx;
     if (it.t === "sec") sec = it.x;
+    if (it.t === "dias") it.li.forEach((d, i) => add(sec + (it.x ? " · " + it.x : ""), `${(it.etiquetas || [])[i] || "Día " + (i + 1)}: ${d}`, A[`${ik}_${i + 1}`]));
     if (it.t === "q") {
       const k = it.k || ("q" + it.n); let r = A[k];
       if (it.opts && it.multi) r = it.opts.filter((o, i) => A[`${k}_m${i + 1}`]).join("; ");
@@ -471,13 +493,15 @@ function recolectar(L, A) {
       if (it.blank) r = [r, gaps(k + "_b_")].filter(Boolean).join(" · ");
       add(sec, `${it.n}. ${it.x}`, r, (it.refs || []).join("; "));
     }
-    if (it.t === "open") add(sec, it.x, A["o" + idx]);
+    if (it.t === "open") add(sec, it.x, A[px + "o" + idx]);
     if (it.t === "vf" || it.t === "classify") it.li.forEach((s, i) => add(sec, `${it.n != null ? it.n + ". " : ""}${s}`, A[`${ik}_${i + 1}`]));
     if (it.t === "fill") it.li.forEach((s, i) => add(sec, `${it.n != null ? it.n + ". " : ""}${s}`, gaps(`${ik}_${i + 1}_`)));
     if (it.t === "match") it.li.forEach((s, i) => add(sec, `${it.n}. ${s}`, A[`${ik}_${i + 1}`]));
     if (it.t === "check") add(sec, it.x, it.li.filter((s, i) => A[`${ik}_${i + 1}`]).join("; "));
     if (it.t === "mand") for (let i = 1; i <= 10; i++) add("Ejercicio: Diez Mandamientos", `Mandamiento ${i}`, A["m" + i]);
   });
+  coleccion(L.items, "", sec);
+  (L.extras || []).forEach((x, i) => coleccion(x.items, "x" + i + "_", x.titulo));
   (L.sug || []).forEach((s, i) => add(L.sugTitulo, s, A["s" + i]));
   if (L.compromiso) add(L.compromisoTitulo || "Compromiso de fe", L.compromiso, A.compromiso ? "Acepto" : "");
   if ((L.actividades || []).length && A.act) add("Actividades", "Comentarios de las actividades", A.act);
@@ -505,7 +529,7 @@ function recolectar(L, A) {
 /* --- Envío --- */
 function enviar(L, cu, R, cid) {
   const r = recolectar(L, R.ans), hechas = r.filter(x => x.respuesta !== "—").length;
-  const qs = L.items.filter(i => i.t === "q"), qok = qs.filter(q => { const k = q.k || ("q" + q.n); return Object.keys(R.ans).some(x => (x === k || x.startsWith(k + "_")) && R.ans[x]); }).length;
+  const qs = L.items.concat(...(L.extras || []).map(x => x.items)).filter(i => i.t === "q"), qok = qs.filter(q => { const k = q.k || ("q" + q.n); return Object.keys(R.ans).some(x => (x === k || x.startsWith(k + "_")) && R.ans[x]); }).length;
   return `<div class="send">
       <div class="big">${R.enviado ? "✅" : "📨"}</div>
       <h2>${R.enviado ? "¡Lección enviada!" : "Enviar mis respuestas"}</h2>
