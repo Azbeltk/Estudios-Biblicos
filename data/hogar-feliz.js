@@ -26,7 +26,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: 'La felicidad de toda la vida puede depender apenas de un acto de elección, cuando un joven le declara su amor a una joven, o cuando ella lo acepta o rechaza. ¿Es entonces importante saber elegir, o no? momento en que se elige el compañero de la vida, se decide el éxito o el fracaso de dos vidas, su gozo o su desdicha. Por lo tanto, ¿puede hablarse sensatamente de "amor ciego”, o de que "el matrimonio es una lotería", algo así como un tiro al aire que con un poco de suerte puede dar en el blanco? Rotundamente no, En la elección del futuro cónyuge no se juega "a la buena suerte"; se juega seriamente a la felicidad, la aspiración humana más codiciable. Por lo tanto, corresponde saber cómo actuar.',
                 },
-                { t: "sec", x: "La antesala del matrimonio" },
+                { t: "sec", x: "1. La antesala del matrimonio" },
                 {
                     t: "txt",
                     x: "Los jóvenes desean casarse, pero no por eso van a unir impulsivamente sus 2 destinos a otra + persona, sin haberse tratado antes y sin saber si podrán convivir con la otra persona en forma feliz y armoniosa.",
@@ -39,7 +39,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "“¿Por qué quiero casarme?” Esta es una pregunta que parece estar de más. Sin embargo, conviene que se le haga quien planea casarse. Según sea la respuesta, así será el noviazgo y el matrimonio. Si quien busca esposo (o esposa) sólo aspira a una condición económica, social y emocional más favorable, está incapacitándose para formar un hogar. Porque está pensando más en lo que podrá recibir que en lo que debería dar. Está interesándose más en su felicidad que en la del ser amado, y tal actitud mental no encierra amor, sino egoísmo.",
                 },
-                { t: "sec", x: "Para reflexionar" },
+                { t: "sec", x: "2. Para reflexionar" },
                 {
                     t: "txt",
                     x: "Supongamos que usted ya ha encontrado a la persona con quien desea unir su vida. Ya son novios. pero usted debe tener la seguridad de que ha elegido bien, y que el objeto de su elección será el verdadero amor de su vida. Para ello sería útil que considere la siguiente lista de preguntas que presenta el Dr. Haroldo Shryock en su obra El Secreto de la Dicha Conyugal. (Tilde su respuesta).",
@@ -67,7 +67,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Y el Dr. H. Shryock termina diciendo: “Si se puede responder afirmativamente a las preguntas que anteceden, resulta clara la conclusión de que el novio (o novia) posee cualidades favorables para alcanzar la adaptación conyugal satistactoria”.",
                 },
-                { t: "sec", x: "Felicidad conyugal" },
+                { t: "sec", x: "3. Felicidad conyugal" },
                 {
                     t: "txt",
                     x: "Con el propósito de asegurar un noviazgo bien encaminado que abra las puertas de una dulce vida matrimonial, a las preguntas precedentes convendrá añadir el análisis de los siguientes aspectos prácticos relacionados con la felicidad de los novios.",
@@ -110,7 +110,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Hoy, cuando las relaciones premaritales son tan comunes y socialmente aceptadas, es necesario adoptar una norma de conducta más elevada. La unión matrimonial es de carácter sagrado, y ha de iniciarse sin que el noviazgo deje secuelas traumatizantes sobre la conciencia de los contrayentes. Muchos de los matrimonios desavenidos y problemáticos podrían señalar como causa de su desdicha las relaciones intimas practicadas durante el noviazgo. ¡Cuántos casamientos deben producirse apurada y obligadamente por esta razón! Los novios más dichosos son aquellos que han sabido esperar, para llegar a ser “dos en una carne” tan sólo en el estado matrimonial.",
                 },
-                { t: "sec", x: "Mucho por decir" },
+                { t: "sec", x: "4. Mucho por decir" },
                 {
                     t: "txt",
                     x: "Con lo dicho, ni remotamente pretendemos haber agotado el tema, pero lo tratado quizá haya sido suficiente para insinuar cémo formar un noviazgo basado en un amor auténtico, acompañado de felicidad y buen criterio, Hemos dicho que el noviazgo es la antesala del matrimonio y del hogar. Por lo tanto, ante un paso de tanta trascendencia, es sabio aquel que busca la dirección y la iluminación del Altísimo.",
@@ -141,7 +141,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "vf",
-                    x: "Verdadero o Falso. Si la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "El amor verdadero es el dulce sentimiento del corazón que busca la felicidad del ser amado.",
                         "Los hijos deberian ¡ignorar el consejo y la opinión de sus padres al formalizar el noviazgo.",
@@ -167,7 +167,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Habiendo tratado en la lección anterior los aspectos relevantes al noviazgo y formalización del matrimonio, en la presente destacaremos algunos conceptos que contribuirán a caracterizar, o definir a un hogar feliz, como deseamos que sea el suyo.",
                 },
-                { t: "sec", x: "¿Qué es un hogar?" },
+                { t: "sec", x: "1. ¿Qué es un hogar?" },
                 {
                     t: "txt",
                     x: "“¡Hogar, dulce hogar!” Sin embargo, ¿es siempre fácil lograrlo? Alguien ha dicho que el hogar “es una altombra de paz, paredes de amor que lo guardan, un techo de esperanza y una puerta abierta a Dios y al prójimo. Es un círculo mágico donde los espíritus cultivados hallan descanso, y el lugar al cual acuden los corazones abrumados para hallar refugio contra los embates de la vida. Es un nido lleno de amor en un mundo envuelto en luchas”. Por otra parte, es el reino del hombre, el mundo de la mujer y el paraíso de los niños.",
@@ -208,7 +208,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Todos podemos tener un hogar asi. ¿Por qué no empezar hoy mismo? Todos podemos llegar a ser",
                 },
-                { t: "sec", x: "Hogares mal formados" },
+                { t: "sec", x: "2. Hogares mal formados" },
                 { t: "lbl", x: "A)" },
                 { t: "txt", x: "—¿De veras te casas? —le preguntó su amigo a Ricardo—.",},
                 { t: "txt", x: "—Así es -afirmó éste—, pero no vayas a creer que estoy enamorado. Lo decidí al hacer mis cálculos y comprobar que me saldrá más barato que vivir en el hotel.",},
@@ -240,7 +240,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Si usted ya formó su hogar no habiendo tenido en cuenta estos principios de la felicidad , conyugal, siempre está a tiempo para cultivarlos, no importa los años transcurridos desde la boda",
                 },
-                { t: "sec", x: "La influencia de hogares bien formados" },
+                { t: "sec", x: "3. La influencia de hogares bien formados" },
                 {
                     t: "txt",
                     x: 'El “dulce hogar” con que legítimamente sueñan los seres humanos es una delicada empresa cargada de tremenda responsabilidad por las consecuencias que implica para los cónyuges como también para la sociedad. Se ha dicho que la "restauración y elevación de la humanidad empiezan en el hogar”. La sociedad se compone de familias. El corazón de la comunidad es el hogar. El bienestar de la sociedad y el éxito de la nación dependen de las influencias del hogar.',
@@ -253,7 +253,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "¿Ha pensado en las cualidades espirituales y morales que pondrá en marcha hacia el futuro mediante la formación de su hogar y su descendencia?",
                 },
-                { t: "sec", x: "BELLEZA DEL MATRIMONIO" },
+                { t: "sec", x: "4. BELLEZA DEL MATRIMONIO" },
                 {
                     t: "txt",
                     x: "El matrimonio es el estado en el cual el hombre y la mujer se realizan plenamente como tales. Responde adecuadamente a las necesidades físicas y emotivas de los cónyuges, permitiéndoles alcanzar el más sublime de los privilegios: la paternidad, por la cual dan origen a una nueva generación.",
@@ -267,49 +267,19 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Por creerlos oportunos, citamos aquí los hermosos pensamientos del escritor Víctor Hugo que titulara “El Hombre y la Mujer“:",
                 },
                 {
-                    t: "txt",
-                    x: "[REVISAR EL TEXTO ORIGINAL, NO HAY CLARA AUTORÍA]",
+                    t: "lbl",
+                    x: "El Hombre y la Mujer",
                 },
-                { t: "txt", x: "El Hombre es la más elevada de las criaturas.",},
-                { t: "txt", x: "La mujer el más sublime de los ideales.",},
-                { t: "txt", x: "Dios hizo para el hombre un trono,",},
-                { t: "txt", x: "para la mujer un altar;",},
-                { t: "txt", x: "El trono exalta,",},
-                { t: "txt", x: "el altar santifica.",},
-                { t: "txt", x: "“El hombre es el cerebro;",},
-                { t: "txt", x: "“la mujer el corazón.",},
-                { t: "txt", x: "El cerebro fabrica la luz,",},
-                { t: "txt", x: "el corazón produce el amor.",},
-                { t: "txt", x: "La luz fecunda,",},
-                { t: "txt", x: "el amor resucita.",},
-                {
-                    t: "txt",
-                    x: "El hombre es un genio;\nla mujer es un ángel.\nEl genio es inmensurable,\nel ángel es indefinible.\nSe contempla lo infinito,\nse admira lo inefable.",
-                },
-                {
-                    t: "txt",
-                    x: "La aspiración del hombre es la suprema gloria;\nla aspiración de la mujer es la virtud extrema.\nLa gloria hace lo grande,\nla virtud hace lo divino.",
-                },
-                {
-                    t: "txt",
-                    x: "El hombre tiene la supremacía;\nla mujer la preferencia.\nLa supremacía significa la fuerza,\nla preferencia representa el derecho.",
-                },
-                {
-                    t: "txt",
-                    x: "El hombre es fuerte por la razón;\nla mujer es invencible por las lágrimas.\nLa razón convence,\nlas lágrimas conmueven.",
-                },
-                {
-                    t: "txt",
-                    x: "El hombre es capaz de todos los heroismos;\nla mujer de todos los martirios.\nEl heroísmo ennoblece,\nel martirio corrige...",
-                },
-                {
-                    t: "txt",
-                    x: "El hombre tiene un fanal, la conciencia;\nla mujer tiene una estrella, la esperanza.\nEl fanal guía,\nla esperanza salva.",
-                },
-                {
-                    t: "txt",
-                    x: "En fin: el hombre está colocado donde termina la tierra;\nla mujer donde comienza el cielo”.",
-                },
+                { t: "txt", x: "El Hombre es la más elevada de las criaturas.\nLa mujer el más sublime de los ideales.\nDios hizo para el hombre un trono,\npara la mujer un altar;\nEl trono exalta,\nel altar santifica.",},
+                { t: "txt", x: "El hombre es el cerebro;\nla mujer el corazón.\nEl cerebro fabrica la luz,\nel corazón produce el amor.\nLa luz fecunda,\nel amor resucita.",},
+                { t: "txt", x: "El hombre es un genio;\nla mujer es un ángel.\nEl genio es inmensurable,\nel ángel es indefinible.\nSe contempla lo infinito,\nse admira lo inefable.",},
+                { t: "txt", x: "La aspiración del hombre es la suprema gloria;\nla aspiración de la mujer es la virtud extrema.\nLa gloria hace lo grande,\nla virtud hace lo divino.",},
+                { t: "txt", x: "El hombre tiene la supremacía;\nla mujer la preferencia.\nLa supremacía significa la fuerza,\nla preferencia representa el derecho.",},
+                { t: "txt", x: "El hombre es fuerte por la razón;\nla mujer es invencible por las lágrimas.\nLa razón convence,\nlas lágrimas conmueven.",},
+                { t: "txt", x: "El hombre es capaz de todos los heroismos;\nla mujer de todos los martirios.\nEl heroísmo ennoblece,\nel martirio corrige...",},
+                { t: "txt", x: "El hombre tiene un fanal, la conciencia;\nla mujer tiene una estrella, la esperanza.\nEl fanal guía,\nla esperanza salva.",},
+                { t: "txt", x: "En fin: el hombre está colocado donde termina la tierra;\nla mujer donde comienza el cielo.",},
+                { t: "lbl", x: "Victor Hugo (Autoría no atribuida)" },
                 {
                     t: "txt",
                     x: "Así pues, hay belleza en el matrimonio cuando el hombre no se considera superior a la mujer ni ésta superior al hombre, sino que respetándose mutuamente se complementan y estimulan hacia la meta común: ¡la felicidad!",
@@ -318,7 +288,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Y en el hogar, “donde la tierra se encuentra con el cielo”, el hombre y la mujer pueden encontrarse ante Dios, su Hacedor, en plena igualdad, para cumplir bajo su advocación los designios divinos para el hogar.",
                 },
-                { t: "sec", x: "Lo que deben saber los esposos" },
+                { t: "sec", x: "5. Lo que deben saber los esposos" },
                 {
                     t: "lbl",
                     x: "a) Conocimiento de las funciones del cuerpo humano.",
@@ -379,11 +349,11 @@ window.CURSOS["hogar-feliz"] = {
                     t: "q",
                     n: 3,
                     x: "La sección 2 trata de hogares mal establecidos.\nMencione los errores que llevaron al fracaso los matrimonios de:",
-                    blank: "Ricardo ___\nRosa y Alfredo ___\nGloria y Alberto ___",
+                    blank: "Ricardo: ___\nRosa y Alfredo: ___\nGloria y Alberto: ___",
                 },
                 {
                     t: "vf",
-                    x: "Verdadero o Falso. Si la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "El corazón de la comunidad es el hogar.",
                         "La restauración y elevación de la humanidad empiezan en el hogar.",
@@ -406,16 +376,11 @@ window.CURSOS["hogar-feliz"] = {
             portada: "img/hogar-feliz/p005.webp",
             portadaArte: true,
             items: [
-                { t: "txt", x: "“Ue/e1nao1d" },
-                { t: "txt", x: "642x909 \"O'd 5" },
-                { t: "lbl", x: "Hogar" },
-                { t: "sec", x: "Su familia lo merece" },
-                { t: "sec", x: "Curso bíblico de la voz de la esperanza" },
-                { t: "lbl", x: "Derechos reservados 2016" },
                 {
                     t: "txt",
-                    x: "n materia de publicidad se ha dicho que lo que no se da a conocer, es como si no existiera. Puede haber un remedio muy bueno para curar cierta enfermedad, pero si se ignora su existencia, los enfermos morirán a pesar de que exista cura para ellos. Esto también es aplicable a la expresión del amor en el hogar.",
+                    x: "En materia de publicidad, se ha dicho que lo que no se da a conocer, es como si no existiera. Puede haber un remedio muy bueno para curar cierta enfermedad, pero si se ignora su existencia, los enfermos morirán a pesar de que exista cura para ellos. Esto también es aplicable a la expresión del amor en el hogar.",
                 },
+                { t:"sec", x: "1. La expresión del amor" },
                 {
                     t: "txt",
                     x: "El cónyuge que no expresa su afecto en atenciones, en palabras y en hechos, está marchitando el amor en el corazón de su compañero. Seguramente le ama, pero si no se le manifiesta, será como si no existiera ese amor y la otra persona hasta podrá pensar que no es amada.",
@@ -432,6 +397,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Pero no sólo gastando en un regalo podemos expresar nuestro afecto y estima. ¡Cuántas veces una sola palabra de ternura y reconocimiento basta para borrar en el corazón del cónyuge las fatigas y los contratiempos de una jornada agotadora! Si se procede así, el matrimonio, en lugar de ser el fin del amor será su verdadero comienzo.",
                 },
+                { t: "sec", x: "2. Fusión de Personalidades" },
                 {
                     t: "txt",
                     x: "Por cuidadosos y prudentes que hayan sido los cónyuges, pocas son las parejas que están perfectamente unidas al realizarse la ceremonia nupcial. La verdadera unión de ambos cónyuges es obra de toda la vida. Ambos inician una empresa común, pero teniendo su propia personalidad. Quizá provengan de hogares con enfoques diferentes ante los variados problemas de la vida, o quizá de distinto nivel cultural.",
@@ -445,20 +411,12 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Es entonces cuando ambos esposos aprenden a conocerse como no lo habían hecho antes. Es uno de los momentos más críticos en la vida de toda pareja. La felicidad futura depende de la actitud serena y juiciosa que adopten en ese momento.",
                 },
                 {
-                    t: "open",
-                    x: "Á menudo cada uno de ellos descubre en el otro defectos y flaquezas que nunca imaginó que podría tener. En tal situación no es difícil que en alguno de ellos surja la pregunta: ¿Será que me equivoqué?",
-                },
-                {
-                    t: "open",
-                    x: "¿No hubiera sido mejor que me hubiese casado con fulano o mengana?",
+                    t: "txt",
+                    x: "A menudo cada uno de ellos descubre en el otro defectos y flaquezas que nunca imaginó que podría tener. En tal situación no es difícil que en alguno de ellos surja la pregunta: ¿Será que me equivoqué? ¿No hubiera sido mejor que me hubiese casado con fulano o mengana? Y en verdad si se hubiese casado con Germán o con Graciela, hubiese tenido los mismos problemas, pues siempre habrían sido dos personalidades que necesariamente debían ajustarse.",
                 },
                 {
                     t: "txt",
-                    x: "Y en verdad si se hubiese casado con Germán o con Graciela, hubiese tenido los mismos problemas, pues siempre habrían sido dos personalidades que necesariamente debían ajustarse.",
-                },
-                {
-                    t: "txt",
-                    x: "Nr el esposo ni la esposa deben fundir su individualidad en la del otro. Pero con el andar del tiempo dichos ajustes irán produciendo una armonía conyugal plena de satisfacción. Esta es una obra de toda la vida.",
+                    x: "Ni el esposo ni la esposa deben fundir su individualidad en la del otro. Pero con el andar del tiempo dichos ajustes irán produciendo una armonía conyugal plena de satisfacción. Esta es una obra de toda la vida.",
                 },
                 {
                     t: "txt",
@@ -468,6 +426,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Felices los esposos que, al emprender la aventura de la vida matrimonial, se reconocen y aceptan tales como son y con la ayuda de Dios se proponen armonizar sus personalidades. Esta sensata actitud es muy semejante a la del marino que antes de aventurarse por los océanos, ajusta y pone en orden los avíos de su barco. Por otra parte, si la barca del matrimonio ya ha soltado amarras, ¿no le parece que con mayor razón los esposos deberían ajustar sus personalidades a fin de hacer más seguro el rumbo?",
                 },
+                { t: "sec", x: "3. Cómo Mantener el Amor" },
                 {
                     t: "txt",
                     x: "Hay quienes piensan erróneamente que la conquista del cónyuge es algo que concluyó en el altar. Esta posición falsa a menudo crea un vacío afectivo en uno o en ambos cónyuges, que lamentable y desgraciadamente es aprovechado muchas veces por terceros para Iniciarlos en el camino de la infidelidad y la desdicha. El amor es la planta más delicada y la más importante de todas las que deben cultivar los esposos.",
@@ -477,18 +436,18 @@ window.CURSOS["hogar-feliz"] = {
                     x: 'Un experto ha dicho: "La acción más importante que un padre puede hacer por sus hijos es amar a la mujer que los trajo al mundo”. Las contiendas entre los padres enfrente de los hijos producen inseguridad e inestabilidad en el carácter de ellos.',
                 },
                 {
-                    t: "open",
+                    t: "txt",
                     x: "¿Protege su matrimonio mediante pequeños actos de consideración? ¿Está seguro su cónyuge de su afecto por él? ¿Sabe su esposa, o esposo, que ningún ataque externo podrá poner en peligro la estabilidad del barco matrimonial?",
                 },
-                { t: "lbl", x: "Para mantener el amor también es necesario" },
                 {
                     t: "txt",
-                    x: "desterrar el vestigio de algún rencor. Este sentimiento negativo impide manifestar afecto y aleja la felicidad del corazón que lo alberga. La Biblia tiene un buen consejo al respecto: “No se ponga el sol sobre vuestro enojo” ({{Efesios 4:26}}).",
+                    x: "Para mantener el amor también es necesario desterrar el vestigio de algún rencor. Este sentimiento negativo impide manifestar afecto y aleja la felicidad del corazón que lo alberga. La Biblia tiene un buen consejo al respecto: “No se ponga el sol sobre vuestro enojo” ({{Efesios 4:26}}).",
                 },
                 {
                     t: "txt",
                     x: "Por otra parte, la más genuina cortesía que brota espontáneamente de nuestra consideración hacia los demás creará la atmósfera apropiada para el cultivo del amor.",
                 },
+                { t: "sec", x: "4 Intimidad del Matrimonio" },
                 {
                     t: "txt",
                     x: "En nuestros días asistimos a lo que se ha dado en llamar la “revolución sexual”. Si bien es cierto que una información adecuada acerca del sexo es deseable y útil, es lamentable la tendencia a darle una exagerada importancia.",
@@ -513,6 +472,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Siendo que la satisfacción sexual mutua es tan importante en la felicidad y estabilidad conyugal, ambos esposos deberían procurar alcanzar una armonía aceptable en este aspecto.",
                 },
+                {t: "sec", x: "5. Lealtad, Compañerismo"},
                 {
                     t: "txt",
                     x: "El matrimonio debería ser considerado por los esposos como un circulo cerrado, en lo que toca a sus aspectos privados e intimos. Nadie debería penetrar en sus secretos a menos que decidan llevar algún problema a un consejero especial, como podría ser el médico de la familia, un pastor o un clérigo. Á veces algún esposo o esposa, bajo ciertos estados emocionales, confía su problema a alguien para descubrir al poco tiempo que esa persona no fue discreta, haciendo que otros se enteraran del problema, causando una situación incómoda.",
@@ -532,71 +492,66 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "open",
-                    x: "¿Cuánto tiempo hace que no le hago un obsequio o el postre favorito a mi cónyuge, expresándole así el cariño que siento por él?",
+                    x: "¿Cuánto tiempo hace que no le hago un obsequio o el postre favorito a mi cónyuge, expresándole así el cariño que siento por ella/él?",
                 },
-                { t: "txt", x: "El amor que no se expresa, muere." },
                 {
                     t: "open",
-                    x: "¿Cuándo fue la última vez que le dije a mi cónyuge que él constituye lo que más quiero en este mundo?",
+                    x: "El amor que no se expresa, muere.\n¿Cuándo fue la última vez que le dije a mi cónyuge que ella/él constituye lo que más quiero en este mundo?",
                 },
                 {
                     t: "open",
                     x: "¿Cuándo fue la última vez que expresé mi sincero aprecio por todo lo que mi cónyuge hace en las tareas del hogar, y le manifesté mi deseo de ayudarle?",
                 },
                 {
-                    t: "txt",
-                    x: "CIJ) ¿Cuándo fue la última vez que le expresé a mi cónyuge mi reconocimiento tras agotadoras jornadas de trabajo? CUE) ¿Cuándo fue la última vez que salimos juntos para pasar algunas horas fuera de casa. ya sea en la ciudad o en el campo? Sí No ¿Recuerdo los aniversarios: cumpleaños, casamiento, etc?",
+                    t: "open",
+                    x: "¿Cuándo fue la última vez que le expresé a mi cónyuge mi reconocimiento tras agotadoras jornadas de trabajo?",
                 },
                 {
                     t: "open",
-                    x: "¿Actúo de manera que mi cónyuge se sienta cómodo delante de otras O O personas?",
+                    x: "¿Cuándo fue la última vez que salimos juntos para pasar algunas horas fuera de casa. ya sea en la ciudad o en el campo?",
                 },
                 {
                     t: "open",
-                    x: '¿Quedan lealmente "en casa” los aspectos íntimos del matrimonio, O O o los comparto con terceros?',
+                    x: "¿Recuerdo los aniversarios: cumpleaños, casamiento, etc?"
+                },
+                {
+                    t: "open",
+                    x: "¿Actúo de manera que mi cónyuge se sienta cómodo delante de otras personas?",
+                },
+                {
+                    t: "open",
+                    x: '¿Quedan lealmente ”en casa” los aspectos íntimos del matrimonio, o los comparto con terceros?',
                 },
                 {
                     t: "open",
                     x: "¿Evito la ironía y procuro con afecto ayudar a mi cónyuge a superar sus defectos?",
                 },
-                { t: "txt", x: "a. Prueba" },
                 {
-                    t: "txt",
-                    x: "scción Ne3 |. Complete las siguientes frases:",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "open",
-                    x: "El cónyuge que no expresa su afecto en atenciones, en yen , está marchitando el <i>(escriba las palabras que faltan)</i>",
-                },
-                { t: "txt", x: "compañero." },
-                {
-                    t: "open",
-                    x: "Cuando el esposo se interesa en la labor de la esposa en el hogar, desde el arreglo de la casa hasta la dirección de los hijos y su progreso en la escuela, ella siente que él <i>(escriba las palabras que faltan)</i>",
-                },
-                { t: "txt", x: "que no está sola en la tarea." },
-                {
-                    t: "txt",
-                    x: "ll. Si la declaración es verdadera, escriba Y; y si es falsa, escriba F.",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "El cónyuge que no expresa su afecto en atenciones, en ___ y en ___, está marchitando el ___ en el ___ de su compañero.",
                 },
                 {
-                    t: "open",
-                    x: "La verdadera unión de ambos cónyuges es una obra de toda <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "Cuando el esposo se interesa en la labor de la esposa en el hogar, desde el arreglo de la casa hasta la dirección de los hijos y su progreso en la escuela, ella siente que él ___ que no está sola en la tarea.",
                 },
                 {
-                    t: "open",
-                    x: "Los corazones unidos por el amor procurarán con bondad y tacto limar los defectos y pulir las virtudes. E] <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "Las contiendas entre los padres delante de los hijos producen inseguridad e inestabilidad en el carácter de ellos. ¡| <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "El Creador de la raza humana deseó poner el impulso sexual para preservar la especie y para hacer más completa la felicidad <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "Los cónyuges deberían hablar con atros acerca de los aspectos <i>(escriba las palabras que faltan)</i>",
+                    t: "vf",
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    li: [
+                        "La verdadera unión de ambos cónyuges es una obra de toda",
+                        "Los corazones unidos por el amor procurarán con bondad y tacto limar los defectos y pulir las virtudes.",
+                        "Las contiendas entre los padres delante de los hijos producen inseguridad e inestabilidad en el carácter de ellos",
+                        "El Creador de la raza humana deseó poner el impulso sexual para preservar la especie y para hacer más completa la felicidad de la pareja",
+                        "Los cónyuges deberían hablar con atros acerca de los aspectos ínimos y privados del matrimonio",
+                    ],
                 },
             ],
             actividades: [
