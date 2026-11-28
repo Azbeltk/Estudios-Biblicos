@@ -130,13 +130,13 @@ window.CURSOS["hogar-feliz"] = {
                 {
                     t: "q",
                     n: 1,
-                    x: "Complete las Siguientes Frases",
+                    x: "Complete la siguiente frase",
                     blank: "El casamiento es un paso suficientemente serio, como para justificar los mejores preparativos en la combinación de ___ que se entiendan para ___ por el resto de la vida.",
                 },
                 {
                     t: "q",
                     n: 2,
-                    x: "Complete las Siguientes Frases",
+                    x: "Complete la siguiente frase",
                     blank: "Los novios que aceptan la ___ en sus planes e Ideales pueden formar ___ que redunden en bien de ___ y de las generaciones futuras.",                
                 },
                 {
@@ -217,7 +217,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "txt", x: "—¿Cómo sostendrás tu hogar?" },
                 { t: "txt", x: "Rosa intervino diciéndole a su progenitor:" },
                 { t: "txt", x: "—¡Papá, nos casaremos aunque tengamos que vivira pan y agua!",},
-                { t: "lbl", x: "Alfredo quedó pensativo y dijo:" },
+                { t: "txt", x: "Alfredo quedó pensativo y dijo:" },
                 { t: "txt", x: "—Ahora comprendo, Sr. Fernández. Honestamente reconozco que lo único que podríamos costear es el agua.",},
                 { t: "lbl", x: "C)" },
                 { t: "txt", x: "-¡Cómo! ¿Te casaste? No supimos nada de tu boda —le decían dos compañeras a Gloria—.",},
@@ -238,11 +238,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "txt", x: "(El Hogar y la Salud, pág. 13)." },
                 {
                     t: "txt",
-                    x: "Si usted ya formó su hogar no habiendo tenido en cuenta estos principios de la felicidad , conyugal, siempre está a tiempo para cultivarlos, no uepand soueuny saJes sop anb epueljb se felices en la medida en que importa los años",
-                },
-                {
-                    t: "txt",
-                    x: "La bel l eza d el nos decidamos a serlo, y en transcurridos la medida en que estemos ceo la oda.",
+                    x: "Si usted ya formó su hogar no habiendo tenido en cuenta estos principios de la felicidad , conyugal, siempre está a tiempo para cultivarlos, no importa los años transcurridos desde la boda",
                 },
                 { t: "sec", x: "La influencia de hogares bien formados" },
                 {
@@ -255,16 +251,12 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "¿Ha pensado en las cualidades espirituales y morales que pondrá en marcha hacia el futuro permitiéndoles alcanzar el L y la Mujer”:",
-                },
-                {
-                    t: "txt",
-                    x: "más sublime de los “El hombre es la más elevada de las criaturas. La mediante la formación de su hogar y su descendencia?",
+                    x: "¿Ha pensado en las cualidades espirituales y morales que pondrá en marcha hacia el futuro mediante la formación de su hogar y su descendencia?",
                 },
                 { t: "sec", x: "BELLEZA DEL MATRIMONIO" },
                 {
                     t: "txt",
-                    x: "El matrimonio es el estado en el cual el hombre » y la mujer se realizan = plenamente como tales. IA Responde adecuadamente E a las necesidades físicas y > Ñ ' Y emotivas de los cónyuges, * ) | privilegios: la paternidad, por la cual dan origen a una nueva generación.",
+                    x: "El matrimonio es el estado en el cual el hombre y la mujer se realizan plenamente como tales. Responde adecuadamente a las necesidades físicas y emotivas de los cónyuges, permitiéndoles alcanzar el más sublime de los privilegios: la paternidad, por la cual dan origen a una nueva generación.",
                 },
                 {
                     t: "txt",
@@ -344,10 +336,6 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Muchas parejas entran en la vida matrimonial sin poseer un mínimo conocimiento de la anatomía y fisiología del sexo. Por lo tanto, es necesario que los esposos se ¡lustren al respecto leyendo buenos textos, informándose en forma seria y con altura.",
                 },
                 {
-                    t: "lbl",
-                    x: "Le invitamos a escuchar los programas de radio",
-                },
-                {
                     t: "txt",
                     x: "¡Cuántos traumas y desdichas se evitarian si ambos cónyuges comprendieran bien este aspecto de la vida matrimonial!",
                 },
@@ -378,13 +366,13 @@ window.CURSOS["hogar-feliz"] = {
                 {
                     t: "q",
                     n: 1,
-                    x: "Complete las Siguientes Frases",
+                    x: "Complete la siguiente frase",
                     blank: "Hogar significa calor, ___ comprensión y comunicación afectuosa entre los ___ y los ___",
                 },
                 {
                     t: "q",
                     n: 2,
-                    x: "Complete las Siguientes Frases",
+                    x: "Complete la siguiente frase",
                     blank: "Si el Señor no ___ , en vano trabajan los ___",
                 },
                 {
