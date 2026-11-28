@@ -267,7 +267,7 @@ function itemsHTML(items, A, px) {
     if (REV) h += `<div class="rev-id">Bloque ${px ? px.toUpperCase().replace(/_$/, "") + "·" : ""}${idx + 1}</div>`;
     if (it.t === "sec") h += `<div class="sec">${esc(it.x)}</div>`;
     else if (it.t === "lbl") h += `<div class="lbl">${esc(it.x)}</div>`;
-    else if (it.t === "txt") h += `<div class="txt" data-vh>${rich(it.x)}</div>`;
+    else if (it.t === "txt") h += `<div class="txt" data-vh>${rich(it.x).replace(/\n/g, "<br>")}</div>`;
     else if (it.t === "quote") h += `<div class="txt quote" data-vh>${rich(it.x)}</div>`;
     else if (it.t === "nota") h += `<div class="nota" data-vh>${rich(it.x)}</div>`;
     else if (it.t === "dias") {
