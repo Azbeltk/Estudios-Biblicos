@@ -281,7 +281,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "txt", x: "El Hombre es la más elevada de las criaturas.",},
                 { t: "txt", x: "La mujer el más sublime de los ideales.",},
                 { t: "txt", x: "Dios hizo para el hombre un trono,",},
-                { t: "txt", x: "para la mujer un altar;",}
+                { t: "txt", x: "para la mujer un altar;",},
                 { t: "txt", x: "El trono exalta,",},
                 { t: "txt", x: "el altar santifica.",},
                 { t: "txt", x: "“El hombre es el cerebro;",},
