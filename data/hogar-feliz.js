@@ -485,42 +485,42 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Además de esposos, los cónyuges deben ser verdaderos amigos y compañeros. Cuando el esposo se interesa en la labor de su esposa en el hogar, desde el arreglo de la casa hasta la dirección de los hijos y su progreso en la escuela, ella siente que él “está a su lado”, que no está sola en la tarea. Igual le ocurre al marido que siente el estimulo de su esposa, ya sea en su trabajo o en sus pasatiempos. Se ha dicho que hay personas que triunfan sin sus cónyuges, otros que triunfan a pesar de sus cónyuges, y otros que triunfan con sus cónyuges. Amigo o amiga, integre esta última advertencia a la cual debe tanto la sociedad.",
                 },
-                { t: "txt", x: "meses meses año OJO]" },
+                { t: "sec", x: "6. Reflexión Personal" },
                 {
                     t: "q",
                     n: 1,
                     x: "¿Cuánto tiempo hace que no le llevo un presente a mi conyuge?",
-                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 meses y 1 año", "Más de 1 año"],
+                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 y 12 meses", "Más de 1 año"],
                 },
                 {
                     t: "q",
                     n: 2,
                     x: "¿Cuánto tiempo hace que no le hago un obsequio o el postre favorito a mi cónyuge, expresándole así el cariño que siento por ella/él?",
-                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 meses y 1 año", "Más de 1 año"],
+                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 y 12 meses", "Más de 1 año"],
                 },
                 {
                     t: "q",
                     n: 3,
                     x: "El amor que no se expresa, muere.\n¿Cuándo fue la última vez que le dije a mi cónyuge que ella/él constituye lo que más quiero en este mundo?",
-                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 meses y 1 año", "Más de 1 año"],
+                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 y 12 meses", "Más de 1 año"],
                 },
                 {
                     t: "q",
                     n: 4,
                     x: "¿Cuándo fue la última vez que expresé mi sincero aprecio por todo lo que mi cónyuge hace en las tareas del hogar, y le manifesté mi deseo de ayudarle?",
-                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 meses y 1 año", "Más de 1 año"],
+                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 y 12 meses", "Más de 1 año"],
                 },
                 {
                     t: "q",
                     n: 5,
                     x: "¿Cuándo fue la última vez que le expresé a mi cónyuge mi reconocimiento tras agotadoras jornadas de trabajo?",
-                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 meses y 1 año", "Más de 1 año"],
+                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 y 12 meses", "Más de 1 año"],
                 },
                 {
                     t: "q",
                     n: 6,
                     x: "¿Cuándo fue la última vez que salimos juntos para pasar algunas horas fuera de casa. ya sea en la ciudad o en el campo?",
-                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 meses y 1 año", "Más de 1 año"],
+                    opts: ["Menos de 1 mes", "Entre 1 y 3 meses", "Entre 3 y 6 meses", "Entre 6 y 12 meses", "Más de 1 año"],
                 },
                 {
                     t: "q",
@@ -587,15 +587,9 @@ window.CURSOS["hogar-feliz"] = {
             portada: "img/hogar-feliz/p007.webp",
             portadaArte: true,
             items: [
-                { t: "sec", x: ") bíblico de esperanza" },
-                { t: "lbl", x: "LA VOZ DE L Derechos reservados 2016" },
                 {
                     t: "txt",
-                    x: '"0ynye4B osino on frecuencia cada vez mayor se habla de',
-                },
-                {
-                    t: "txt",
-                    x: '“incompatibilidad de caracteres”, de “crueldad mental” y de "amores clandestinos” que producen verdaderas rupturas en los lazos afectivos de la pareja. Y en ciertos países, debido a estas causas, uno de cada dos, y hasta dos de cada tres matrimonios, terminan en la separación, como resultado de lo cual familias enteras arruinan todos sus esfuerzos y desvelos por lograr la felicidad. Esposos fracasados lloran su desgracia, e hijos solos y traumatizados soportan su cuota de dolor y desencanto. En verdad, los hogares deshechos constituyen uno de los problemas más graves de nuestra sociedad, ya que, según serios estudios hechos sobre el particular, cada ruptura matrimonial implica la desdicha —directa o indirecta— de por lo menos cuarenta personas, contando los familiares, allegados y amigos afectados. ¡Qué carga de dolor para tanta gente, que bien puede evitarse cultivando sabiamente la planta de la felicidad!',
+                    x: 'Con frecuencia cada vez mayor se habla de “incompatibilidad de caracteres”, de “crueldad mental” y de "amores clandestinos” que producen verdaderas rupturas en los lazos afectivos de la pareja. Y en ciertos países, debido a estas causas, uno de cada dos, y hasta dos de cada tres matrimonios, terminan en la separación, como resultado de lo cual familias enteras arruinan todos sus esfuerzos y desvelos por lograr la felicidad. Esposos fracasados lloran su desgracia, e hijos solos y traumatizados soportan su cuota de dolor y desencanto. En verdad, los hogares deshechos constituyen uno de los problemas más graves de nuestra sociedad, ya que, según serios estudios hechos sobre el particular, cada ruptura matrimonial implica la desdicha —directa o indirecta— de por lo menos cuarenta personas, contando los familiares, allegados y amigos afectados. ¡Qué carga de dolor para tanta gente, que bien puede evitarse cultivando sabiamente la planta de la felicidad!',
                 },
                 { t: "sec", x: "Causas de naufragio" },
                 {
@@ -608,7 +602,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Pero el alcoholismo está A $ lejos de ser la única o la principal causa de ruina matrimonial. He aquí otros factores que también pueden provocar fisuras en la unidad conyugal:",
+                    x: "Pero el alcoholismo está lejos de ser la única o la principal causa de ruina matrimonial. He aquí otros factores que también pueden provocar fisuras en la unidad conyugal:",
                 },
                 {
                     t: "txt",
@@ -621,6 +615,10 @@ window.CURSOS["hogar-feliz"] = {
                 {
                     t: "txt",
                     x: "3. Los celos, la desconfianza y el rencor entre los cónyuges.",
+                },
+                {
+                    t: "txt",
+                    x: "4. Los intereses divididos, propios de los esposos que, absortos en ocupaciones e ideales diferentes, descuidan la vida matrimonial y familiar. Consecuencia: apatía, monotonía, convivencia sin atractivo.",
                 },
                 {
                     t: "txt",
@@ -638,46 +636,36 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "8. La infidelidad y la falta de amor. Sin duda, ésta es la causa más común de rupturas conyugales.",
                 },
+                { t: "sec", x: "El Clamor de un hijo" },
                 {
                     t: "txt",
                     x: "No importa cuál sea la causa que produzca el rompimiento del vínculo conyugal —sea una de las ya señaladas o no —toda la familia enferma cuando los padres demuestran que no han aprendido a convivir armoniosamente bajo el mismo techo. Sin embargo, quienes más sufren frente al drama del naufragio familiar son inevitablemente los hijos, sean niños o adolescentes. Así lo indica el clamor de aquel niño de diez años, que un día le habló a su padre de esta manera:",
                 },
                 {
                     t: "txt",
-                    x: "“Papá. ¿por qué dices que te vas a ir de casa? ¿Acaso no me quieres? Y si te vas, ¿adónde irás? ¿Qué va a pasar conmigo? Yo sé que quieres irte porque siempre te peleas con mamá... ¡Ay! ¡ah!",
+                    x: "“Papá. ¿por qué dices que te vas a ir de casa? ¿Acaso no me quieres? Y si te vas, ¿adónde irás? ¿Qué va a pasar conmigo? Yo sé que quieres irte porque siempre te peleas con mamá... ¡Ay! ¡ah! ¡qué dolor tengo aquí en el pecho! ¿Por qué será? Tal vez porque voy a quedar solo. ¡Yo te quiero, papito. No te vayas; no me dejes! Cuando de noche estoy solito en la pieza lloro y lloro pensando que al levantarme ya no estarás en casa. ¡Qué lindo es estar a tu lado con mamá, cuando vamos a pasear o cuando hago los deberes de la escuela! ¡Papito, no te vayas. Me portaré bien. No te pelees con mamá. Es tan, tan lindo estar juntitos en casa! (y la voz del niño, ahogada por las lágrimas, quedó (a detenida, mientras abrazaba fuertemente a su papá)”. ¡Qué hermoso! El clamor del niño fue escuchado, y su hogar se salvó.",
                 },
                 {
                     t: "txt",
-                    x: "¡qué dolor tengo aquí en el pecho! ¿Por qué será? Tal vez porque voy a quedar solo. ¡Yo te quiero, papito. No te vayas; no me dejes! Cuando de noche estoy solito en la pieza lloro y lloro pensando que al levantarme ya no estarás en casa. ¡Qué lindo es estar a tu lado con mamá, cuando vamos a pasear o cuando hago los deberes de la escuela! ¡Papito, no te vayas. Me portaré bien. No te pelees con mamá. Es tan, tan lindo estar juntitos en casa! (y la voz del niño, ahogada por las lágrimas, quedó (a detenida, mientras abrazaba fuertemente a su papá)”. ¡Qué hermoso! El clamor del niño fue escuchado, y su hogar se salvó.",
-                },
-                {
-                    t: "open",
                     x: "Las palabras tan sentidas de este niño dolorido, ¿no encierran un mensaje de reflexión para todo padre o madre que está pensando en una separación, sin haber agotado quizá todos los recursos por evitarla?",
                 },
-                { t: "txt", x: "¿BI/IEJ US JAJA SP 2z9//9q 27, e/ny" },
                 {
                     t: "txt",
-                    x: "O » - 4. Los intereses divididos, Quien cree que no puede continuar U al IC 5 a sifñ propios de los esposos que, con su matrimonio y decide romperlo, Q absortos en ocupaciones e debería tomar en cuenta no sólo sus be Som bras ideales diferentes, descuidan intereses personales, sino también la vida matrimonial y familiar. los de toda la familia, el futuro de sus hijos, y aun los nuevos problemas que surgirán después de la vida conyugal quebrantada. Cuántas veces la ceguera egoísta y el amor propio son los que provocan decisiones precipitadas, al dividir matrimonios que con un poco de calma y tolerancia podrían retomar la senda de la felicidad.",
+                    x: "Quien cree que no puede continuar con su matrimonio y decide romperlo, debería tomar en cuenta no sólo sus intereses personales, sino también los de toda la familia, el futuro de sus hijos, y aun los nuevos problemas que surgirán después de la vida conyugal quebrantada. Cuántas veces la ceguera egoísta y el amor propio son los que provocan decisiones precipitadas, al dividir matrimonios que con un poco de calma y tolerancia podrían retomar la senda de la felicidad.",
                 },
-                { t: "sec", x: "La base fundamental" },
+                { t: "sec", x: "3. La base fundamental", },
                 {
                     t: "txt",
-                    x: "El factor primordial del matrimonio, y el único que realmente lo justifica, es el amor.",
-                },
-                {
-                    t: "txt",
-                    x: "Y cuando éste falta no es de extrañar que toda la estructura del hogar se desplome. De ahí la necesidad de subrayar la importancia y el papel insustituible del amor.",
-                },
-                { t: "txt", x: "No de balde la divina Palabra aconseja:" },
-                { t: "txt", x: "“Maridos, amad a vuestras mujeres”" },
-                {
-                    t: "txt",
-                    x: "({{Efesios 5:25}}). Y de la mujer se espera otro tanto con respecto a su esposo. Pero, ¿cuál es la clase de amor que deben dispensarse? ¿Pasajero y superficial, o estable y profundo? El apóstol Pablo define el amor verdadero, cuando dice que los hechos humanos, por más grandes que sean, carecen de valor si no van acompañados de amor. Y a continuación declara: “El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece; no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor; no se goza de la injusticia, mas se goza de la verdad. Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta. El amor nunca deja de ser” ({{1 Corintios 13:4-8}}),",
+                    x: "El factor primordial del matrimonio, y el único que realmente lo justifica, es el amor. Y cuando éste falta no es de extrañar que toda la estructura del hogar se desplome. De ahí la necesidad de subrayar la importancia y el papel insustituible del amor." },
+                { 
+                    t: "txt", 
+                    x: "No de balde la divina Palabra aconseja: “Maridos, amad a vuestras mujeres” ({{Efesios 5:25}}). Y de la mujer se espera otro tanto con respecto a su esposo. Pero, ¿cuál es la clase de amor que deben dispensarse? ¿Pasajero y superficial, o estable y profundo? El apóstol Pablo define el amor verdadero, cuando dice que los hechos humanos, por más grandes que sean, carecen de valor si no van acompañados de amor. Y a continuación declara: “El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece; no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor; no se goza de la injusticia, mas se goza de la verdad. Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta. El amor nunca deja de ser” ({{1 Corintios 13:4-8}}),",
                 },
                 {
                     t: "txt",
                     x: 'Magnífica definición de amor, cuyos términos aluden a un sentimiento puro, tierno y bondadoso, que se entreteje con las virtudes más preciadas del espiritu humano; sin egoismo ni orgullo, paciente y constante. Cuando esta clase de amor vibra en el corazón, no hay peligro de naufragios conyugales. Porque junto con el verdadero amor vienen la ternura, la comprensión, el respeto, la consideración, la madurez emocional, la disposición de compartir la carga familiar, la tolerancia hacia los defectos del cónyuge y la fidelidad al ser amado. Pregúntese todo esposo: ¿Amo tiernamente a la mujer con la cual he unido mi vida? ¿La quiero tanto como el día cuando me casé con ella? ¿Suelo decirle como cuando éramos novios: "Te quiero, soy feliz contigo”? cierto, es aconsejable que la esposa también se haga estas mismas preguntas referidas a su esposo. Y si las respuestas son positivas, la felicidad está asegurada. Pero si para cada pregunta brota un “No”, es como si se encendiera una luz roja de peligro que debe llamar a reflexión y a un cambio saludable en los sentimientos y en la conducta',
                 },
+                { t: "sec", x: "4. El Amor y la Lengua",},
                 {
                     t: "txt",
                     x: "La manera como se habla tiene una vital importancia en la vida matrimonial. Las peores tormentas y contiendas entre los esposos a menudo surgen porque alguno de ellos hirió al otro con su lengua. Una sola palabra ofensiva, de burla, de desprecio o de mentira puede dar origen a graves consecuencias. Pero felizmente, también unas pocas palabras de afecto y dulzura pueden llevar aliento y alegría al corazón del cónyuge. A un joven recién casado su suegro le regaló un hermoso reloj, sobre cuya esfera se leían estas palabras: “Dile a Sara algo amable”. Sara era el nombre de su flamante esposa. El regalo tenía por objeto recordar al joven que cada vez que mirara el reloj supiera que ése era un momento oportuno para expresarle algo amable a su esposa. Sí, siempre es grato al corazón recibir palabras de afecto íntimo. Son un alivio para las cargas de la esposa y un estímulo para la lucha diaria del marido.",
@@ -686,22 +674,14 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: 'Pero no siempre es fácil dominar la lengua y hacerle decir lo mejor. Por eso, aun sin desearlo, a veces pueden salir de los labios de los esposos expresiones ásperas o desalentadoras. Y en tal caso, ¡cuán hermoso y necesario es saber curar la herida pidiendo perdón! Quizá las palabras más difíciles de pronunciar en la vida sean estas tres: "Me equivoqué, perdóname”. Pero en el ámbito del hogar hay que saber usarlas con valor y con amor. Son palabras que, pronunciadas a tiempo, evitan problemas y mantienen unida a la pareja. ¡Cuántos esposos podrían haberse salvado de la ruina si hubiesen sabido pronunciar tales palabras!',
                 },
-                { t: "sec", x: "La fidelidad del amor" },
+                { t: "sec", x: "5. La fidelidad del amor" },
                 {
-                    t: "lbl",
-                    x: "Volviendo a la parte de esta lección titulada",
+                    t: "txt",
+                    x: "Volviendo a la parte de esta lección titulada “Causas de Naufragio”, comprenderemos que si los esposos pueden convivir sin dar origen a estas causas, su felicidad será plena y duradera. Por lo tanto, hay que vivir en guardia para no dar cabida en el alma a estos destructores de la dicha conyugal.",
                 },
                 {
                     t: "txt",
-                    x: "“Causas de Naufragio”, comprenderemos que si los esposos pueden convivir sin dar origen a estas causas, su felicidad será plena y duradera. Por lo tanto, hay que vivir en guardia para no dar cabida en el alma a estos destructores de la dicha conyugal.",
-                },
-                {
-                    t: "txt",
-                    x: "En esa misma parte de nuestra lección mencionamos la infidelidad como “la causa más común de rupturas conyugales”. Siendo así, deseamos dedicar algunas líneas a este problema que, cual cáncer moral y social, atenta contra el Y »",
-                },
-                {
-                    t: "txt",
-                    x: ", Prueba me escrita mismo fundamento del matrimonio. Las relaciones extramaritales son un síntoma de que los esposos no armonizan plenamente, sea en la vida sexual, cultural o emotiva.",
+                    x: "En esa misma parte de nuestra lección mencionamos la infidelidad como “la causa más común de rupturas conyugales”. Siendo así, deseamos dedicar algunas líneas a este problema que, cual cáncer moral y social, atenta contra el mismo fundamento del matrimonio. Las relaciones extramaritales son un síntoma de que los esposos no armonizan plenamente, sea en la vida sexual, cultural o emotiva.",
                 },
                 {
                     t: "txt",
@@ -709,65 +689,74 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "La manera como se habla tiene una vital importancia en la vida matrimonial. Las peores y entre los esposos a menudo surgen porque alguno de ellos al otro con su",
-                },
-                {
-                    t: "lbl",
-                    x: "IL Mencione tres causas de desdicha matrimonial:",
-                },
-                {
-                    t: "txt",
-                    x: "desprende cuán importante es lograr la armonía b. matrimonial, ya que sobre E",
-                },
-                {
-                    t: "txt",
-                    x: "ella descansa la misma felicidad familiar. Y si por alguna razón comenzara a resquebrajarse esa dulce armonía entre los esposos, el camino a seguir no es el distanciamiento o el buscar otros afectos, sino el conversar intima y lealmente sobre la raíz del problema si es necesario, con algún profesional competente hasta restablecer por completo la normalidad afectiva. Procediendo de este modo cada vez que surja alguna sombra en el corazón de los esposos, difícilmente podría producirse el adulterio.",
+                    x: "De lo antedicho se desprende cuán importante es lograr la armonía matrimonial, ya que sobre ella descansa la misma felicidad familiar. Y si por alguna razón comenzara a resquebrajarse esa dulce armonía entre los esposos, el camino a seguir no es el distanciamiento o el buscar otros afectos, sino el conversar intima y lealmente sobre la raíz del problema si es necesario, con algún profesional competente hasta restablecer por completo la normalidad afectiva. Procediendo de este modo cada vez que surja alguna sombra en el corazón de los esposos, difícilmente podría producirse el adulterio.",
                 },
                 { t: "sec", x: "Reflexión personal" },
                 {
                     t: "txt",
-                    x: "¿Estoy realmente enamorado de mi esposa (o de",
+                    x: "¿Estoy realmente enamorada/o de mi esposa/o",
                 },
                 {
                     t: "txt",
-                    x: "IM. Si la declaración es verdadera, escriba Y; y si es falsa, escriba F.",
-                },
-                {
-                    t: "txt",
-                    x: "a. Toda la familia enferma cuando los padres demuestran que no han aprendido a convivir armoniosamente.",
-                },
-                {
-                    t: "txt",
-                    x: "b. Los que menos sufren ante el naufragio familiar son los hijos.",
-                },
-                {
-                    t: "txt",
-                    x: "c. El amor propio es el principal provocador de divisiones matrimoniales.",
-                },
-                {
-                    t: "txt",
-                    x: "d. El factor principal del matrimonio eselamor.",
-                },
-                {
-                    t: "txt",
-                    x: "IVY. Mencione cuatro características del amor de acuerdo al apóstol Pablo:",
-                },
-                {
-                    t: "open",
                     x: "Desde el día en que nos casamos, ¿ha crecido b nuestro amor?",
                 },
                 {
-                    t: "open",
+                    t: "txt",
                     x: "¿Observan nuestros hijos un trato tierno entre sa nosotros, o les toca ver modales y oír palabras ? carentes de afecto?",
                 },
                 {
-                    t: "open",
+                    t: "txt",
                     x: "¿Cómo se desarrollan nuestras relaciones intimas?",
                 },
                 {
-                    t: "open",
+                    t: "txt",
                     x: "¿Soy realmente confidente con mi esposa (marido), como para hacer de nuestra vida una unión sagrada e íntima, sin que terceros interfieran nuestra felicidad?",
                 },
+
+                {
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
+                },
+                {
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "La manera como se habla tiene una vital importancia en la vida matrimonmial. Las peores ___ y ___ entre los esposos a menudo surgen porque alguno de ellos ___ al otro con su ___.",
+                },
+                {
+                    t: "q",
+                    n: 2,
+                    x: "IL Mencione tres causas de desdicha matrimonial:",
+                    sub: [
+                        { x: "a.", refs: [] },
+                        { x: "b.", refs: [] },
+                        { x: "c.", refs: [] },
+                        { x: "d.", refs: [] },
+                    ]
+                },
+                {
+                    t: "vf",
+                    n: 3,
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    li: [
+                        "Toda la familia enferma cuando los padres demuestran que no han aprendido a convivir armoniosamente.",
+                        "Los que menos sufren ante el naufragio familiar son los hijos.",
+                        "El amor propio es el principal provocador de divisiones matrimoniales.",
+                        "El factor principal del matrimonio es el amor.",
+                    ],
+                },
+                {
+                    t: "q",
+                    n: 4,
+                    x: "IVY. Mencione cuatro características del amor de acuerdo al apóstol Pablo:",
+                    sub: [
+                        { x: "a.", refs: [] },
+                        { x: "b.", refs: [] },
+                        { x: "c.", refs: [] },
+                        { x: "d.", refs: [] },
+                    ]
+                },
+                
             ],
             actividades: [
                 "img/hogar-feliz/p007.webp",
