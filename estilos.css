@@ -281,3 +281,14 @@ details.recursos summary{list-style:none;cursor:pointer}
 details.recursos summary h2{margin:0;padding:12px 16px;background:var(--navy);color:#fff;font-size:1.15em}
 details.recursos summary h2::after{content:" ▾";font-size:.8em}
 @media (max-width:560px){ .mrow{grid-template-columns:1fr} }
+
+/* --- Lecciones con páginas originales --- */
+.pagina{margin:0 0 34px;padding-bottom:26px;border-bottom:2px dashed #d9d2c3}
+.pagina:last-child{border-bottom:0}
+.pg-n{font:600 .78rem Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#8a7f6b;margin-bottom:8px}
+.pg-img{display:block;border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.12);background:#fff;margin-bottom:14px}
+.pg-img img{display:block;width:100%;height:auto}
+.pg-refs{background:#f7f3ea;border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.pg-refs .lbl{margin:0 0 8px}
+.pg-hint{margin-bottom:18px}
+.pagina .q input[data-a]{width:100%}

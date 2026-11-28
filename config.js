@@ -12,5 +12,5 @@ window.CONFIG = {
 
   // WhatsApp del instructor/a (opcional, solo números con código de país, ej: "56912345678").
   // Si se completa, al terminar cada lección aparece un botón para avisarle por WhatsApp.
-  whatsappInstructor: "+56972705349"
+  whatsappInstructor: ""
 };
