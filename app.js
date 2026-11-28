@@ -284,20 +284,20 @@ function itemsHTML(items, A, px) {
       if (it.opts && it.multi) resp = `<p class="hint">Puede marcar más de una opción.</p><div class="opts">${it.opts.map((o, i) => { const kk = `${k}_m${i + 1}`; return `<button type="button" class="opt multi ${A[kk] ? "sel" : ""}" data-a="${kk}" data-toggle aria-pressed="${!!A[kk]}"><span class="dot sq"></span>${rich(o)}</button>`; }).join("")}</div>`;
       else if (it.opts) resp = `<div class="opts" role="radiogroup">${it.opts.map(o => `<button type="button" class="opt ${v === o ? "sel" : ""}" role="radio" aria-checked="${v === o}" data-a="${k}" data-v="${esc(o)}"><span class="dot"></span>${rich(o)}</button>`).join("")}</div>`;
       else if (it.sub) resp = `<div class="subs">${it.sub.map((s, i) => { const kk = `${k}_${i + 1}`; return `<div class="sub" data-vh><div class="sl">${rich(s.x || "")} ${(s.refs || []).map(r => chip(r)).join(" ")}</div>${inp(kk, A[kk], "Respuesta")}</div>`; }).join("")}</div>`;
-      else if (it.blank) resp = `<div class="blank" data-vh><p class="hint">Complete las palabras que faltan${it.pag ? ` (<i>${esc(it.pag)}</i>)` : ""}:</p><div class="bt">${blankHTML(it.blank, k + "_b", A)}</div></div>`;
+      else if (it.blank) resp = `<div class="blank" data-vh><p class="hint">Complete las palabras que faltan${it.pag ? ` (<i>${esc(it.pag)}</i>)` : ""}:</p><div class="bt">${blankHTML(it.blank, k + "_b", A).replace(/\n/g, "<br>")}</div></div>`;
       else resp = ta(k, v, "Escriba aquí su respuesta según el texto…");
       if (it.blank && it.opts) resp += `<div class="blank" data-vh><div class="bt">${blankHTML(it.blank, k + "_b", A)}</div></div>`;
       const refs = it.refs || [];
       const showVerses = refs.length && refs.length <= 3;
       h += `<div class="q ${done ? "done" : ""}" data-q="${k}">
-        <div class="qh"><span class="qn">${esc(it.n)}</span><div class="qt">${rich(it.x)}${it.pag && !it.blank ? ` <span class="pag">(${esc(it.pag)})</span>` : ""}</div></div>
+        <div class="qh"><span class="qn">${esc(it.n)}</span><div class="qt">${rich(it.x).replace(/\n/g, "<br>")}${it.pag && !it.blank ? ` <span class="pag">(${esc(it.pag)})</span>` : ""}</div></div>
         ${refs.length ? `<div data-vh><div class="refs">${refs.map(r => chip(r, showVerses)).join("")}</div><div class="vbox">${showVerses ? refs.map(versosHTML).join("") : ""}</div></div>` : ""}
         ${resp}
         ${(it.exp || []).length ? `<details class="exp"><summary>💡 Ver comentario</summary><div data-vh>${it.exp.map(p => `<p>${rich(p)}</p>`).join("")}</div></details>` : ""}
       </div>`;
     }
     else if (it.t === "vf") {
-      h += `<div class="q"><div class="qh">${it.n != null ? `<span class="qn">${esc(it.n)}</span>` : ""}<div class="qt">${rich(it.x || "Verdadero o falso")}</div></div>
+      h += `<div class="q"><div class="qh">${it.n != null ? `<span class="qn">${esc(it.n)}</span>` : ""}<div class="qt">${rich(it.x || "Verdadero o falso").replace(/\n/g, "<br>")}</div></div>
         ${(it.refs || []).length ? `<div data-vh><div class="refs">${it.refs.map(r => chip(r, it.refs.length <= 2)).join("")}</div><div class="vbox">${it.refs.length <= 2 ? it.refs.map(versosHTML).join("") : ""}</div></div>` : ""}
         <div class="vf">${it.li.map((s, i) => { const kk = `${ik}_${i + 1}`, v = A[kk] || "";
           return `<div class="it"><div class="tx" data-vh>${rich(s)}</div><div class="yn"><button type="button" class="si ${v === "V" ? "on" : ""}" data-a="${kk}" data-v="V">V</button><button type="button" class="no ${v === "F" ? "on" : ""}" data-a="${kk}" data-v="F">F</button></div></div>`; }).join("")}</div>
