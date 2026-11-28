@@ -124,19 +124,20 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Los novios que aceptan la conducción divina en sus planes e ideales pueden formar hogares ejemplares, que redunden en bien de la sociedad y de las generaciones futuras. Esta es la clase de hogar que deseamos para usted y su felicidad.",
                 },
                 {
-                    t: "txt",
+                    t: "lbl",
                     x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
                     t: "q",
                     n: 1,
                     x: "Complete las Siguientes Frases",
-                    blank: "“El casamiento es un paso suficientemente serio, como para justificar los mejores preparativos en la combinación de ___ que se entiendan para ___ por el resto de la vida.”",
+                    blank: "El casamiento es un paso suficientemente serio, como para justificar los mejores preparativos en la combinación de ___ que se entiendan para ___ por el resto de la vida.",
                 },
                 {
                     t: "q",
                     n: 2,
-                    x: "Los novios que aceptan la ___ en sus planes e Ideales pueden formar ___ que redunden en bien de ___ y de las generaciones futuras.",                
+                    x: "Complete las Siguientes Frases",
+                    blank: "Los novios que aceptan la ___ en sus planes e Ideales pueden formar ___ que redunden en bien de ___ y de las generaciones futuras.",                
                 },
                 {
                     t: "vf",
@@ -162,18 +163,9 @@ window.CURSOS["hogar-feliz"] = {
             portada: "img/hogar-feliz/p003.webp",
             portadaArte: true,
             items: [
-                { t: "sec", x: "Tenga un" },
-                { t: "lbl", x: "Ogar Feliz" },
-                { t: "sec", x: "Su familia lo merece" },
-                { t: "sec", x: "Curso bíblico de" },
-                {
-                    t: "lbl",
-                    x: "LA VOZ DE LA ESPERANZA Derechos reservados 2016",
-                },
-                { t: "txt", x: "“S39/1133 NOY3N1 A," },
                 {
                     t: "txt",
-                    x: "(f fébiendo tratado en la lección anterior los — aspectos relevantes al noviazgo y formalización del matrimonio, en la presente destacaremos algunos conceptos que contribuirán a caracterizar, o definir a un hogar feliz, como deseamos que sea el suyo.",
+                    x: "Habiendo tratado en la lección anterior los aspectos relevantes al noviazgo y formalización del matrimonio, en la presente destacaremos algunos conceptos que contribuirán a caracterizar, o definir a un hogar feliz, como deseamos que sea el suyo.",
                 },
                 { t: "sec", x: "¿Qué es un hogar?" },
                 {
@@ -194,7 +186,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Ua) Hogar: es un mundo de dificultades afuera, y un mundo de amor adentro.",
+                    x: "a) Hogar: es un mundo de dificultades afuera, y un mundo de amor adentro.",
                 },
                 {
                     t: "txt",
@@ -217,44 +209,23 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Todos podemos tener un hogar asi. ¿Por qué no empezar hoy mismo? Todos podemos llegar a ser",
                 },
                 { t: "sec", x: "Hogares mal formados" },
-                {
-                    t: "txt",
-                    x: "A) —-¿De veras te casas? —le preguntó su amigo a Ricardo—.",
-                },
-                {
-                    t: "txt",
-                    x: "—Así es -afirmó éste—, pero no vayas a creer que estoy enamorado. Lo decidí al hacer mis cálculos y comprobar que me saldrá más barato que vivir en el hotel.",
-                },
-                {
-                    t: "txt",
-                    x: "B) El padre trataba, sin éxito, de razonar con Rosa y Alfredo, dos adolescentes de 16 y 17 años que deseaban casarse. Trataba de demostrarles que física y emocionalmente no estaban todavía maduros para afrontar las responsabilidades que entraña el matrimonio. Finalmente le hizo a Alfredo una pregunta que había estado tratando de evitar:",
-                },
-                { t: "open", x: "—¿Cómo sostendrás tu hogar?" },
-                { t: "lbl", x: "Rosa intervino diciéndole a su progenitor:" },
-                {
-                    t: "txt",
-                    x: "—¡Papá, nos casaremos aunque tengamos que vivira pan y agua!",
-                },
+                { t: "lbl", x: "A)" },
+                { t: "txt", x: "—¿De veras te casas? —le preguntó su amigo a Ricardo—.",},
+                { t: "txt", x: "—Así es -afirmó éste—, pero no vayas a creer que estoy enamorado. Lo decidí al hacer mis cálculos y comprobar que me saldrá más barato que vivir en el hotel.",},
+                { t: "lbl", x: "B)" },
+                { t: "txt", x: "El padre trataba, sin éxito, de razonar con Rosa y Alfredo, dos adolescentes de 16 y 17 años que deseaban casarse. Trataba de demostrarles que física y emocionalmente no estaban todavía maduros para afrontar las responsabilidades que entraña el matrimonio. Finalmente le hizo a Alfredo una pregunta que había estado tratando de evitar:",},
+                { t: "txt", x: "—¿Cómo sostendrás tu hogar?" },
+                { t: "txt", x: "Rosa intervino diciéndole a su progenitor:" },
+                { t: "txt", x: "—¡Papá, nos casaremos aunque tengamos que vivira pan y agua!",},
                 { t: "lbl", x: "Alfredo quedó pensativo y dijo:" },
+                { t: "txt", x: "—Ahora comprendo, Sr. Fernández. Honestamente reconozco que lo único que podríamos costear es el agua.",},
+                { t: "lbl", x: "C)" },
+                { t: "txt", x: "-¡Cómo! ¿Te casaste? No supimos nada de tu boda —le decían dos compañeras a Gloria—.",},
+                { t: "txt", x: "Esta bajó el rostro y con lágrimas repuso:",},
+                { t: "txt", x: "—Pronto seremos padres y decidimos con Alberto realizar un casamiento privado, en medio de una tempestad familiar."},
                 {
                     t: "txt",
-                    x: "—Ahora comprendo, Sr. Fernández. Honestamente reconozco que lo único que podríamos costear es el agua.",
-                },
-                {
-                    t: "txt",
-                    x: "C) -¡Cómo! ¿Te casaste? No supimos nada de tu boda —le decían dos compañeras a Gloria—.",
-                },
-                {
-                    t: "txt",
-                    x: "Esta bajó el rostro y con lágrimas repuso: —Pronto seremos padres y decidimos con Alberto realizar un casamiento privado, en medio de una tempestad familiar.",
-                },
-                {
-                    t: "lbl",
-                    x: "El egoísmo interesado de Ricardo, la inmadurez",
-                },
-                {
-                    t: "txt",
-                    x: "y precipitación irresponsables de Rosa y Alfredo, y la relación premarital de Gloria que abatió de vergienza su frente, ilustran sólo tres de los tantos casos de hogares mal formados en nuestros días.",
+                    x: "El egoísmo interesado de Ricardo, la inmadurez y precipitación irresponsables de Rosa y Alfredo, y la relación premarital de Gloria que abatió de vergienza su frente, ilustran sólo tres de los tantos casos de hogares mal formados en nuestros días.",
                 },
                 {
                     t: "txt",
@@ -288,56 +259,64 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "más sublime de los “El hombre es la más elevada de las criaturas. La mediante la formación de su hogar y su descendencia? 4. BELLEZA DEL MATRIMONIO",
+                    x: "más sublime de los “El hombre es la más elevada de las criaturas. La mediante la formación de su hogar y su descendencia?",
                 },
+                { t: "sec", x: "BELLEZA DEL MATRIMONIO" },
                 {
                     t: "txt",
                     x: "El matrimonio es el estado en el cual el hombre » y la mujer se realizan = plenamente como tales. IA Responde adecuadamente E a las necesidades físicas y > Ñ ' Y emotivas de los cónyuges, * ) | privilegios: la paternidad, por la cual dan origen a una nueva generación.",
                 },
-                { t: "lbl", x: "Tan admirablemente" },
                 {
                     t: "txt",
-                    x: "dotó el Creador con atributos masculinos al hombre y temeninos a la mujer, que se complementan en forma ideal para formar una pareja y vivir en estado matrimonial.",
+                    x: "Tan admirablemente dotó el Creador con atributos masculinos al hombre y temeninos a la mujer, que se complementan en forma ideal para formar una pareja y vivir en estado matrimonial.",
                 },
                 {
                     t: "txt",
-                    x: "Por creerlos oportunos, citamos aquí los hermosos pensamientos de Víctor Hugo que titulara “El Hombre mujer el más sublime de los ideales. Dios hizo para el hombre un trono; para la mujer un altar, El trono exalta, el altar santifica.",
+                    x: "Por creerlos oportunos, citamos aquí los hermosos pensamientos del escritor Víctor Hugo que titulara “El Hombre y la Mujer“:",
                 },
                 {
                     t: "txt",
-                    x: "“El hombre es el cerebro; la mujer el corazón.",
+                    x: "[REVISAR EL TEXTO ORIGINAL, NO HAY CLARA AUTORÍA]",
+                },
+                { t: "txt", x: "El Hombre es la más elevada de las criaturas.",},
+                { t: "txt", x: "La mujer el más sublime de los ideales.",},
+                { t: "txt", x: "Dios hizo para el hombre un trono,",},
+                { t: "txt", x: "para la mujer un altar;",}
+                { t: "txt", x: "El trono exalta,",},
+                { t: "txt", x: "el altar santifica.",},
+                { t: "txt", x: "“El hombre es el cerebro;",},
+                { t: "txt", x: "“la mujer el corazón.",},
+                { t: "txt", x: "El cerebro fabrica la luz,",},
+                { t: "txt", x: "el corazón produce el amor.",},
+                { t: "txt", x: "La luz fecunda,",},
+                { t: "txt", x: "el amor resucita.",},
+                {
+                    t: "txt",
+                    x: "El hombre es un genio;\nla mujer es un ángel.\nEl genio es inmensurable,\nel ángel es indefinible.\nSe contempla lo infinito,\nse admira lo inefable.",
                 },
                 {
                     t: "txt",
-                    x: "El cerebro fabrica la luz, el corazón produce el amor. La luz fecunda, el amor resucita.",
+                    x: "La aspiración del hombre es la suprema gloria;\nla aspiración de la mujer es la virtud extrema.\nLa gloria hace lo grande,\nla virtud hace lo divino.",
                 },
                 {
                     t: "txt",
-                    x: "“El hombre es un genio; la mujer es un ángel. El genio es inmensurable, el ángel es indefinible. Se contempla lo infinito, se admira lo inefable.",
+                    x: "El hombre tiene la supremacía;\nla mujer la preferencia.\nLa supremacía significa la fuerza,\nla preferencia representa el derecho.",
                 },
                 {
                     t: "txt",
-                    x: "“La aspiración del hombre es la suprema gloria; la aspiración de la mujer es la virtud extrema. La gloria hace lo grande, la virtud hace lo divino.",
+                    x: "El hombre es fuerte por la razón;\nla mujer es invencible por las lágrimas.\nLa razón convence,\nlas lágrimas conmueven.",
                 },
                 {
                     t: "txt",
-                    x: "“El hombre tiene la supremacía; la mujer la preferencia. La supremacía significa la fuerza, la preferencia representa el derecho.",
+                    x: "El hombre es capaz de todos los heroismos;\nla mujer de todos los martirios.\nEl heroísmo ennoblece,\nel martirio corrige...",
                 },
                 {
                     t: "txt",
-                    x: "“El hombre es fuerte por la razón; la mujer es invencible por las lágrimas. La razón convence, las lágrimas conmueven.",
+                    x: "El hombre tiene un fanal, la conciencia;\nla mujer tiene una estrella, la esperanza.\nEl fanal guía,\nla esperanza salva.",
                 },
                 {
                     t: "txt",
-                    x: "“El hombre es capaz de todos los heroismos; la mujer de todos los martirios. El heroísmo ennoblece, el martirio corrige...",
-                },
-                {
-                    t: "txt",
-                    x: "“El hombre tiene un fanal, la conciencia; la mujer tiene una estrella, la esperanza. El fanal guía, la esperanza salva.",
-                },
-                {
-                    t: "txt",
-                    x: "“En fin: el hombre está colocado donde termina la tierra; la mujer donde comienza el cielo”.",
+                    x: "En fin: el hombre está colocado donde termina la tierra;\nla mujer donde comienza el cielo”.",
                 },
                 {
                     t: "txt",
@@ -349,7 +328,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 { t: "sec", x: "Lo que deben saber los esposos" },
                 {
-                    t: "txt",
+                    t: "lbl",
                     x: "a) Conocimiento de las funciones del cuerpo humano.",
                 },
                 {
@@ -357,8 +336,12 @@ window.CURSOS["hogar-feliz"] = {
                     x: "La salud es uno de los grandes pilares que sostienen la felicidad del hogar, y el conocimiento de las leyes que la rigen permitirá a los cónyuges protegerse mutuamente, y en forma especial cuidar la salud de sus hijos. Por lo tanto, los esposos deberían estudiar y familiarizarse con el funcionamiento del organismo humano; entender las funciones de los distintos órganos y su mutua relación y dependencia; entender la relación entre las facultades mentales y fisicas, y las condiciones que se requieren para el sano funcionamiento de cada una de ellas.",
                 },
                 {
+                    t: "lbl",
+                    x: "b) Conocimiento acerca del sexo.",
+                },
+                {
                     t: "txt",
-                    x: "b) Conocimiento acerca del sexo. Muchas parejas entran en la vida matrimonial sin poseer un mínimo conocimiento de la anatomía y fisiología del sexo. Por lo tanto, es necesario que los esposos se ¡lustren al respecto leyendo buenos textos, informándose en forma seria y con altura.",
+                    x: "Muchas parejas entran en la vida matrimonial sin poseer un mínimo conocimiento de la anatomía y fisiología del sexo. Por lo tanto, es necesario que los esposos se ¡lustren al respecto leyendo buenos textos, informándose en forma seria y con altura.",
                 },
                 {
                     t: "lbl",
@@ -369,33 +352,50 @@ window.CURSOS["hogar-feliz"] = {
                     x: "¡Cuántos traumas y desdichas se evitarian si ambos cónyuges comprendieran bien este aspecto de la vida matrimonial!",
                 },
                 {
-                    t: "txt",
-                    x: "c) Planeamiento familiar. “¿Cuántos hijos tendremos?” Tal es la pregunta que cada pareja debe responder en forma honesta y responsable. Dicha respuesta estará condicionada por factores económicos, ambientales, salud y la voluntad de Dios; y en lo biológico estará condicionada al factor mencionado en el párrafo anterior. Ese conocimiento permitirá a la pareja planear sabiamente la cantidad de hijos que desean tener. Así como para la construcción de una casa se trazan primero los planos, se deciden los ambientes que ha de tener, y de acuerdo con éstos y las finanzas se determina el tamaño de la misma, así también los esposos deberían planear la familia. Nadie tiene derecho de traer al mundo hijos que sean una carga para otros o que tengan que sufrir por falta de ternura, orientación y alimento.",
+                    t: "lbl",
+                    x: "c) Planeamiento familiar.",
                 },
                 {
                     t: "txt",
-                    x: "d) Cómo *edificar la casa”. El hogar es una institución divina. Dios mismo unió a la primera pareja en el Edén. Y hoy los contrayentes siguen concurriendo al pie de los altares para formalizar sus votos delante de Dios. Nada mejor entonces que los esposos inviten a Dios a ser el Huésped permanente del nuevo hogar, Con su ayuda podrán “edificar” en forma sólida y feliz un hogar sin sombras. Con cuánta belleza y sencillez expresa esta verdad fundamental la Sagrada Escritura en el {{Salmos 127}}: “Si el Señor no edificare la casa, en vano trabajan los que la edifican”.",
+                    x: "“¿Cuántos hijos tendremos?” Tal es la pregunta que cada pareja debe responder en forma honesta y responsable. Dicha respuesta estará condicionada por factores económicos, ambientales, salud y la voluntad de Dios; y en lo biológico estará condicionada al factor mencionado en el párrafo anterior. Ese conocimiento permitirá a la pareja planear sabiamente la cantidad de hijos que desean tener. Así como para la construcción de una casa se trazan primero los planos, se deciden los ambientes que ha de tener, y de acuerdo con éstos y las finanzas se determina el tamaño de la misma, así también los esposos deberían planear la familia. Nadie tiene derecho de traer al mundo hijos que sean una carga para otros o que tengan que sufrir por falta de ternura, orientación y alimento.",
+                },
+                {
+                    t: "lbl",
+                    x: "d) Cómo ”edificar la casa”.",
+                },
+                {
+                    t: "txt",
+                    x: "El hogar es una institución divina. Dios mismo unió a la primera pareja en el Edén. Y hoy los contrayentes siguen concurriendo al pie de los altares para formalizar sus votos delante de Dios. Nada mejor entonces que los esposos inviten a Dios a ser el Huésped permanente del nuevo hogar, Con su ayuda podrán “edificar” en forma sólida y feliz un hogar sin sombras. Con cuánta belleza y sencillez expresa esta verdad fundamental la Sagrada Escritura en el {{Salmos 127}}: “Si el Señor no edificare la casa, en vano trabajan los que la edifican”.",
                 },
                 {
                     t: "txt",
                     x: "Por supuesto, muchas otras cosas debieran saber los esposos y padres, tales como administración doméstica, disciplina de los hijos, etc., temas que veremos en lecciones futuras.",
                 },
                 {
-                    t: "txt",
-                    x: "a) Hogar significa calor, comprensión y comunicación afectuosa entre los _ O y los b) Si el Señor no",
-                },
-                { t: "lbl", x: ", en vano trabajan los __" },
-                {
-                    t: "txt",
-                    x: "|l. La sección 2 trata de hogares mal establecidos. Mencione los errores que llevaron al fracaso los matrimonios de: Ricardo Rosa y Alfredo Gloria y Alberto",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "txt",
-                    x: "IL. Si la declaración es verdadera, escriba Y; si es falsa, escriba F.",
+                    t: "q",
+                    n: 1,
+                    x: "Complete las Siguientes Frases",
+                    blank: "Hogar significa calor, ___ comprensión y comunicación afectuosa entre los ___ y los ___",
+                },
+                {
+                    t: "q",
+                    n: 2,
+                    x: "Complete las Siguientes Frases",
+                    blank: "Si el Señor no ___ , en vano trabajan los ___",
+                },
+                {
+                    t: "q",
+                    n: 3,
+                    x: "La sección 2 trata de hogares mal establecidos.\nMencione los errores que llevaron al fracaso los matrimonios de:",
+                    blank: "Ricardo ___\nRosa y Alfredo ___\nGloria y Alberto ___",
                 },
                 {
                     t: "vf",
-                    x: "Verdadero o falso",
+                    x: "Verdadero o Falso. Si la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "El corazón de la comunidad es el hogar.",
                         "La restauración y elevación de la humanidad empiezan en el hogar.",
