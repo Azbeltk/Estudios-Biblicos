@@ -141,6 +141,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "vf",
+                    n: 3,
                     x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "El amor verdadero es el dulce sentimiento del corazón que busca la felicidad del ser amado.",
@@ -279,7 +280,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "txt", x: "El hombre es capaz de todos los heroismos;\nla mujer de todos los martirios.\nEl heroísmo ennoblece,\nel martirio corrige...",},
                 { t: "txt", x: "El hombre tiene un fanal, la conciencia;\nla mujer tiene una estrella, la esperanza.\nEl fanal guía,\nla esperanza salva.",},
                 { t: "txt", x: "En fin: el hombre está colocado donde termina la tierra;\nla mujer donde comienza el cielo.",},
-                { t: "lbl", x: "Victor Hugo (Autoría no atribuida)" },
+                { t: "txt", x: "Victor Hugo (Autoría no atribuida)" },
                 {
                     t: "txt",
                     x: "Así pues, hay belleza en el matrimonio cuando el hombre no se considera superior a la mujer ni ésta superior al hombre, sino que respetándose mutuamente se complementan y estimulan hacia la meta común: ¡la felicidad!",
@@ -353,6 +354,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "vf",
+                    n: 4,
                     x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "El corazón de la comunidad es el hogar.",
@@ -564,6 +566,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "vf",
+                    n: 3,
                     x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "La verdadera unión de ambos cónyuges es una obra de toda",
@@ -591,7 +594,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: 'Con frecuencia cada vez mayor se habla de “incompatibilidad de caracteres”, de “crueldad mental” y de "amores clandestinos” que producen verdaderas rupturas en los lazos afectivos de la pareja. Y en ciertos países, debido a estas causas, uno de cada dos, y hasta dos de cada tres matrimonios, terminan en la separación, como resultado de lo cual familias enteras arruinan todos sus esfuerzos y desvelos por lograr la felicidad. Esposos fracasados lloran su desgracia, e hijos solos y traumatizados soportan su cuota de dolor y desencanto. En verdad, los hogares deshechos constituyen uno de los problemas más graves de nuestra sociedad, ya que, según serios estudios hechos sobre el particular, cada ruptura matrimonial implica la desdicha —directa o indirecta— de por lo menos cuarenta personas, contando los familiares, allegados y amigos afectados. ¡Qué carga de dolor para tanta gente, que bien puede evitarse cultivando sabiamente la planta de la felicidad!',
                 },
-                { t: "sec", x: "Causas de naufragio" },
+                { t: "sec", x: "1. Causas de naufragio" },
                 {
                     t: "txt",
                     x: "Hacía cinco años que se habían casado. Ambos eran felices. Pero un día el esposo perdió su trabajo. Durante varias semanas estuvo buscando un empleo, sin encontrarlo. Llegó el momento cuando su angustia alcanzó tal proporción, que el buen esposo entró desmoralizado en un bar. Allí bebió un poco “para olvidar”. Y después de ese día sintió más y más la necesidad de “olvidar”. Así fue como comenzó a frecuentar otros bares. En cada ocasión bebía una mayor medida de alcohol. El resultado final fue que el pobre hombre jamás encontró trabajo, porque cayó en las garras del alcoholismo.",
@@ -636,7 +639,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "8. La infidelidad y la falta de amor. Sin duda, ésta es la causa más común de rupturas conyugales.",
                 },
-                { t: "sec", x: "El Clamor de un hijo" },
+                { t: "sec", x: "2. El Clamor de un hijo" },
                 {
                     t: "txt",
                     x: "No importa cuál sea la causa que produzca el rompimiento del vínculo conyugal —sea una de las ya señaladas o no —toda la familia enferma cuando los padres demuestran que no han aprendido a convivir armoniosamente bajo el mismo techo. Sin embargo, quienes más sufren frente al drama del naufragio familiar son inevitablemente los hijos, sean niños o adolescentes. Así lo indica el clamor de aquel niño de diez años, que un día le habló a su padre de esta manera:",
@@ -691,14 +694,14 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "De lo antedicho se desprende cuán importante es lograr la armonía matrimonial, ya que sobre ella descansa la misma felicidad familiar. Y si por alguna razón comenzara a resquebrajarse esa dulce armonía entre los esposos, el camino a seguir no es el distanciamiento o el buscar otros afectos, sino el conversar intima y lealmente sobre la raíz del problema si es necesario, con algún profesional competente hasta restablecer por completo la normalidad afectiva. Procediendo de este modo cada vez que surja alguna sombra en el corazón de los esposos, difícilmente podría producirse el adulterio.",
                 },
-                { t: "sec", x: "Reflexión personal" },
+                { t: "sec", x: "6. Reflexión personal" },
                 {
                     t: "txt",
-                    x: "¿Estoy realmente enamorada/o de mi esposa/o",
+                    x: "¿Estoy realmente enamorada/o de mi esposa/o?",
                 },
                 {
                     t: "txt",
-                    x: "Desde el día en que nos casamos, ¿ha crecido b nuestro amor?",
+                    x: "Desde el día en que nos casamos, ¿ha crecido nuestro amor?",
                 },
                 {
                     t: "txt",
@@ -726,12 +729,11 @@ window.CURSOS["hogar-feliz"] = {
                 {
                     t: "q",
                     n: 2,
-                    x: "IL Mencione tres causas de desdicha matrimonial:",
+                    x: "Mencione tres causas de desdicha matrimonial:",
                     sub: [
                         { x: "a.", refs: [] },
                         { x: "b.", refs: [] },
                         { x: "c.", refs: [] },
-                        { x: "d.", refs: [] },
                     ]
                 },
                 {
@@ -748,7 +750,7 @@ window.CURSOS["hogar-feliz"] = {
                 {
                     t: "q",
                     n: 4,
-                    x: "IVY. Mencione cuatro características del amor de acuerdo al apóstol Pablo:",
+                    x: "Mencione cuatro características del amor de acuerdo al apóstol Pablo:",
                     sub: [
                         { x: "a.", refs: [] },
                         { x: "b.", refs: [] },
@@ -771,11 +773,9 @@ window.CURSOS["hogar-feliz"] = {
             portada: "img/hogar-feliz/p009.webp",
             portadaArte: true,
             items: [
-                { t: "txt", x: "64cL X09 \"O'd" },
-                { t: "txt", x: '"uouido ns souopuep ejou' },
                 {
                     t: "txt",
-                    x: 'Ó hogar de los esposos Martínez estaba enfermo de tristeza. En contados meses habían fallecido los dos hijos menores, preciosos niños de pocos años de edad. El padre estaba deshecho por el dolor. Había perdido el apetito, y durante semanas no podía conciliar el sueño, su salud estaba completamente quebrantada. Pero cierto día el hijito de cuatro años que aún les quedaba, le dijo a su papá: "Papito, ¿por qué no juegas conmigo? Ayúdame a hacer un barquito”. Y durante dos horas el padre se entretuvo con su pequeño haciéndole un hermoso barquito. Esas fueron las primeras horas de paz mental que conoció el padre, después de meses de angustioso dolor. Esa noche pudo dormir. Al día siguiente mejoró su apetito. De allí en adelante, cada día dedicó un momento para convivir alegremente con su hijito. Su dolor se fue desvaneciendo y la felicidad retornó al hogar.',
+                    x: 'El hogar de los esposos Martínez estaba enfermo de tristeza. En contados meses habían fallecido los dos hijos menores, preciosos niños de pocos años de edad. El padre estaba deshecho por el dolor. Había perdido el apetito, y durante semanas no podía conciliar el sueño, su salud estaba completamente quebrantada. Pero cierto día el hijito de cuatro años que aún les quedaba, le dijo a su papá: "Papito, ¿por qué no juegas conmigo? Ayúdame a hacer un barquito”. Y durante dos horas el padre se entretuvo con su pequeño haciéndole un hermoso barquito. Esas fueron las primeras horas de paz mental que conoció el padre, después de meses de angustioso dolor. Esa noche pudo dormir. Al día siguiente mejoró su apetito. De allí en adelante, cada día dedicó un momento para convivir alegremente con su hijito. Su dolor se fue desvaneciendo y la felicidad retornó al hogar.',
                 },
                 {
                     t: "txt",
@@ -785,58 +785,35 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "El propósito supremo del matrimonio es la formación de la familia, con hijos que alegren el corazón de sus padres. La conocida frase de que “un hogar sin hijos es como un jardín sin flores”, afirma que la felicidad conyugal sólo puede ser completa con la presencia de hijos debidamente formados. Esto, sin embargo, no significa que cuando un matrimonio carece de armonía, la solución consiste en traer hijos al mundo. “Cuando los cónyuges no congenian y tienen dificultades en fusionar su personalidad, es mejor que resuelvan sus diferencias antes de traer deliberadamente otras vidas al hogar para compartir sus desgracias. No es justo que a un niño se lo traiga a un hogar donde reina la discordia” (H. Shryock, El Secreto de la Dicha Conyugal, pág. 217).",
                 },
+                { t: "sec", x: "1. La paternidad" },
                 {
                     t: "txt",
-                    x: "Además de un privilegio, la paternidad entraña también una sagrada responsabilidad que incluye mucho más que el brindar instrucción, ropa o comida a los hijos. Implica",
+                    x: "La experiencia de ser padres produce un gozo desbordante. La llegada de cada hijo es como si se tratara de un valioso obsequio, de una pieza única, que brinda contentamiento a sus poseedores. Efectivamente, los hijos son un regalo de Dios a los padres. Pero la paternidad, además de ser un gozo, es un privilegio que proporciona madurez y bendición a los padres. El hombre y la mujer se vuelven más tiernos, comprensivos y joviales cuando se entregan de corazón a la tarea de criar a un hijo. Y como los niños deben aprender de los mayores, también éstos pueden aprender grandes lecciones de sus hijos acerca de la vida, mientras se ocupan en educarlos.",
                 },
                 {
                     t: "txt",
-                    x: ". sobre todo formarlos para la vida, ayudarles a desarrollar un buen carácter y encender en ellos la chispa de un noble ideal. Y esta obra trascendente no sólo demanda el sano consejo, sino también el buen ejemplo de los padres. Esta es una tarea en la cual han de participar por igual tanto el padre como la madre, recordando que tendrán que dar cuenta a Dios de la manera en que cumplan tan sagrado cometido. GOZO, RESPONSABILIDAD, PRIVILEGIO: tal la experiencia de la paternidad.",
+                    x: "Además de un privilegio, la paternidad entraña también una sagrada responsabilidad que incluye mucho más que el brindar instrucción, ropa o comida a los hijos. Implica sobre todo formarlos para la vida, ayudarles a desarrollar un buen carácter y encender en ellos la chispa de un noble ideal. Y esta obra trascendente no sólo demanda el sano consejo, sino también el buen ejemplo de los padres. Esta es una tarea en la cual han de participar por igual tanto el padre como la madre, recordando que tendrán que dar cuenta a Dios de la manera en que cumplan tan sagrado cometido. GOZO, RESPONSABILIDAD y PRIVILEGIO; tal es la experiencia de la paternidad.",
                 },
-                { t: "sec", x: "El hijo que no llegó" },
+                { t: "sec", x: "2. El hijo que no llegó" },
                 {
                     t: "txt",
                     x: "Es frecuente encontrar familias compuestas por los padres y un solo hijo. Hubo intentos reiterados por aumentar el número de hijos, pero por diversos motivos, éstos nunca llegaron. En tal caso, cuánta sabiduría deben ejercer los padres, a fin de no echar a perder al hijo único con una sobrecarga afectiva que se concentre en su persona.",
                 },
                 {
                     t: "txt",
-                    x: "En otros casos, los esposos simplemente no han podido tener hijo alguno. Se han sometido pacientemente a tratamientos médicos, pero la concepción no se ha producido. El resultado :",
+                    x: "En otros casos, los esposos simplemente no han podido tener hijo alguno. Se han sometido pacientemente a tratamientos médicos, pero la concepción no se ha producido. El resultado es un lamentable sentimiento de frustración. Para los esposos que se encuentran en tal condición, qué solución tan sencilla y efectiva puedes ser la adopción de uno o más hijos. Procediendo con prudencia, acatando la ley vigente, y tomando en cuenta los factores de la edad (tanto de la criatura como de los padres adoptivos), la adopción de un hijo, fuera de ser una obra altamente humana y cristiana, puede llenar de felicidad la vida de los padres. Estos hijos, debidamente integrados en el círculo familiar, podrán responder con la misma medida de afecto que se les brinde y podrán ser una gran bendición en la sociedad.",
                 },
                 {
                     t: "txt",
-                    x: "es un lamentable sentimiento de frustración. PAIR los esposos que se encuentran en tal condición, qué",
+                    x: "Los cambios salidables que se producen en todo hogar cuando llegan los hijos, hacen aconsejable su adopción cuando no se los puede procrear.",
                 },
-                {
-                    t: "txt",
-                    x: "y CURSO BÍBLICO DE 1-2A PATERNIDAD llas eriallias, PrCOenco con",
-                },
-                {
-                    t: "txt",
-                    x: "O: LA VOZ DE LA ESPERANZA La experiencia de ser padres produce un gozo acatando la ley civil vigente, y tomando en cuenta los y Derechos reservados 2016 desbordante. La llegada de cada hijo es como si se factores de la edad (tanto de la criatura como de los Pas : tratara de un valioso obsequio, de una pieza única, padres adoptivos), la adopción de un hijo, fuera de o que brinda contentamiento a sus poseedores. ser una obra altamente humana y cristiana, puede pa Efectivamente, los hijos son un regalo de Dios a los llenar de felicidad la vida de los padres. Estos hijos, o padres. Pero la paternidad, además de ser un gozo, debidamente integrados en el círculo familiar, podrán = es un privilegio que proporciona madurez y responder con la misma medida de afecto que se les brinde y podrán ser una gran bendición en la sociedad.",
-                },
-                {
-                    t: "txt",
-                    x: "bendición a los padres. El hombre y la mujer se vuelven más tiernos, comprensivos y joviales cuando s La belleza",
-                },
-                {
-                    t: "txt",
-                    x: "0 == se entregan de corazón a la tarea de criar a un hijo. Los cambios saludables que se producen en todo",
-                },
-                {
-                    t: "txt",
-                    x: "'y de vivir EA Y como los niños deben aprender de los mayores, buen hogar cuando llegan los hijos hacen ps SANS también éstos pueden aprender grandes lecciones de aconsejable su adopción cuando no se los puede AH RS ii c ¡ i rocrear.",
-                },
-                { t: "sec", x: "Compañeros de los hijos" },
+                { t: "sec", x: "3. Compañeros de los hijos" },
                 {
                     t: "txt",
                     x: "La comunicación afectuosa entre padres e hijos crea el verdadero clima de una familia feliz. No puede existir amistad, unidad o armonía familiar si no existe una sana comunicación entre los miembros del hogar. Y eso que parece tan obvio y elemental, se descuida sin embargo con suma frecuencia, especialmente en las grandes urbes, donde la agitada vida produce cansancio y fatiga emocional entre la gente, indisponiéndola para la apacible vida familiar. Y así, por ejemplo, y es fácil encontrar al esposo, que al regresar a la casa por la noche, quizá se concentre en las redes sociales, mirando televisión, o el internet, sumido en silencio y desconectado del resto de los suyos. Comunicado con el mundo exterior mediante las noticias, pero incomunicado con el propio mundo de su hogar.",
                 },
-                { t: "sec", x: "Beneficios del companerismo familiar" },
-                { t: "lbl", x: "Señalemos concretamente algunos de los" },
-                {
-                    t: "txt",
-                    x: "beneficios del compañerismo entre padres e hijos:",
-                },
+                { t: "sec", x: "4. Beneficios del companerismo familiar" },
+                { t: "txt", x: "Señalemos concretamente algunos de los beneficios del compañerismo entre padres e hijos:" },
                 {
                     t: "txt",
                     x: "1. Los padres aprenden a conocer a sus hijos, a interpretar sus reacciones, anhelos e ideales. Los padres pasan a ser los mejores amigos de sus hijos y éstos de sus padres.",
@@ -865,14 +842,10 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "7. El hogar se convierte en el sitio más placentero de la tierra, con lo cual los esposos aseguran su fidelidad conyugal y los hijos rechazan los “atractivos” de la calle,",
                 },
-                { t: "sec", x: "Qué decir, qué hacer" },
-                {
-                    t: "open",
-                    x: "A veces los padres vacilan antes de ponerse a dialogar con sus hijos. “¿Qué tema conviene abordar?",
-                },
+                { t: "sec", x: "5. Qué decir, qué hacer" },
                 {
                     t: "txt",
-                    x: "Y si los chicos preguntan algo sobre el sexo, ¿qué les diremos?” Tales algunas de las preguntas que suelen formularse los padres. Y sin embargo, no deberían ser motivo de preocupación, porque con los hijos se debe proceder con lealtad, franqueza, confianza y amistad, atendiendo sus inquietudes sin crear tabúes innecesariamente. Los hijos quieren saber y aprender. Y si los padres están capacitados para ser sus maestros, ¿por qué disminuir tan importante función? Y si no poseen esta capacidad, ¿no deberian esforzarse para poseerla? Tanto el niño como el adolescente necesitan encontrar respuestas satisfactorias -de acuerdo con su edada sus interrogantes y a su sed de conocer.",
+                    x: "A veces los padres vacilan antes de ponerse a dialogar con sus hijos. “¿Qué tema conviene abordar? Y si los chicos preguntan algo sobre el sexo, ¿qué les diremos?” Tales algunas de las preguntas que suelen formularse los padres. Y sin embargo, no deberían ser motivo de preocupación, porque con los hijos se debe proceder con lealtad, franqueza, confianza y amistad, atendiendo sus inquietudes sin crear tabúes innecesariamente. Los hijos quieren saber y aprender. Y si los padres están capacitados para ser sus maestros, ¿por qué disminuir tan importante función? Y si no poseen esta capacidad, ¿no deberian esforzarse para poseerla? Tanto el niño como el adolescente necesitan encontrar respuestas satisfactorias -de acuerdo con su edada sus interrogantes y a su sed de conocer.",
                 },
                 {
                     t: "txt",
@@ -887,86 +860,108 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Después de haber considerado el tema de esta lección, usted como padre, o madre, comprenderá que el compañerismo con los hijos es indispensable para la felicidad familiar. El *vivir en familia” es una de las mayores delicias que puede experimentar un ser humano. Pero este clima de belleza hogareña no se produce por simple casualidad. Hay que crearlo y cultivarlo cada día, con espíritu de amor, de amistad, de comprensión y de perdón.",
                 },
-                { t: "txt", x: "ist E lavoz. or9 a más" },
                 {
                     t: "txt",
                     x: "Y dicho espíritu debe existir primeramente en el corazón de los padres. Los esposos deben expresarse mutuamente amor, amistad y comprensión. Y cuando exista entre ellos esta dulce comunicación conyugal, entonces sí será fácil lograr que los hijos participen de la misma modalidad.",
                 },
                 { t: "lbl", x: "Padre o madre, pregúntese usted:" },
+                {
+                    t: "open",
+                    n: 1,
+                    x: "¿Soy realmente amigo de mi cónyuge? ¿se dan cuenta de ello mis hijos?",
+                },
+                {
+                    t: "open",
+                    n: 2,
+                    x: "¿Qué hago yo para mantener en mi hogar un clima saludable de amistad con mis hijos?",
+                },
+                {
+                    t: "open",
+                    n: 3,
+                    x: "¿Soy amigo de mis hijos? ¿Dedico algún tiempo para conversar, jugar, pasear y trabajar con ellos?",
+                },
+                {
+                    t: "open",
+                    n: 4,
+                    x: "¿Se gozan en mi compañía mis hijos, o la rehuyen prefiriendo otras compañías ajenas al hogar?",
+                },
+                {
+                    t: "open",
+                    n: 5,
+                    x: "¿Mis hijos son confidentes conmigo? ¿Soy comprensivo con ellos, y estoy capacitado para aconsejarlos en todos sus problemas?",
+                },
+                {
+                    t: "q",
+                    n: 6,
+                    x: "Si tenemos dificultad para criar a nuestros hijos, ¿no será porque hemos dejado de ser sus amigos?",
+                },
+                {
+                    t: "open",
+                    n: 7,
+                    x: "¿Soy justo en el trato con mis hijos, o tengo mis preferidos?",
+                },
+                {
+                    t: "open",
+                    n: 8,
+                    x: "Como padre o madre, ¿me preparo lo suficiente para saber conversar con mis hijos aunque ellos tengan una mayor instrucción?",
+                },
                 { t: "lbl", x: "Usted hijo, pregúntese:" },
-                { t: "open", x: "¿Acepto la amistad de mis padres? ¿Soy" },
+                { 
+                    t: "open", 
+                    n: 1,
+                    x: "¿Acepto la amistad de mis padres? ¿Soy confidente con ellos?" 
+                },
+                { 
+                    t: "open", 
+                    n: 2,
+                    x: "¿Soy amigable y compañero con mis hermanos?" 
+
+                },
+                {
+                    t: "open",
+                    n: 3,
+                    x: "¿Gozo estando en casa, o prefiero estar con mis amigos, lejos de mis padres?",
+                },
+                {
+                    t: "open",
+                    n: 4,
+                    x: "¿Soy cariñoso y respetuoso con mis padres, al punto de que ellos se sienten gozosos a mi lado?",
+                },
+                {
+                    t: "open",
+                    n: 5,
+                    x: "Cuando ellos planean salir de vacaciones, ¿los acompaño gustosamente?",
+                },
                 {
                     t: "txt",
                     x: "Mientras usted medita en las preguntas precedentes y toma las mejores resoluciones en relación con ellas, le invitamos a continuar estudiando las cinco lecciones restantes de nuestro curso.",
                 },
                 {
-                    t: "open",
-                    x: "¿Se gozan en mi compañía mis hijos, o la ¿Mis hijos son confidentes conmigo? ¿Soy",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "txt",
-                    x: "- Si tenemos dificultad para criar a nuestros hijos,",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "El propósito supremo del matrimonio es la ___ de la ___ con hijos que alegren el corazón de sus ___.",
                 },
                 {
-                    t: "open",
-                    x: "¿Soy justo en el trato con mis hijos, o tengo mis • Como padre o madre, ¿me preparo lo suficiente, ¿Soy realmente amigo de mi cónyuge? cuenta de ello mis hijos?",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "El ___ una de las mayores delicias que puede ___ un ser humano.",
                 },
                 {
-                    t: "open",
-                    x: "¿Qué hago yo para mantener en mi hogar un clima saludable de amistad con mis hijos?",
-                },
-                {
-                    t: "open",
-                    x: "¿Soy amigo de mis hijos? ¿Dedico algún tiempo para conversar, jugar, pasear y trabajar con ellos?",
-                },
-                {
-                    t: "open",
-                    x: "rehuyen prefiriendo otras compañías ajenas al hogar?",
-                },
-                {
-                    t: "open",
-                    x: "comprensivo con ellos, y estoy capacitado para aconsejarlos en todos sus problemas?",
-                },
-                {
-                    t: "open",
-                    x: "¿no será porque hemos dejado de ser sus amigos?",
-                },
-                {
-                    t: "open",
-                    x: "para saber conversar con mis hijos aunque ellos tengan una mayor instrucción?",
-                },
-                { t: "open", x: "¿Soy amigable y compañero con mis hermanos?" },
-                {
-                    t: "open",
-                    x: "¿Gozo estando en casa, o prefiero estar con mis amigos, lejos de mis padres?",
-                },
-                {
-                    t: "open",
-                    x: "¿Soy cariñoso y respetuoso con mis padres, al punto de que ellos se sienten gozosos a mi lado?",
-                },
-                {
-                    t: "open",
-                    x: "Cuando ellos planean salir de vacaciones, ¿los acompaño gustosamente?",
-                },
-                {
-                    t: "open",
-                    x: "El propósito supremo del matrimonio es la <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "txt",
-                    x: "con hijos que alegren el corazón de sus una de las mayores delicias que puede un ser humano.",
-                },
-                {
-                    t: "open",
-                    x: "Los esposos deben expresarse mutuamente, <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "txt",
-                    x: "II. Si la declaración es verdadera, escriba V; y si es falsa, escriba F.",
+                    t: "q",
+                    n: 3,
+                    x: "Complete la siguiente frase:",
+                    blank: "Los esposos deben expresarse mutuamente ___, ___ y ___.",
                 },
                 {
                     t: "vf",
-                    x: "Marque V (verdadero) o F (falso)",
+                    n: 4,
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "Cuando los cónyuges no congenian, es mejor que resuelvan sus diferencias antes de traer hijos al mundo.",
                         "La paternidad es un privilegio que proporciona madurez y bendición a los padres.",
