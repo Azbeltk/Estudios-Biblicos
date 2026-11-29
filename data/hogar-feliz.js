@@ -866,27 +866,27 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 { t: "lbl", x: "Padre o madre, pregúntese usted:" },
                 {
-                    t: "open",
+                    t: "q",
                     n: 1,
                     x: "¿Soy realmente amigo de mi cónyuge? ¿se dan cuenta de ello mis hijos?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 2,
                     x: "¿Qué hago yo para mantener en mi hogar un clima saludable de amistad con mis hijos?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 3,
                     x: "¿Soy amigo de mis hijos? ¿Dedico algún tiempo para conversar, jugar, pasear y trabajar con ellos?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 4,
                     x: "¿Se gozan en mi compañía mis hijos, o la rehuyen prefiriendo otras compañías ajenas al hogar?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 5,
                     x: "¿Mis hijos son confidentes conmigo? ¿Soy comprensivo con ellos, y estoy capacitado para aconsejarlos en todos sus problemas?",
                 },
@@ -896,39 +896,39 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Si tenemos dificultad para criar a nuestros hijos, ¿no será porque hemos dejado de ser sus amigos?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 7,
                     x: "¿Soy justo en el trato con mis hijos, o tengo mis preferidos?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 8,
                     x: "Como padre o madre, ¿me preparo lo suficiente para saber conversar con mis hijos aunque ellos tengan una mayor instrucción?",
                 },
                 { t: "lbl", x: "Usted hijo, pregúntese:" },
                 { 
-                    t: "open", 
+                    t: "q", 
                     n: 1,
                     x: "¿Acepto la amistad de mis padres? ¿Soy confidente con ellos?" 
                 },
                 { 
-                    t: "open", 
+                    t: "q", 
                     n: 2,
                     x: "¿Soy amigable y compañero con mis hermanos?" 
 
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 3,
                     x: "¿Gozo estando en casa, o prefiero estar con mis amigos, lejos de mis padres?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 4,
                     x: "¿Soy cariñoso y respetuoso con mis padres, al punto de que ellos se sienten gozosos a mi lado?",
                 },
                 {
-                    t: "open",
+                    t: "q",
                     n: 5,
                     x: "Cuando ellos planean salir de vacaciones, ¿los acompaño gustosamente?",
                 },
@@ -1003,7 +1003,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t:"sec", x: "1.1 ¿Cuándo Comenzar?"},
                 {
                     t: "txt",
-                    x: "Cierta vez una joven madre concurrió con su hijito a consultar a un pedagogo.\n—Deseo saber —dijo la señora- ¿Cuándo debo iniciar la educación de Carlitos?\n—¿Qué edad tiene su niño, Sra. Gutiérrez? —preguntó el profesional\n—Cinco años —repuso la madre.\nEl pedagogo hizo una pequeña cuenta y repuso:\n—Calculo que la educación de Carlitos debió haber empezado hace 20 años.\n—¿Cómo? No entiendo —dijo extrañada la madre.\n-Si señora, la educación de su hijo debió haber empezado muchos años atrás con la preparación suya, para ser la primera maestra de Carlitos.",
+                    x: "Cierta vez una joven madre concurrió con su hijito a consultar a un pedagogo.\n—Deseo saber —dijo la señora— ¿Cuándo debo iniciar la educación de Carlitos?\n—¿Qué edad tiene su niño, Sra. Gutiérrez? —preguntó el profesional\n—Cinco años —repuso la madre.\nEl pedagogo hizo una pequeña cuenta y repuso:\n—Calculo que la educación de Carlitos debió haber empezado hace 20 años.\n—¿Cómo? No entiendo —dijo extrañada la madre.\n—Si señora, la educación de su hijo debió haber empezado muchos años atrás con la preparación suya, para ser la primera maestra de Carlitos.",
                 },
                 {
                     t: "txt",
@@ -1046,7 +1046,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: 'En medio de una dinámica tal, la escuela del hogar irá desarrollando en los hijos otros rasgos nobles de carácter, tales como el valor, el honor, el amor al trabajo, la cortesia, etc, Estas metas constituyen el anhelo más acariciado de los maestros del hogar, y para lograrlas nunca se recalcará lo suficiente la importancia que tiene el ejemplo de los padres. "La actitud de los padres no tarda en ser la actitud de los hijos. Si el padre y la madre son siempre corteses entre sí, los niños propenderán a serlo también. Las cosas que nunca se hacen en el hogar, rara vez llegan a ser hábitos de los niños. No es lo que se les dice que hagan o que no hagan, sino lo que oyen y ven, lo que afecta el desarrollo de la personalidad. No hay nada que los niños se deleiten más en hacer, que aquello que hace su padre y su madre. Y el poder del ejemplo supera de tal manera al del precepto que si podemos valernos de sólo uno de ellos, habremos de elegir forzosamente el primero: el ejemplo” (¿Basta el Ámor?, pág. 27). Por lo tanto, la lección más importante y objetiva de todas las que deben impartir los padres es el ejemplo de sus propias vidas.',
                 },
-                { t: "sec", x: "Amor y disciplina" },
+                { t: "sec", x: "2. Amor y disciplina" },
                 {
                     t: "txt",
                     x: 'El amor y la disciplina son ingredientes indispensables de la fórmula ideal para regir la escuela del hogar. "Y vosotros, padres, no provoquéis a lira a vuestros hijos, sino criadlos en disciplina”, dice la Biblia en {{Efesios 6:4}}.',
@@ -1147,28 +1147,28 @@ window.CURSOS["hogar-feliz"] = {
             items: [
                 {
                     t: "txt",
-                    x: "Na lección anterior nos mostró al hogar como un aula bulliciosa, como un taller de aprendizaje, como una fragua que forja los espíritus, como un faro que orienta y encauza por buenos rumbos las energías de los hijos. En la presente haremos resaltar en forma más destacada, el sublime papel de los empresarios del hogar: los padres, ese hombre y esa mujer.",
+                    x: "La lección anterior nos mostró al hogar como un aula bulliciosa, como un taller de aprendizaje, como una fragua que forja los espíritus, como un faro que orienta y encauza por buenos rumbos las energías de los hijos. En la presente haremos resaltar en forma más destacada, el sublime papel de los empresarios del hogar: los padres, ese hombre y esa mujer.",
                 },
+                {t:"sec",x: "1. Los Empresarios del Hogar"},
                 {
                     t: "txt",
                     x: "Los padres, al ser los empresarios del hogar, lo son también de la comunidad. Si ellos fracasan en su a empresa, la vida de la comunidad Pl se hará insegura, pues crecerá el OS vicio, la delincuencia y la inmoralidad. El éxito de los padres no consiste tanto en honores y riquezas logrados a lo largo de la vida, sino en formar a sus hijos como hombres y mujeres de bien. ¡Esta es la gran empresa de los padres!",
                 },
+                {t:"sec",x: "2. La Administración doméstica"},
                 {
                     t: "txt",
                     x: "Un problema básico que deben resolver los empresarios del hogar es la administración doméstica. Analizaremos sólo dos aspectos de la misma: las finanzas y el tiempo. Si se los atiende adecuadamente, el hogar navegará por aguas tranquilas. Por el contrario, si se descuida la importancia que tienen, pueden llevar al hogar por aguas turbias de tensión y desdicha.",
                 },
+                {t:"sec",x: "2.1 Las Finanzas"},
                 {
                     t: "txt",
-                    x: "El éxito de cualquier empresa está ligado estrechamente a las finanzas. El desorden administrativo produce inseguridad, cesación de pagos y finalmente los Y»",
-                },
-                {
-                    t: "txt",
-                    x: "inevitables conflictos humanos, porque se trata de localizar al culpable. ¿Es el gerente, son los administradores, o los obreros? Lo mismo ocurre en la empresa del hogar. Cuando se acumulan las cuentas y el dinero no alcanza, aumentan las tensiones y comienzan las recriminaciones mutuas. El esposo culpa a su esposa que no sabe administrar; ésta a su vez le señala al marido su incapacidad de ganar más dinero, de tener un mejor empleo, etc. Las relaciones mutuas se enfrían y una atmósfera opresiva envuelve a toda la familia.",
+                    x: "El éxito de cualquier empresa está ligado estrechamente a las finanzas. El desorden administrativo produce inseguridad, cesación de pagos y finalmente los inevitables conflictos humanos, porque se trata de localizar al culpable. ¿Es el gerente, son los administradores, o los obreros? Lo mismo ocurre en la empresa del hogar. Cuando se acumulan las cuentas y el dinero no alcanza, aumentan las tensiones y comienzan las recriminaciones mutuas. El esposo culpa a su esposa que no sabe administrar; ésta a su vez le señala al marido su incapacidad de ganar más dinero, de tener un mejor empleo, etc. Las relaciones mutuas se enfrían y una atmósfera opresiva envuelve a toda la familia.",
                 },
                 {
                     t: "txt",
                     x: 'Quizá en el fondo, ninguno de los esposos sea culpable. Probablemente él contrajo compromisos financieros por su cuenta, sin el conocimiento de su esposa, y otro tanto hizo ella. ¡Cuán importante es la administración adecuada del dinero! Es necesario que ambos esposos planeen los gastos y se pregunten: ¿Cuánto podemos gastar en alimentación, ropa, alquiler, viajes, salud, etc.? A medida que las cifras se van colocando en cada rubro, una sensación de realidad y responsabilidad se apodera de ambos. Se ha puesto orden en el caos. El torrente amenazador ha sido controlado y canalizado para estimular la gozosa cooperación de ambos cónyuges. Nuestro Señor se refirió a esta buena práctica de planear los gastos con estas palabras: "¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla?” ({{Lucas 14:28}}).',
                 },
+                {t:"sec",x: "2.2 El Tiempo"},
                 {
                     t: "txt",
                     x: "Al hablar de administración casi siempre se piensa en dinero, sin tener en cuenta que el tiempo es también un precioso capital que debe utilizarse con sabiduría y método. Alguien ha dicho que no debemos desperdiciarlo porque es la trama de la vida. Y tenía mucha razón.",
@@ -1179,36 +1179,16 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El otro no menos pernicioso es el excesivo control.",
+                    x: "El otro no menos pernicioso es el excesivo control. Una orden sigue a la otra; una tarea agrega a la otra su carga de rutina. Pareciera como si un rato de esparcimiento estuviera fuera de lugar. En esto también los esposos debieran detenerse y planear con equilibrio las actividades de la familia. Un programa equilibrado incluirá estudio, trabajo, esparcimiento, cultivo espiritual, horas para comer y dormir, etc. También es necesario planear cuidadosamente las vacaciones.",
                 },
                 {
                     t: "txt",
-                    x: "Una orden sigue a la otra; una tarea agrega a la otra su carga de rutina. Pareciera como si un rato de esparcimiento estuviera fuera de lugar. En esto también los esposos debieran detenerse y planear con equilibrio las actividades de la familia. Un programa equilibrado incluirá estudio, trabajo, esparcimiento, cultivo espiritual, horas para comer y dormir, etc. También es necesario planear cuidadosamente las vacaciones.",
+                    x: "Un estudio muestra que un hijo hasta los 18 años, descontando un poco más de 8 horas por día de sueño, vive unas 105,000 horas posibles de ser llenadas con actividades. Si calculamos las horas que pasa en la escuela o colegio entre los 5 y 18 años, nos dará unas 13,000 horas aproximadamente. Además dedicará 13,000 horas para comer y 6,000 horas a la higiene personal. Finalmente, se considera que en 18 años puede pasar unas 1,000 horas en la iglesia o en ejercicios espirituales. Sin detenerse a analizar demasiado, muchos padres piensan que sus hijos pasan la mayor parte del tiempo en la escuela, pero los números nos muestran lo contrario, De 105,000 horas, sólo 33,000 pasa el hijo en las actividades mencionadas, y nada menos que las 72,000 horas restantes para ser sabiamente administradas. Si no lo ha hecho todavía, ¿no le parece que debería planear la administración de esas horas?",
                 },
-                { t: "lbl", x: "Un estudio muestra que un hijo hasta los 18" },
+                {t:"sec",x: "3. El Papel de la Madre"},
                 {
                     t: "txt",
-                    x: "años, descontando un poco más de 8 horas por día de sueño, vive unas 105,000 horas",
-                },
-                { t: "txt", x: ". posibles de ser llenadas con actividades." },
-                { t: "lbl", x: "£ Si calculamos las horas que pasa en la" },
-                {
-                    t: "txt",
-                    x: "E escuela o colegio entre los 5 y 18 años, nos dará unas 13,000 horas",
-                },
-                { t: "lbl", x: "Ñ 1 aproximadamente. Además dedicará" },
-                { t: "lbl", x: "Sd 13,000 horas para comer y 6,000" },
-                {
-                    t: "txt",
-                    x: "horas a la higiene personal. Finalmente, se considera que en 18 años puede pasar unas 1,000 horas en la iglesia o en ejercicios espirituales. Sin detenerse a analizar demasiado, muchos padres piensan que sus hijos pasan la mayor parte del tiempo en la escuela, pero los números nos muestran lo contrario, De 105,000 horas, sólo 33,000 pasa el hijo en las actividades mencionadas, y nada menos que las 72,000 horas restantes para ser sabiamente administradas. Si no lo ha hecho todavía, ¿no le parece que debería planear la administración de esas horas?",
-                },
-                {
-                    t: "txt",
-                    x: "A la madre podemos describirla, pero es muy difícil definirla. Algunas de las páginas más hermosas de la literatura universal lo han intentado.",
-                },
-                {
-                    t: "txt",
-                    x: "Y siempre pareciera que falta mucho por decir: Quedan tantos sentimientos de gratitud, de amor, de admiración que no alcanzan a expresar las palabras.",
+                    x: "A la madre podemos describirla, pero es muy difícil definirla. Algunas de las páginas más hermosas de la literatura universal lo han intentado. Y siempre pareciera que falta mucho por decir: Quedan tantos sentimientos de gratitud, de amor, de admiración que no alcanzan a expresar las palabras.",
                 },
                 {
                     t: "txt",
@@ -1226,6 +1206,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Una madre tal gozará de las más estimulantes satisfacciones a medida que avance por la existencia en compañía de sus hijos.",
                 },
+                {t:"sec",x: "4. El Papel del Padre"},
                 {
                     t: "txt",
                     x: "Al igual que a la madre, muchas veces no se valora al padre hasta que se lo pierde. Lleno de abnegación y fortaleza, se constituye por propia gravitación en el eje y motor de la familia. Lo da todo sin reclamar reconocimiento, porque considera que no podría hacer menos por los suyos.",
@@ -1234,30 +1215,20 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Una filosofía popular apunta lo siguiente en cuanto a cómo considera a veces el hijo a su padre:",
                 },
-                {
-                    t: "txt",
-                    x: 'Entre los 4 y 6 años: "Papá es un sabio. ¡Sabe todo lo que le pregunto!”',
-                },
+                { t: "lbl", x: "Entre los 4 y 6 años:" },
+                { t: "txt", x: '"Papá es un sabio. ¡Sabe todo lo que le pregunto!”',},
                 { t: "lbl", x: "Entre los 7 y 10 años:" },
                 { t: "txt", x: "“Papá lo puede todo. ¡Qué fuerza tiene!”" },
-                {
-                    t: "txt",
-                    x: 'Entre los 10 y 14 años: "¡Hum! Me parece que papá y se equivoca en algunas cosas”.',
-                },
+                { t: "lbl", x: "Entre los 10 y 14 años:" },
+                { t: "txt", x: '"¡Hum! Me parece que papá y se equivoca en algunas cosas”.',},
                 { t: "lbl", x: "Entre los 14 y 18 años:" },
                 { t: "txt", x: "“¿Papá? ¡Es un hombre chapado a la antigua'”" },
-                {
-                    t: "txt",
-                    x: "Entre los 18 y 25 años: “¡Pobre viejo! Está completamente pasado de moda”.",
-                },
-                {
-                    t: "txt",
-                    x: "A los 30 años, cuando las preocupaciones han dejado ya algunas arrugas en su frente, el hijo dice: “¡Qué problema! ¡Tal vez debiera consultar con papá!”",
-                },
-                {
-                    t: "txt",
-                    x: 'A los 40 años, el padre ya ha muerto. Las canas comienzan a platear la cabellera del hijo. Este exclama lleno de nostalgia y admiración: "¡Mi padre fue un sabio, lástima que no supe apreciarlo!”',
-                },
+                { t: "lbl", x: "Entre los 18 y 25 años:" },
+                { t: "txt", x: "“¡Pobre viejo! Está completamente pasado de moda”.",},
+                { t: "lbl", x: "A los 30 años:" },
+                { t: "txt", x: "Cuando las preocupaciones han dejado ya algunas arrugas en su frente, el hijo dice: “¡Qué problema! ¡Tal vez debiera consultar con papá!”",},
+                { t: "lbl", x: "A los 40 años:" },
+                { t: "txt", x: 'El padre ya ha muerto. Las canas comienzan a platear la cabellera del hijo. Este exclama lleno de nostalgia y admiración: "¡Mi padre fue un sabio, lástima que no supe apreciarlo!”',},
                 {
                     t: "open",
                     x: "¿Por qué ha de ser asi? ¿Por qué no aprender a valorar las virtudes del padre y escuchar sus consejos respaldados por su larga experiencia?",
@@ -1275,6 +1246,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: 'Amigos padres: ustedes desean ser padres de éxito. Para ello les sugerimos pedir la bendición del Cielo. Dios estará junto a ustedes en el papel más importante que se les haya confiado en la vida. Como empresarios del hogar, actuando en estrecha colaboración mutua —tanto en la hora de la alegría como del dolor—, les asiste la divina promesa que dice: "No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré, siempre te sustentaré con la diestra de mi justicia” ({{Isaías 41:10}})',
                 },
+                {t:"sec",x: "5. Honra a tu Padre y a tu Madre"},
                 {
                     t: "txt",
                     x: "Digamos también dos palabras sobre los hijos. A ellos fue dado el único mandamiento que contiene una promesa: “Honra a tu padre y a tu madre, para que tus días se alarguen en la tierra que Jehová tu Dios te da” ({{Éxodo 20:12}}).",
@@ -1284,50 +1256,32 @@ window.CURSOS["hogar-feliz"] = {
                     x: "Honrar a aquellos que nos trajeron a la existencia es el privilegio de todo hijo. Y, ¿qué es el honrar, sino amar, respetar y demostrar el espiritu de gratitud? Estimado alumno: Como hijos debemos honrar a nuestros padres y dignificarlos. Y si usted ya no tiene el gozo de su presencia, todavía puede honrarlos viviendo una vida honesta, como ellos desearían si viviesen. Así honrará su memoria.",
                 },
                 {
-                    t: "txt",
-                    x: "Una compilación especial ») de los artistas que apoyan y;",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "txt",
-                    x: "AUDIO CD GRATIS, paz pm j solo $4, 95 para cubrir ¿2 es gastos de envío y manejo, —* Varios artioian selecíia",
-                },
-                { t: "txt", x: "-—Q Prueba mm escrita a UL pad" },
-                {
-                    t: "open",
-                    x: "El éxito de los padres no consiste tanto en <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "El éxito de los padres no consiste tanto en ___ y ___ logrados a lo largo de la vida, sino en ___ a sus ___ como hombres y mujeres de bien.",
                 },
                 {
-                    t: "txt",
-                    x: "logrados a lo a sus como hombres y largo de la vida, sino en mujeres de bien.",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "Dichosos los padres cuya ___ y ___ interpreten para el niño, el ___, la ___ y la ___ de Dios",
                 },
                 {
-                    t: "open",
-                    x: "Dichosos los padres cuya y <i>(escriba las palabras que faltan)</i>",
-                },
-                { t: "txt", x: "interpreten para el niño, el" },
-                {
-                    t: "txt",
-                    x: "II. Si la declaración es verdadera, escriba Y; y sies falsa, escriba F.",
-                },
-                {
-                    t: "open",
-                    x: "Los esposos deben planear juntos los gastos de la casa. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "Los hijos deben gastar su tiempo sin el control u orientación de sus padres. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "Un programa equilibrado incluirá estudio, trabajo, cultivo espiritual, esparcimiento, etc. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "El más alto honor dado por Dios a la mujer es el privilegio de ser madre. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "La autoridad del padre emana de la fuerza que le otorga su conducta ejemplar. <i>(escriba las palabras que faltan)</i>",
+                    t: "vf",
+                    n: 3,
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    li: [
+                        "Los esposos deben planear juntos los gastos de la casa.",
+                        "Los hijos deben gastar su tiempo sin el control u orientación de sus padres.",
+                        "Un programa equilibrado incluirá estudio, trabajo, cultivo espiritual, esparcimiento, etc.",
+                        "El más alto honor dado por Dios a la mujer es el privilegio de ser madre.",
+                        "La autoridad del padre emana de la fuerza que le otorga su conducta ejemplar.",
+                    ],
                 },
             ],
             actividades: [
@@ -1345,10 +1299,10 @@ window.CURSOS["hogar-feliz"] = {
             items: [
                 {
                     t: "txt",
-                    x: "e todos los tesoros que poseemos los mortales, ninguno tiene mayor valor que la vida misma y la salud que de ella se deriva. Por eso cuando los padres y los hijos gozan de buena salud, pueden considerarse dichosos y poseedores de una gran fortuna. Pero cuando la enfermedad llama a la puerta del hogar, desgasta las energías y agota la economía de la familia, entonces la felicidad también se afecta.",
+                    x: "De todos los tesoros que poseemos los mortales, ninguno tiene mayor valor que la vida misma y la salud que de ella se deriva. Por eso cuando los padres y los hijos gozan de buena salud, pueden considerarse dichosos y poseedores de una gran fortuna. Pero cuando la enfermedad llama a la puerta del hogar, desgasta las energías y agota la economía de la familia, entonces la felicidad también se afecta.",
                 },
-                { t: "sec", x: "Enemigos de la salud" },
-                { t: "sec", x: "Enemigo jo" },
+                { t: "sec", x: "1. Enemigos de la salud" },
+                { t: "sec", x: "1.1 Enemigo N° 1" },
                 {
                     t: "txt",
                     x: "La hermosa muchacha acababa de ser elegida reina del colegio secundario al cual asistía. Tan feliz estaba que a la noche siguiente fue a celebrar el triunfo con su novio. Poco después de la medianoche el teléfono suena en la casa del padre de la joven, y se le comunica que se presente en cierto lugar donde había ocurrido un accidente. Á los pocos minutos, en plena ruta, debajo de un automóvil, el padre encontró sin vida los cuerpos de su hija y de su novio.",
@@ -1361,23 +1315,12 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Con su botella predilecta, el padre había provocado la muerte de su propia hija y de su novio. ¡Cuántas botellas semejantes a ésa, conservadas inocentemente en la casa, están siendo causa de ruina para un incontable número de hogares! El alcohol está ensangrentando nuestras carreteras, llevando miseria a familias enteras, provocando problemas sociales y estropeando la salud y la felicidad de sus consumidores. Aun utilizadas en “dosis moderadas”, las bebidas embriagantes constituyen una amenaza permanente contra el bienestar del individuo y de los hogares.",
                 },
-                { t: "sec", x: "Enemigo no" },
-                { t: "txt", x: "Otro enemigo mp le salud es el tabaco." },
-                {
-                    t: "open",
-                    x: "¿Sabía usted que las dos principales causas de muerte en nuestros paises son las enfermedades cardiovasculares y el cáncer?",
+                { t: "sec", x: "1.2 Enemigo N° 2" },
+                { t: "txt", x: "Otro enemigo mp le salud es el tabaco. ¿Sabía usted que las dos principales causas de muerte en nuestros paises son las enfermedades cardiovasculares, el cáncer? Y además, ¿sabía que estos dos males guardan una estrecha relación con el consumo de tabaco? Esto significa que quien se abstiene de fumar conserva mejor su salud y prolonga su vida. En efecto, según la información estadística sobre la materia, una persona que fuma durante tres décadas de 30 a 35 cigarrillos por día acorta su vida en un promedio de 11 años, además de haber afectado su salud durante esas tres décadas. R",
                 },
                 {
                     t: "txt",
-                    x: "Y además, ¿sabía que estos dos males guardan una estrecha relación con el consumo de tabaco? Esto significa que quien se abstiene de fumar conserva mejor su salud y prolonga su vida. En efecto, según la información estadística sobre la materia, una persona que fuma durante tres décadas de 30 a 35 cigarrillos por día acorta su vida en un promedio de 11 años, además de haber afectado su salud durante esas tres décadas. R",
-                },
-                {
-                    t: "txt",
-                    x: "La nicotina contenida en el tabaco es un veneno casi tan fuerte como el cianuro, tanto que si se destilara la que hay en sólo tres cigarrillos, se obtendría una dosis letal para el organismo humano.",
-                },
-                {
-                    t: "txt",
-                    x: "Además, la nicotina es el alcaloide responsable del enviciamiento del fumador, del cual es tan dificil liberarse. Por otro lado, por el efecto vasoconstrictor que tiene, la nicotina enferma el sistema cardiovascular, recarga el trabajo del corazón y favorece el paro cardíaco.",
+                    x: "La nicotina contenida en el tabaco es un veneno casi tan fuerte como el cianuro, tanto que si se destilara la que hay en sólo tres cigarrillos, se obtendría una dosis letal para el organismo humano. Además, la nicotina es el alcaloide responsable del enviciamiento del fumador, del cual es tan dificil liberarse. Por otro lado, por el efecto vasoconstrictor que tiene, la nicotina enferma el sistema cardiovascular, recarga el trabajo del corazón y favorece el paro cardíaco.",
                 },
                 {
                     t: "txt",
@@ -1387,7 +1330,7 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Quien desee gozar de buena salud y quiera ahuyentar la enfermedad de su hogar, hará bien en abstenerse —-él con los suyos- del consumo de tabaco en cualquiera de sus formas. Los padres deben comenzar dando el ejemplo. Y no importa cuán aceptable y moderna parezca la costumbre de fumar, tanto el hombre como la mujer que fuman están atentando contra su salud y su felicidad, contra el bienestar de su hogar y contra su economía familiar. Feliz de aquel que no fuma, o de aquel que ejerciendo su fuerza de voluntad, abandona su hábito tabáquico por el bien propio y el de sus seres amados.",
                 },
-                { t: "sec", x: "Enemigo no" },
+                { t: "sec", x: "1.3 Enemigo N° 3" },
                 {
                     t: "txt",
                     x: "Otro enemigo que no podemos pasar por alto, son las drogas. La drogadicción constituye un dramático azote para muchos países. Está destruyendo hogares enteros, especialmente la vida de jóvenes que se inutilizan a sí mismos, cuando podrían disfrutar de buena salud h física, moral y mental. Cuánto deberían cuidar los padres las amistades ,.>, AS de sus hijos y el modo en que ¿35 a usan su tiempo libre, porque es entre las malas compañías y en los momentos de ocio , cuando el adolescente cs puede verse arrastrado hacia el vicio y la corrupción de las buenas costumbres.",
@@ -1400,130 +1343,117 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Sí, nuestro cuerpo es morada del Espiritu divino; es santo; es propiedad de Dios. No podemos maltratarlo sin apenar al Creador. Cada vez que nuestro organismo recibe en su seno sustancias tóxicas, queda afectada nuestra relación con Dios, a la vez que enferma nuestra salud física y espiritual.",
                 },
-                { t: "sec", x: "Hábitos del buen yvivie" },
+                { t: "sec", x: "2. Hábitos del buen vivir" },
                 {
-                    t: "lbl",
-                    x: "Nuestra felicidad está condicionada a los hábitos",
+                    t: "txt",
+                    x: "Nuestra felicidad está condicionada a los hábitos de vida que cultivemos. Si en un hogar reina el orden, y no sólo hay un lugar para cada cosa, sino también un tiempo para cada tarea, la marcha general del hogar será exitosa y armoniosa. De ahí que, por ejemplo, sea de gran importancia tener:",
                 },
                 {
                     t: "txt",
-                    x: "de vida que cultivemos. Si en un hogar reina el orden, y no sólo hay un lugar para cada cosa, sino también un tiempo para cada tarea, la marcha general del hogar será exitosa y armoniosa. De ahí que, por ejemplo, sea de gran importancia tener:",
+                    x: "<b>a. Una hora más o menos fija para las comidas del día.</b> Comer a cualquier hora, o estar masticando la, “alguna cosita” durante todo el día, es una costumbre dañina para la salud.",
                 },
                 {
                     t: "txt",
-                    x: "a. Una hora más o menos fija para las comidas del día, Comer a cualquier hora, o estar masticando la, “alguna cosita” durante todo el día, es una costumbre dañina para la salud.",
+                    x: "<b>b. Un tiempo adecuado destinado al descanso.</b> Acostarse tarde por la noche, para levantarse temprano a la mañana siguiente, es minar las energías físicas y nerviosas del organismo. La falta del descanso necesario a menudo es causa de irritabilidad y roces entre los miembros de la familia. El cuerpo cansado no rinde en el trabajo, ni brinda felicidad en el hogar. En todo hogar se deben inculcar y cultivar buenos hábitos de vida: de orden, de alimentación, de trabajo, de estudio, de descanso, de higiene, de responsabilidad, de ahorro, de recreación y de buenos modales. Sin estos hábitos el hogar se convierte en un caos. Con ellos el hogar goza de salud y de contentamiento.",
                 },
                 {
                     t: "txt",
-                    x: "b. Un tiempo adecuado destinado al descanso. Acostarse tarde por la noche, para levantarse temprano a la mañana siguiente, es minar las energías físicas y nerviosas del organismo. La falta del descanso necesario a menudo es causa de irritabilidad y roces entre los miembros de la familia. El cuerpo cansado no rinde en el trabajo, ni brinda felicidad en el hogar. En todo hogar se deben inculcar y cultivar buenos hábitos de vida: de orden, de alimentación, de trabajo, de estudio, de descanso, de higiene, de responsabilidad, de ahorro, de recreación y de buenos modales. Sin estos hábitos el hogar se convierte en un caos. Con ellos el hogar goza de salud y de contentamiento.",
+                    x: "<b>c. Control sobre la mente.</b> Entre los hábitos del buen vivir, el modo de pensar es de capital importancia. En realidad, somos lo que pensamos. Si deseamos tener un hogar feliz, padres e hijos debemos tener pensamientos de esta naturaleza: optimistas, alegres, positivos. Es imposible labrar un hogar dichoso mientras abriguemos pensamientos tristes y negativos. Por otra parte, conviene recordar que la mente influye sobre el cuerpo. El espíritu alegre favorece la salud. En cambio, el espiritu amargado y el corazón angustiado alteran el buen funcionamiento del organismo.",
                 },
-                {
-                    t: "txt",
-                    x: "c. Control sobre la mente. Entre los hábitos del buen vivir, el modo de pensar es de capital importancia.",
-                },
-                {
-                    t: "txt",
-                    x: "En realidad, somos lo que pensamos. Si deseamos tener un hogar feliz, padres e hijos debemos tener pensamientos de esta naturaleza: optimistas, alegres, positivos. Es imposible labrar un hogar dichoso mientras abriguemos pensamientos tristes y negativos. Por otra parte, conviene recordar que la mente influye sobre el cuerpo. El espíritu alegre favorece la salud. En cambio, el espiritu amargado y el corazón angustiado alteran el buen funcionamiento del organismo.",
-                },
-                { t: "sec", x: "B, la salud espiritual" },
-                { t: "sec", x: "Qué yemos y leemos" },
+                { t: "sec", x: "3. La Salud Espiritual" },
+                { t: "sec", x: "3.1 Qué yemos y leemos" },
                 {
                     t: "txt",
                     x: "Si la salud física es importante, no lo es menos la salud espiritual. Y así como en buena medida la salud del cuerpo depende de la alimentación, también la salud del espíritu depende de cómo la alimentamos. Inadvertidamente pueden entrar en el hogar elementos que, en lugar de nutrir, enferman el espíritu. Tal es el caso de ciertos libros, revistas, páginas de internet y perjudiciales, y cuyo contenido daña el corazón sensible del niño y enciende la violencia y la sensualidad en el adolescente. Esto termina siendo una triste pérdida de valores y de tiempo para toda la familia.",
                 },
-                { t: "sec", x: "Qué amistades tenemos" },
+                { t: "sec", x: "3.2 Qué amistades tenemos" },
                 {
                     t: "txt",
                     x: "Y lo dicho acerca de libros, revistas y espectáculos indebidos, se aplica también a las compañías malsanas de las cuales se hacen los hijos, e incluso los padres. Muchos hijos dan su primer paso descendente por causa de un mal amigo. Y muchos esposos caen en infidelidad matrimonial porque no han sabido mantener su lugar con matrimonios amigos o con allegados del sexo opuesto. Que las amistades sean puras, edificantes y respetuosas; de lo contrario, mejor no tenerlas. Tal el principio más seguro en el cultivo de las amistades que tengan los hijos y los padres.",
                 },
-                { t: "sec", x: "Cuidado del alwia" },
+                { t: "sec", x: "3.3 Cuidado del alma" },
                 {
                     t: "txt",
                     x: "“¡Mamá, dime algo, que me muero!” le decía a su madre una muchacha agonizante recién accidentada. Y le seguía diciendo casi con su último aliento: “Mamá, me has enseñado muchas cosas: cómo vestir y cómo fumar, cómo tomar el vaso de whisky y cómo cuidarme al salir con los muchachos. Pero no me has enseñado cómo morir. ¡Wamá, dime algo, que me muero!” Una madre que había formado a su hija para la sociedad, pero sin una sola orientación espiritual que le diera fortaleza y esperanza en su hora postrera. Una muchacha sin la más mínima noción de Dios y de la trascendencia de la vida, porque sus padres no habian sabido inculcarle ninguna medida de fe. Y ahora, al borde de la muerte, se sentía vacia y perdida.",
                 },
                 {
-                    t: "open",
-                    x: "¿No es parte de la responsabilidad paterna velar por la salud espiritual de la familia?",
-                },
-                {
-                    t: "open",
-                    x: "Porque, ¿cuánto vale un cuerpo sano con un alma enferma?",
+                    t: "txt",
+                    x: '¿No es parte de la responsabilidad paterna velar por la salud espiritual de la familia? Porque, ¿cuánto vale un cuerpo sano con un alma enferma? Ya lo dijo Jesús: "¿Cuánto le aprovecha al hombre si ganare todo el mundo, y perdiere su alma?" ({{Mateo 16:26}}). La salud y la alegría del hogar sólo se consiguen cuando padres e hijos buscan por igual la dirección del Altísimo.',
                 },
                 {
                     t: "txt",
-                    x: 'lo dijo Jesús: "¿Cuánto le aprovecha al hombre si ganare todo el mundo, y perdiere su alma?"',
+                    x: "Entonces sí hay sanidad integral, de cuerpo y de espiritu, y el gozo y la £ felicidad inundan el hogar.",
                 },
-                {
-                    t: "txt",
-                    x: "({{Mateo 16:26}}). La salud y la alegría del hogar sólo se consiguen cuando padres e hijos buscan por igual la dirección del Altísimo.",
-                },
-                {
-                    t: "txt",
-                    x: "Entonces sí hay > sanidad integral, de cuerpo y de espiritu, y el gozo y la £ felicidad inundan el hogar.",
-                },
+                { t: "sec", x: "4 Análisis Personal" },
                 {
                     t: "txt",
                     x: "En esta lección acabamos de ver cuán importantes son los buenos hábitos de vida y el atender las necesidades del alma. Todo esto para que nosotros y nuestros hijos podamos gozar de salud y alegría. Y ahora ha llegado el momento de autoanalizarnos, para determinar si nuestra manera de vivir está contribuyendo realmente al bienestar integral de nuestro hogar. He aquí unas preguntas para el análisis personal:",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 1,
                     x: "¿Cuido de mi salud, a fin de preservar mi felicidad y la de mis amados?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 2,
                     x: "¿Pienso que el fumar me hace más hombre, o más moderna como mujer?",
                 },
                 {
                     t: "q",
                     n: 3,
-                    k: "q1",
                     x: "Si deseo buena salud para mis hijos, ¿les doy el ejemplo en el cuidado de mi salud?",
-                    refs: [],
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 4,
                     x: "¿Se consumen bebidas alcohólicas en mi hogar? ¿Por qué? ¿Pueden ellas ayudarnos en la conservación de nuestra salud?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 5,
                     x: "¿Qué puedo hacer para evitar que mis hijos caigan alguna vez en la drogadicción?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 6,
                     x: "¿Recuerdo siempre que mi cuerpo es templo del Espíritu Santo, y que el verdadero dueño de mi vida es el Creador?",
                 },
-                { t: "lbl", x: "Prueba “E" },
+                
                 {
-                    t: "open",
-                    x: "El alcohol está ensangrentando nuestras , llevando a enteras, provocando y estropeando la y la de sus consumidores. <i>(escriba las palabras que faltan)</i>",
-                },
-                { t: "txt", x: "problemas" },
-                {
-                    t: "open",
-                    x: "¿Cuánto le aprovecha al hombre si todo el mundo, y su alma? c, La y la del hogar sólo se consiguen cuando e",
-                },
-                { t: "txt", x: "buscan por igual la dirección del" },
-                {
-                    t: "txt",
-                    x: "11. Si la declaración es verdadera, escriba Y; y si es falsa, escriba F.",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "open",
-                    x: "La nicotina es el alcaloide responsable del enviciamiento del fumador. <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "El alcohol está ensangrentando nuestras ___, llevando ___ a ___ enteras, provocando ___ y estropeando la ___ y ___ la de sus consumidores.",
                 },
                 {
-                    t: "open",
-                    x: "El único veneno del cigarrillo es la nicotina. <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "”¿Cuánto le aprovecha al hombre si ___ todo el mundo, y ___ su alma?” ({{Mateo 16:26}})",
                 },
                 {
-                    t: "open",
-                    x: "Los padres que no cuidan las amistades de sus hijos y el modo en que usan su tiempo libre son en gran medida responsables por los vicios que éstos adquieren. <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 3,
+                    x: "Complete la siguiente frase:",
+                    blank: "La ___ y ___ la del hogar sólo se consiguen cuando ___ e ___ buscan por igual la dirección del ___",
                 },
                 {
-                    t: "open",
-                    x: "Cada vez que nuestro cuerpo recibe sustancias tóxicas, queda afectada nuestra relación con Dios. <i>(escriba las palabras que faltan)</i>",
+                    t: "vf",
+                    n: 4,
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    li: [
+                        "La nicotina es el alcaloide responsable del enviciamiento del fumador.",
+                        "El único veneno del cigarrillo es la nicotina.",
+                        "Los padres que no cuidan las amistades de sus hijos y el modo en que usan su tiempo libre son en gran medida responsables por los vicios que éstos adquieren.",
+                        "Cada vez que nuestro cuerpo recibe sustancias tóxicas, queda afectada nuestra relación con Dios.",
+                        "El espiritu alegre favorece la salud."
+                    ],
                 },
-                { t: "txt", x: "e, El espiritu alegre favorece la salud." },
             ],
             actividades: [
                 "img/hogar-feliz/p015.webp",
@@ -1540,31 +1470,36 @@ window.CURSOS["hogar-feliz"] = {
             items: [
                 {
                     t: "txt",
-                    x: "0 ace algún tiempo una revista de la ciudad de Nueva York publicó el estudio hecho acerca de dos familias norteamericanas. Por un lado estaba el hogar de Maximiliano Jukes, hombre incrédulo casado con una joven tan irreligiosa como él. Hasta la fecha en que se completó el citado estudio, se observó que sus descendientes fueron 1,026, de los cuales 300 murieron muy pronto; 100 fueron encarcelados por diversos delitos; 109 se entregaron al vicio y a la inmoralidad; 102 se dieron a la bebida, toda esta familia costó al estado de Nueva York millones de dólares.",
+                    x: "Hace algún tiempo una revista de la ciudad de Nueva York publicó el estudio hecho acerca de dos familias norteamericanas. Por un lado estaba el hogar de Maximiliano Jukes, hombre incrédulo casado con una joven tan irreligiosa como él. Hasta la fecha en que se completó el citado estudio, se observó que sus descendientes fueron 1,026, de los cuales 300 murieron muy pronto; 100 fueron encarcelados por diversos delitos; 109 se entregaron al vicio y a la inmoralidad; 102 se dieron a la bebida, toda esta familia costó al estado de Nueva York millones de dólares.",
                 },
                 {
                     t: "txt",
-                    x: "Por el otro lado se examinó la familia de Jonatán Edwards, hombre cristiano que se unió en matrimonio con una mujer igualmente creyente. Sus vida. Pero es muy común advertir que poco después de esa hora sobreviene un olvido de Dios, y en el hogar recién formado se descuidan los valores espirituales y la fe en Dios comienza a agonizar.",
+                    x: "Por el otro lado se examinó la familia de Jonatán Edwards, hombre cristiano que se unió en matrimonio con una mujer igualmente creyente. Sus descendientes fueron 729, de los cuales 300 fueron predicadores; 65 profesores; 13 rectores de universidades; 6 autores de buenos libros; 3 diputados, y un vicepresidente de la nación. Esta familia no costó ni un solo dólar al estado.",
                 },
+                {
+                    t: "txt",
+                    x: "La diferencia abismal entre ambas familias no obedece a la simple casualidad. Mientras la primera de ellas cosechó los resultados de despreciar el valor de la fe, la segunda disfrutó de prosperidad y benefició a la sociedad como fruto de una fe debidamente inculcada y practicada. El marcado contraste entre las referidas familias ilustra el poder innegable de la fe en Dios, como una fuerza espiritual que eleva y ennoblece los hogares donde se la cultiva sabiamente.",
+                },
+                {
+                    t: "txt",
+                    x: "Una de las causas del descalabro mundial que tanto nos aflige —y que comienza por los hogares mal establecidos— es precisamente la ausencia de fe en el corazón del hombre y en el corazón de la sociedad que es el hogar. Como consecuencia de tal materialismo, insensibilidad espiritual e incredulidad, el mal prolifera por doquier y se desarrolla sin control. Es decir, la decadencia típica de nuestra civilización obedece a un abandono general de los valores permanentes que derivan de Dios y la fe en él.",
+                },
+                {
+                    t: "txt",
+                    x: "Si la fe cristiana se cultivara en todos los hogares, no existiría rebeldía filial, ni delincuencia juvenil, ni afición a las drogas, ni prostitución, ni ninguno de los males característicos de nuestros días.",
+                },
+                { t: "sec", x: "1. Las Maravillas de la Fe"}
+                { 
+                    t: "txt", 
+                    x: "En casi todos los casos, inicia ante el altar, cuando los cónyuges solicitan la bendición divina sobre su nueva vida. Pero es muy común advertir que poco después de esa hora sobreviene un olvido de Dios, y en el hogar recién formado se descuidan los valores espirituales y la fe en Dios comienza a agonizar." 
+                }                
                 {
                     t: "txt",
                     x: "La planta de la felicidad no puede alcanzar su máximo desarrollo en un hogar donde no exista el terreno propicio de la fe. Pero, ¿qué es la fe? Olvidemos definiciones teológicas, y digamos que la fe en Dios es confianza en él y la seguridad de que para todos los problemas de la vida podemos acudir a él y encontrar oportuno socorro. De ahí que en los hogares donde se cultiva esta clase de fe no existen el temor, la ansiedad o la desesperación. Siempre reinan la paz, la alegría y la convicción de que el mismo Dios que se buscó ante el altar sigue bendiciendo a toda la familia.",
                 },
                 {
                     t: "txt",
-                    x: '"opualq/da4 e1s9 pajsn epnp us anb o19/jaueq ja Ueg!al UelgLue] soja anb ur descendientes fueron 729, de los cuales 300 fueron 5 e) o) predicadores; 65 profesores; 13 rectores de Y cuando la adversidad azota el hogar por causa de universidades; 6 autores de buenos libros; 3 de una enfermedad incurable, la pérdida del trabajo a Zo diputados, y un vicepresidente de la nación. Esta o la desaparición de un ser querido, una vez más la',
-                },
-                {
-                    t: "txt",
-                    x: "- 0 familia no costó ni un solo dólar al estado. fe humilde en Dios obrará maravillas, dando a N La diferencia abismal entre ambas familias no fortaleza a todos los miembros de la familia. Ante las cn obedece a la simple casualidad. Mientras la primera mismas circunstancias, mientras el incrédulo se E E de ellas cosechó los resultados de despreciar el valor hunde en la desesperación, el creyente afrontará las DD 8 de la fe, la segunda disfrutó de prosperidad y mayores adversidades con total entereza, en la a benefició a la sociedad como fruto de una fe absoluta confianza de que su 5 debidamente inculcada y practicada. El marcado buen Padre celestial no contraste entre las referidas familias ilustra el poder permitirá que le ocurra nada innegable de la fe en Dios, como una fuerza que en última instancia no sea espiritual que eleva y ennoblece los hogares donde para su propio bien y el de los ef se la cultiva sabiamente. suyos. Ha puesto su mano en Una de las causas del descalabro mundial que la del Altísimo, y está dispuesto tanto nos aflige —-y que comienza por los hogares mal a recorrer —sin quejas ni E establecidos— es precisamente la ausencia de fe en amarguras- el sendero que le el corazón del hombre y en el corazón de la sociedad trace la Mano Guiadora, ya sea que es el hogar. Como consecuencia de tal que transcurra por asoleadas 4 materialismo, insensibilidad espiritual e incredulidad, llanuras o por valles obscuros. ! d el mal prolifera por doquier y se desarrolla sin control. Todo lo aceptará con fe y por A Es decir, la decadencia típica de nuestra civilización fe. Probablemente esta fe alcance su máxima a obedece a un abandono general de los valores manifestación cuando el alma está por sumirse Do permanentes que derivan de Dios y la fe en él. “en valle de sombra de muerte” ({{Salmos 23:4}}).",
-                },
-                {
-                    t: "txt",
-                    x: "Si la fe cristiana se cultivara en todos los hogares, CURSO BÍBLICO DE no existiría rebeldía filial, ni delincuencia juvenil, ni LA VOZ DE LA A afición a las drogas, ni prostitución, ni ninguno de los",
-                },
-                {
-                    t: "txt",
-                    x: "Derechos reservados 2016 males característicos de nuestros días.",
+                    x: 'Y cuando la adversidad azota el hogar por causa de de una enfermedad incurable, la pérdida del trabajo o la desaparición de un ser querido, una vez más la fe humilde en Dios obrará maravillas, dando a fortaleza a todos los miembros de la familia. Ante las mismas circunstancias, mientras el incrédulo se hunde en la desesperación, el creyente afrontará las mayores adversidades con total entereza, en la a absoluta confianza de que su buen Padre celestial no permitirá que le ocurra nada que en última instancia no sea para su propio bien y el de los suyos. Ha puesto su mano en la del Altísimo, y está dispuesto a recorrer —sin quejas ni amarguras— el sendero que le trace la Mano Guiadora, ya sea  que transcurra por asoleadas llanuras o por valles obscuros. Todo lo aceptará con fe y por fe. Probablemente esta fe alcance su máxima manifestación cuando el alma está por sumirse “en valle de sombra de muerte” ({{Salmos 23:4}}).',
                 },
                 {
                     t: "open",
@@ -1572,14 +1507,9 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "La fe genuina, entonces, es más que una actitud mental por la que se aceptan principios y doctrinas. Es un",
+                    x: 'La fe genuina, entonces, es más que una actitud mental por la que se aceptan principios y doctrinas. Es un poder que vitaliza el corazón, ennoblece el carácter de padres e hijos, y llena de felicidad a toda la familia. Por eso Jesús exhortó: "Tened fe en Dios” ({{Marcos 11:22}}).'
                 },
-                { t: "lbl", x: "En casi todos" },
-                {
-                    t: "txt",
-                    x: 'los casos el poder que vitaliza el matrimonio se corazón, ennoblece el : a] su Pp remo inicia ante el carácter de padres :0 ( altar, cuando los e hijos, y llena de felicidad QQ LS | el QUA Ne | cónyuges a toda la familia. Por eso Jesús Es — solicitan la exhortó: "Tened fe en Dios”',
-                },
-                { t: "txt", x: "bendición divina ({{Marcos 11:22}})." },
+                { t: "sec", x: "2. El Diálogo de la Fe"}
                 {
                     t: "txt",
                     x: "Varios turistas extranjeros habían llegado al pie de los Alpes, con el deseo de conseguir unos ejemplares raros de flores que sólo crecían en la cumbre de dichos montes. Los forasteros estaban dispuestos a pagar una buena suma de dinero a quien pudiera recoger esas flores. Después de buscar intensamente, encontraron en una aldea vecina a un muchacho que se ofreció para escalar la montaña. Al día siguiente, el tierno muchacho regresaba de la cumbre con un gran manojo de aquellas flores tan codiciadas. Los turistas no pudieron menos que preguntarle cómo se había animado a subir tan alto, a correr ese riesgo. “¿No has tenido miedo?” volvieron a preguntarle. Y el muchacho con aire de valor y confianza, contestó: “No, miedo no, en casa somos pobres, y yo necesitaba ganar este dinero. Además, yo sabía que mi mamá estaría orando por mi”.",
@@ -1593,25 +1523,13 @@ window.CURSOS["hogar-feliz"] = {
                     x: 'Orar es simplemente dialogar con Dios, e como lo dijera una reconocida aurora, “es el acto de abrir nuestro corazón a Dios como a un amigo”. rod Es la expresión espontánea de nuestras necesidades ante el omnipotente Ayudador, quien siempre está dispuesto a darnos lo que sea para nuestro bien. “Pedid, y se os dará”, declara Jesucristo, y añade: "¿Qué hombre hay de vosotros, que si su hijo le pide pan, le dará una piedra? pide un pescado, le dará una serpiente? Pues si vosotros, siendo malos, sabéis dar buenas dádivas a vuestros hijos, ¿cuánto más vuestro Padre que está en los cielos dará buenas cosas a los que le pidan?” ¿Podríamos pedir una promesa mejor que ésta?',
                 },
                 {
-                    t: "open",
-                    x: "¿Quiere usted tener un hogar feliz, unido y bendecido continuamente por Dios?",
+                    t: "txt",
+                    x: "¿Quiere usted tener un hogar feliz, unido y bendecido continuamente por Dios? Entonces incluya la oración como un hábito cotidiano, del cual participe toda la familia, padres e hijos por igual. Unos rogando por los otros, dando gracias a Dios por sus cuidados permanentes y pidiéndole que haga grata y próspera la vida de toda la familia. Si oramos con fe y humildad, dispuestos a hacer lo mejor de nuestra parte, nuestras plegarias tendrán respuesta. Una familia que eleva una breve oración por la mañana y por la noche, jamás fracasará. Los esposos serán más unidos y felices entre si; los hijos serán más amantes y obedientes para con sus padres. ¿No deberiamos pedirle a Dios lo que una vez le pidieron los discípulos a su Maestro? “Señor, enséñanos a orar”",
                 },
+                { t: "sec", x: "3. El libro de todos los Hogares" },
                 {
                     t: "txt",
-                    x: "Entonces incluya la oración como un hábito cotidiano, del cual participe toda la familia, padres e hijos por igual. Unos rogando por los otros, dando gracias a Dios por sus cuidados",
-                },
-                {
-                    t: "txt",
-                    x: "(S permanentes y pidiéndole que haga grata y y próspera la vida de toda la familia.",
-                },
-                {
-                    t: "txt",
-                    x: "Si oramos con fe y humildad, dispuestos a hacer lo mejor de nuestra parte, nuestras plegarias tendrán respuesta. Una familia que eleva una breve oración por la mañana y por la noche, jamás fracasará. Los esposos serán más unidos y felices entre si; los hijos serán más amantes y obedientes para con sus padres. ¿No deberiamos pedirle a Dios lo que una vez le pidieron los discípulos a su Maestro? “Señor, enséñanos a orar”",
-                },
-                { t: "sec", x: "El libro d de todos los hog" },
-                {
-                    t: "txt",
-                    x: "La fe y la oración confieren belleza a la vida del hogar. Invitan a Dios a ser una realidad presente en el seno de la familia. Tal como lo decimos en el título de esta lección, constituyen “el factor supremo de la dicha familiar”. Pero para que estos dos pilares de la vida espiritual tengan real validez, deben apoyarse en el fundamento de la verdad divina, en la Revelación escrita del Creador, es decir, las Sagradas Escrituras. Es en sus páginas donde se encuentra el alimento que nutre y mantiene lozana la fe. Y es también en ese libro excepcional, la Biblia, donde el hombre se descubre a sí mismo, porque a manera de espejo le va mostrando cómo es —con sus errores y defectos— a la vez que le da vigor para transformar su corazón,",
+                    x: "La fe y la oración confieren belleza a la vida del hogar. Invitan a Dios a ser una realidad presente en el seno de la familia. Tal como lo decimos en el título de esta lección, constituyen “el factor supremo de la dicha familiar”. Pero para que estos dos pilares de la vida espiritual tengan real validez, deben apoyarse en el fundamento de la verdad divina, en la Revelación escrita del Creador, es decir, las Sagradas Escrituras. Es en sus páginas donde se encuentra el alimento que nutre y mantiene lozana la fe. Y es también en ese libro excepcional, la Biblia, donde el hombre se descubre a sí mismo, porque a manera de espejo le va mostrando cómo es —con sus errores y defectos— a la vez que le da vigor para transformar su corazón.",
                 },
                 {
                     t: "txt",
@@ -1623,73 +1541,20 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "La esposa y madre vivia atormentada, y a menudo era castigada. “Y en su r dolor —continuó diciendo el niño- mi mamá muchas veces decía desesperada:",
+                    x: "La esposa y madre vivia atormentada, y a menudo era castigada. “Y en su r dolor —continuó diciendo el niño- mi mamá muchas veces decía desesperada:\n“¡Esta cesa es un infierno, esta casa es un infierno!”\nPero cierto día, señores, mi papá comenzó a creer en Dios y a leer la Biblia. Se hizo cristiano y dejó de beber. Desde entonces en casa tenemos comida, ropa y zapatos. Y ahora somos tan felices, que mamá no se cansa de exclamar:\n“¡Esta casa es un cielo, esta casa es un cielo! Por eso les digo, señores, que allí en el tercer piso y en el departamento 2, donde vivimos nosotros, ¡está el cielo!“",
                 },
                 {
                     t: "txt",
-                    x: "“¡Esta cesa es un infierno, esta casa es un infierno!”",
+                    x: "La Biblia que transformó a ese hombre y a ese hogar, puede igualmente transformar la vida de todo aquel que se someta dócilmente a sus enseñanzas de amor y verdad. Entre dos esposos enemistados puede proporcionar amor y armonía; entre los hijos siembra fortaleza moral y amor hacia sus d padres. Con razón dijo Gabriela Mistral: “La Biblia es para mí el LIBRO de libros. No comprendo cómo alguien puede vivir sin ella, sin que empobrezca, ni cómo uno puede ser fuerte sin esa sustancia, ni dulce sin esa miel”.",
                 },
                 {
                     t: "txt",
-                    x: "Pero cierto día, señores, mi papá comenzó a creer en Dios y a leer la Biblia. Se hizo cristiano y dejó de beber. Desde entonces en casa tenemos comida, ropa y zapatos. Y ahora somos tan felices, que mamá no se cansa de exclamar:",
+                    x: "Dichosos los hogares donde la Biblia —la Palabra de Dios- se lee con frecuencia y donde se practican sus enseñanzas. Jesús aconseja: “Escudriñad las Escrituras, porque ellas dan testimonio de mí” ({{Juan 5:39}}).",
                 },
-                { t: "lbl", x: "Y E ca “¡Esta casa es un cielo, esta casa" },
+                { t: "sec", x: "4. Un hogar modelo" },
                 {
                     t: "txt",
-                    x: "es un cielo! Por eso les digo, j señores, que allí en el tercer piso y en el departamento 2, donde vivimos nosotros, ¡está el cielo!",
-                },
-                {
-                    t: "txt",
-                    x: "La Biblia que transformó a ese hombre y a ese 1",
-                },
-                {
-                    t: "txt",
-                    x: "hogar, puede igualmente transformar la vida de todo '",
-                },
-                {
-                    t: "txt",
-                    x: "aquel que se someta dócilmente a sus enseñanzas s de amor y verdad. Entre dos esposos enemistados '",
-                },
-                {
-                    t: "txt",
-                    x: "puede proporcionar amor y armonía; entre los j hijos siembra fortaleza moral y amor hacia sus d padres. Con razón dijo Gabriela Mistral: “La Biblia 1",
-                },
-                {
-                    t: "txt",
-                    x: "es para mí el LIBRO de libros. No comprendo cómo Ñ",
-                },
-                {
-                    t: "txt",
-                    x: "alguien puede vivir sin ella, sin que empobrezca, ni A",
-                },
-                {
-                    t: "txt",
-                    x: "cómo uno puede ser fuerte sin esa sustancia, ni 1 dulce sin esa miel”. Y",
-                },
-                {
-                    t: "lbl",
-                    x: "Dichosos los hogares donde la Biblia —la Palabra :",
-                },
-                {
-                    t: "txt",
-                    x: "de Dios- se lee con frecuencia y donde se practican 1",
-                },
-                {
-                    t: "txt",
-                    x: "sus enseñanzas. Jesús aconseja: “Escudriñad las !",
-                },
-                {
-                    t: "lbl",
-                    x: "Escrituras, porque ellas dan testimonio de mí”. (",
-                },
-                { t: "sec", x: "Un hogar modelo" },
-                {
-                    t: "txt",
-                    x: "El cultivo de la vida espiritual es el mejor don que podamos ofrecer a nuestros hijos.",
-                },
-                {
-                    t: "txt",
-                    x: "Un hogar donde se conviva amistosamente con Dios redundará en feliz convivencia familiar. En un hogar tal, los padres serán amigos de sus hijos y reinará un clima de permanente comprensión.",
+                    x: "El cultivo de la vida espiritual es el mejor don que podamos ofrecer a nuestros hijos. Un hogar donde se conviva amistosamente con Dios redundará en feliz convivencia familiar. En un hogar tal, los padres serán amigos de sus hijos y reinará un clima de permanente comprensión.",
                 },
                 {
                     t: "txt",
@@ -1699,26 +1564,25 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Tales hijos han bebido ese espiritu de amor y de servicio durante su niñez y juventud dentro de su propio hogar, porque sus padres supieron inculcarlo y revelarlo en su propia conducta. Son hijos que hoy, ya crecidos, saben honrar a Dios mediante una vida de bien y de obediencia a él.",
                 },
-                { t: "lbl", x: "Busque nuestros programas" },
-                { t: "lbl", x: ", Prueba" },
                 {
-                    t: "open",
-                    x: "Fe en Dios es en él y la de que para todos los de la vida podemos acudir a él y oportuno socorro. <i>(escriba las palabras que faltan)</i>",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "open",
-                    x: "El cultivo de la vida espiritual es el mejor don que podamos ofrecer a nuestros : <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "Fe en Dios es ___ en él y la ___ de que para todos los ___ de la vida podemos acudir a él y ___ oportuno socorro.",
                 },
                 {
-                    t: "txt",
-                    x: "Un hogar donde se convive amistosamente con redundará en feliz familiar.",
-                },
-                {
-                    t: "txt",
-                    x: "ll. Sila declaración es verdadera, escriba V; y si es falsa, escriba F.",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "El cultivo de la vida espiritual es el mejor don que podamos ofrecer a nuestros ___. Un hogar donde se convive amistosamente con ___ redundará en feliz ___ familiar.",
                 },
                 {
                     t: "vf",
+                    n: 3,
                     x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "La fe genuina es un poder que vitaliza el corazón, ennoblece el carácter de los padres e hijos, y llena de felicidad a toda la familia.",
