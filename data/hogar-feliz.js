@@ -1,13 +1,13 @@
 window.CURSOS = window.CURSOS || {};
 window.CURSOS["hogar-feliz"] = {
     id: "hogar-feliz",
-    titulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
+    titulo: "Tenga un Hogar Feliz, Su Familia lo merece",
     lecciones: [
         {
             n: 1,
             titulo: "La formación del hogar",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p001.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover01.webp",
             portadaArte: true,
             items: [
                 {
@@ -160,8 +160,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 2,
             titulo: "La belleza del matrimonio",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p003.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover02.webp",
             portadaArte: true,
             items: [
                 {
@@ -374,8 +374,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 3,
             titulo: "Y fueron felices",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p005.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover03.webp",
             portadaArte: true,
             items: [
                 {
@@ -586,8 +586,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 4,
             titulo: "Hacia una dicha sin sombras",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p007.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover04.webp",
             portadaArte: true,
             items: [
                 {
@@ -769,8 +769,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 5,
             titulo: "La belleza de vivir en familia",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p009.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover05.webp",
             portadaArte: true,
             items: [
                 {
@@ -979,8 +979,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 6,
             titulo: "La escuela del hogar",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p011.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover06.webp",
             portadaArte: true,
             items: [
                 {
@@ -1141,8 +1141,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 7,
             titulo: "El equilibrio del hogar",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p013.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover07.webp",
             portadaArte: true,
             items: [
                 {
@@ -1293,8 +1293,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 8,
             titulo: "Salud y alegría en el hogar",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p015.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover08.webp",
             portadaArte: true,
             items: [
                 {
@@ -1464,8 +1464,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 9,
             titulo: "El factor supremo de la dicha familiar",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p017.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover09.webp",
             portadaArte: true,
             items: [
                 {
@@ -1602,8 +1602,8 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 10,
             titulo: "El hogar imperecedero",
-            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
-            portada: "img/hogar-feliz/p019.webp",
+            subtitulo: "Tenga un Hogar Feliz, Su Familia lo merece",
+            portada: "img/hogar-feliz/cover10.webp",
             portadaArte: true,
             items: [
                 {
