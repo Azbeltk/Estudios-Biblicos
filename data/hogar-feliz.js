@@ -33,7 +33,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El casamiento es un paso suficientemente serio, como para justificar los mejores preparativos en la combinación de dos corazones que se entiendan para vivir juntos por el resto de la vida. Nadie puede entrar bruscamente en el matrimonio y pretender ser feliz, sin ese previo conocimiento mutuo que sólo el buen noviazgo es capaz de ofrecer. (Después de iniciada la vida conyugal es casi seguro que vendrán hijos.) Y si los progenitores, aun antes de ser esposos, no se conocieron y no lograron armonizar con amor sus personalidades, ¿qué clase de ambiente podrían ofrecerles a sus hijos? ¿Podrían ponerse de acuerdo para educarlos sabiamente?",
+                    x: "<b>El casamiento es un paso suficientemente serio, como para justificar los mejores preparativos en la combinación de dos corazones que se entiendan para vivir juntos por el resto de la vida.</b> Nadie puede entrar bruscamente en el matrimonio y pretender ser feliz, sin ese previo conocimiento mutuo que sólo el buen noviazgo es capaz de ofrecer. (Después de iniciada la vida conyugal es casi seguro que vendrán hijos.) Y si los progenitores, aun antes de ser esposos, no se conocieron y no lograron armonizar con amor sus personalidades, ¿qué clase de ambiente podrían ofrecerles a sus hijos? ¿Podrían ponerse de acuerdo para educarlos sabiamente?",
                 },
                 {
                     t: "txt",
@@ -75,7 +75,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "lbl", x: "EL AMOR." },
                 {
                     t: "txt",
-                    x: "El amor verdadero no es pasión, ni caprichos, ni celos, ni egoísmo, ni excitación carnal. Es el dulce sentimiento de corazón que se expresa con pureza y que busca la felicidad del ser amado. El afecto genuino implica comprensión, tolerancia, ternura, bondad, abnegación y espiritu servicial. Tal es la actitud que puede unir dos corazones sin que nada los separe, porque se trata de un amor estable, maduro y responsable, en el cual se puede confiar.",
+                    x: "<b>El amor verdadero no es pasión, ni caprichos, ni celos, ni egoísmo, ni excitación carnal. Es el dulce sentimiento de corazón que se expresa con pureza y que busca la felicidad del ser amado.</b> El afecto genuino implica comprensión, tolerancia, ternura, bondad, abnegación y espiritu servicial. Tal es la actitud que puede unir dos corazones sin que nada los separe, porque se trata de un amor estable, maduro y responsable, en el cual se puede confiar.",
                 },
                 {
                     t: "txt",
@@ -84,7 +84,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "lbl", x: "AMISTAD FRANCA." },
                 {
                     t: "txt",
-                    x: 'Héctor y Maricela se hallaban en feliz viaje de bodas. La noche era apacible, y ambos avanzaban en su automóvil rumbo a una hermosa ciudad balnearia. "¿Te imaginas cuando estemos de vuelta en nuestro propio hogar? ¡Qué hermoso será entonces saborear los platos preparados por ti y vestir la ropa lavada y planchada con tus manos!” Así le comentaba Héctor a su amada, quien algo molesta le contestó: "No, mi querido. Creo que estás equivocado. Los trabajos de la casa no se han hecho para mí. Deberemos conseguir a alguien para que los haga”. ¡Qué novedad tan desagradable para el flamante esposo! Pero, ¿cómo? ¿No habían hablado durante su noviazgo sobre qué clase de vida habría de hacer cada uno después de casados? ¡Qué poca franqueza para hablar y para darse a conocer! Resultado: chasco, desilusión, traición. El noviazgo exige que cada una de las partes se exprese con total sinceridad. De lo contrario, lo que se pretende encubrir pronto saldrá a la luz, cuando el estado matrimonial ya no permita continuar con disimulos.',
+                    x: 'Héctor y Maricela se hallaban en feliz viaje de bodas. La noche era apacible, y ambos avanzaban en su automóvil rumbo a una hermosa ciudad balnearia. "¿Te imaginas cuando estemos de vuelta en nuestro propio hogar? ¡Qué hermoso será entonces saborear los platos preparados por ti y vestir la ropa lavada y planchada con tus manos!” Así le comentaba Héctor a su amada, quien algo molesta le contestó: "No, mi querido. Creo que estás equivocado. Los trabajos de la casa no se han hecho para mí. Deberemos conseguir a alguien para que los haga”. ¡Qué novedad tan desagradable para el flamante esposo! Pero, ¿cómo? ¿No habían hablado durante su noviazgo sobre qué clase de vida habría de hacer cada uno después de casados? ¡Qué poca franqueza para hablar y para darse a conocer! Resultado: chasco, desilusión, traición. <b>El noviazgo exige que cada una de las partes se exprese con total sinceridad.</b> De lo contrario, lo que se pretende encubrir pronto saldrá a la luz, cuando el estado matrimonial ya no permita continuar con disimulos.',
                 },
                 { t: "lbl", x: "AFINIDAD." },
                 {
@@ -103,17 +103,17 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "lbl", x: "LOS PADRES." },
                 {
                     t: "txt",
-                    x: '"Ellos son de otra época. ¿Qué me podrán aconsejar acerca de mi noviazgo?” ¿Ha dicho usted palabras como éstas acerca de sus padres? es verdad, ellos son de otra generación. Quizá no han tenido mucha instrucción, pero han vivido más años y eso es bastante. Aun con su aparente incomprensión de la juventud actual, los padres pueden ofrecer un consejo sabio al hijo que lo solicite, frente a la gran decisión de su vida. El buen hijo busca y aprecia la opinión de sus progenitores. Y los padres inteligentes harán y dirán lo mejor para la felicidad de sus hijos.',
+                    x: '"Ellos son de otra época. ¿Qué me podrán aconsejar acerca de mi noviazgo?” ¿Ha dicho usted palabras como éstas acerca de sus padres? es verdad, ellos son de otra generación. Quizá no han tenido mucha instrucción, pero han vivido más años y eso es bastante. Aun con su aparente incomprensión de la juventud actual, los padres pueden ofrecer un consejo sabio al hijo que lo solicite, frente a la gran decisión de su vida. <b>El buen hijo busca y aprecia la opinión de sus progenitores. Y los padres inteligentes harán y dirán lo mejor para la felicidad de sus hijos.</b>',
                 },
                 { t: "lbl", x: "EL TRATO PRENUPCIAL." },
                 {
                     t: "txt",
-                    x: "Hoy, cuando las relaciones premaritales son tan comunes y socialmente aceptadas, es necesario adoptar una norma de conducta más elevada. La unión matrimonial es de carácter sagrado, y ha de iniciarse sin que el noviazgo deje secuelas traumatizantes sobre la conciencia de los contrayentes. Muchos de los matrimonios desavenidos y problemáticos podrían señalar como causa de su desdicha las relaciones intimas practicadas durante el noviazgo. ¡Cuántos casamientos deben producirse apurada y obligadamente por esta razón! Los novios más dichosos son aquellos que han sabido esperar, para llegar a ser “dos en una carne” tan sólo en el estado matrimonial.",
+                    x: "Hoy, cuando las relaciones premaritales son tan comunes y socialmente aceptadas, es necesario adoptar una norma de conducta más elevada. La unión matrimonial es de carácter sagrado, y ha de iniciarse sin que el noviazgo deje secuelas traumatizantes sobre la conciencia de los contrayentes. Muchos de los matrimonios desavenidos y problemáticos podrían señalar como causa de su desdicha las relaciones intimas practicadas durante el noviazgo. ¡Cuántos casamientos deben producirse apurada y obligadamente por esta razón! <b>Los novios más dichosos son aquellos que han sabido esperar, para llegar a ser “dos en una carne” tan sólo en el estado matrimonial.</b>",
                 },
                 { t: "sec", x: "4. Mucho por decir" },
                 {
                     t: "txt",
-                    x: "Con lo dicho, ni remotamente pretendemos haber agotado el tema, pero lo tratado quizá haya sido suficiente para insinuar cémo formar un noviazgo basado en un amor auténtico, acompañado de felicidad y buen criterio, Hemos dicho que el noviazgo es la antesala del matrimonio y del hogar. Por lo tanto, ante un paso de tanta trascendencia, es sabio aquel que busca la dirección y la iluminación del Altísimo.",
+                    x: "Con lo dicho, ni remotamente pretendemos haber agotado el tema, pero lo tratado quizá haya sido suficiente para insinuar cémo formar un noviazgo basado en un amor auténtico, acompañado de felicidad y buen criterio, Hemos dicho que el noviazgo es la antesala del matrimonio y del hogar. Por lo tanto, ante un paso de tanta trascendencia, <b>es sabio aquel que busca la dirección y la iluminación del Altísimo.</b>",
                 },
                 {
                     t: "open",
@@ -121,7 +121,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Los novios que aceptan la conducción divina en sus planes e ideales pueden formar hogares ejemplares, que redunden en bien de la sociedad y de las generaciones futuras. Esta es la clase de hogar que deseamos para usted y su felicidad.",
+                    x: "<b>Los novios que aceptan la conducción divina en sus planes e ideales pueden formar hogares ejemplares, que redunden en bien de la sociedad y de las generaciones futuras.</b> Esta es la clase de hogar que deseamos para usted y su felicidad.",
                 },
                 {
                     t: "lbl",
@@ -179,7 +179,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Podemos cambiarnos de casa, pero no de hogar. Para formarlo se necesitan más que cuatro paredes. Hogar significa calor, amor, ternura, simpatía, comprensión y comunicación afectuosa entre los padres y los hijos. Entendido así, el hogar puede encontrarse en un palacio o en una chocita, en el pequeño departamento de una gran ciudad o en la cumbre de una montaña. ¡Hay hogar donde hay amor!",
+                    x: "Podemos cambiarnos de casa, pero no de hogar. Para formarlo se necesitan más que cuatro paredes. <b>Hogar significa calor, amor, ternura, simpatía, comprensión y comunicación afectuosa entre los padres y los hijos.</b> Entendido así, el hogar puede encontrarse en un palacio o en una chocita, en el pequeño departamento de una gran ciudad o en la cumbre de una montaña. ¡Hay hogar donde hay amor!",
                 },
                 {
                     t: "txt",
@@ -244,7 +244,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "3. La influencia de hogares bien formados" },
                 {
                     t: "txt",
-                    x: 'El “dulce hogar” con que legítimamente sueñan los seres humanos es una delicada empresa cargada de tremenda responsabilidad por las consecuencias que implica para los cónyuges como también para la sociedad. Se ha dicho que la "restauración y elevación de la humanidad empiezan en el hogar”. La sociedad se compone de familias. El corazón de la comunidad es el hogar. El bienestar de la sociedad y el éxito de la nación dependen de las influencias del hogar.',
+                    x: 'El “dulce hogar” con que legítimamente sueñan los seres humanos es una delicada empresa cargada de tremenda responsabilidad por las consecuencias que implica para los cónyuges como también para la sociedad. Se ha dicho que la <b>"restauración y elevación de la humanidad empiezan en el hogar”</b>. La sociedad se compone de familias. <b>El corazón de la comunidad es el hogar.</b> El bienestar de la sociedad y el éxito de la nación dependen de las influencias del hogar.',
                 },
                 {
                     t: "txt",
@@ -283,11 +283,11 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "txt", x: "Victor Hugo (Autoría no atribuida)" },
                 {
                     t: "txt",
-                    x: "Así pues, hay belleza en el matrimonio cuando el hombre no se considera superior a la mujer ni ésta superior al hombre, sino que respetándose mutuamente se complementan y estimulan hacia la meta común: ¡la felicidad!",
+                    x: "<b>Así pues, hay belleza en el matrimonio cuando el hombre no se considera superior a la mujer ni ésta superior al hombre, sino que respetándose mutuamente se complementan y estimulan hacia la meta común: ¡la felicidad!</b>",
                 },
                 {
                     t: "txt",
-                    x: "Y en el hogar, “donde la tierra se encuentra con el cielo”, el hombre y la mujer pueden encontrarse ante Dios, su Hacedor, en plena igualdad, para cumplir bajo su advocación los designios divinos para el hogar.",
+                    x: "<b>Y en el hogar, “donde la tierra se encuentra con el cielo”, el hombre y la mujer pueden encontrarse ante Dios, su Hacedor, en plena igualdad, para cumplir bajo su advocación los designios divinos para el hogar.</b>",
                 },
                 { t: "sec", x: "5. Lo que deben saber los esposos" },
                 {
@@ -304,7 +304,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Muchas parejas entran en la vida matrimonial sin poseer un mínimo conocimiento de la anatomía y fisiología del sexo. Por lo tanto, es necesario que los esposos se ¡lustren al respecto leyendo buenos textos, informándose en forma seria y con altura.",
+                    x: "<b>Muchas parejas entran en la vida matrimonial sin poseer un mínimo conocimiento de la anatomía y fisiología del sexo.</b> Por lo tanto, es necesario que los esposos se ¡lustren al respecto leyendo buenos textos, informándose en forma seria y con altura.",
                 },
                 {
                     t: "txt",
@@ -316,7 +316,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "“¿Cuántos hijos tendremos?” Tal es la pregunta que cada pareja debe responder en forma honesta y responsable. Dicha respuesta estará condicionada por factores económicos, ambientales, salud y la voluntad de Dios; y en lo biológico estará condicionada al factor mencionado en el párrafo anterior. Ese conocimiento permitirá a la pareja planear sabiamente la cantidad de hijos que desean tener. Así como para la construcción de una casa se trazan primero los planos, se deciden los ambientes que ha de tener, y de acuerdo con éstos y las finanzas se determina el tamaño de la misma, así también los esposos deberían planear la familia. Nadie tiene derecho de traer al mundo hijos que sean una carga para otros o que tengan que sufrir por falta de ternura, orientación y alimento.",
+                    x: "“<b>¿Cuántos hijos tendremos?” Tal es la pregunta que cada pareja debe responder en forma honesta y responsable. Dicha respuesta estará condicionada por factores económicos, ambientales, salud y la voluntad de Dios;</b> y en lo biológico estará condicionada al factor mencionado en el párrafo anterior. Ese conocimiento permitirá a la pareja planear sabiamente la cantidad de hijos que desean tener. Así como para la construcción de una casa se trazan primero los planos, se deciden los ambientes que ha de tener, y de acuerdo con éstos y las finanzas se determina el tamaño de la misma, así también los esposos deberían planear la familia. Nadie tiene derecho de traer al mundo hijos que sean una carga para otros o que tengan que sufrir por falta de ternura, orientación y alimento.",
                 },
                 {
                     t: "lbl",
@@ -324,7 +324,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El hogar es una institución divina. Dios mismo unió a la primera pareja en el Edén. Y hoy los contrayentes siguen concurriendo al pie de los altares para formalizar sus votos delante de Dios. Nada mejor entonces que los esposos inviten a Dios a ser el Huésped permanente del nuevo hogar, Con su ayuda podrán “edificar” en forma sólida y feliz un hogar sin sombras. Con cuánta belleza y sencillez expresa esta verdad fundamental la Sagrada Escritura en el {{Salmos 127}}: “Si el Señor no edificare la casa, en vano trabajan los que la edifican”.",
+                    x: "El hogar es una institución divina. Dios mismo unió a la primera pareja en el Edén. Y hoy los contrayentes siguen concurriendo al pie de los altares para formalizar sus votos delante de Dios. Nada mejor entonces que los esposos inviten a Dios a ser el Huésped permanente del nuevo hogar, Con su ayuda podrán “edificar” en forma sólida y feliz un hogar sin sombras. Con cuánta belleza y sencillez expresa esta verdad fundamental la Sagrada Escritura en el {{Salmos 127}}: <b>“Si el Señor no edificare la casa, en vano trabajan los que la edifican”</b>.",
                 },
                 {
                     t: "txt",
@@ -385,7 +385,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t:"sec", x: "1. La expresión del amor" },
                 {
                     t: "txt",
-                    x: "El cónyuge que no expresa su afecto en atenciones, en palabras y en hechos, está marchitando el amor en el corazón de su compañero. Seguramente le ama, pero si no se le manifiesta, será como si no existiera ese amor y la otra persona hasta podrá pensar que no es amada.",
+                    x: "<b>El cónyuge que no expresa su afecto en atenciones, en palabras y en hechos, está marchitando el amor en el corazón de su compañero.</b> Seguramente le ama, pero si no se le manifiesta, será como si no existiera ese amor y la otra persona hasta podrá pensar que no es amada.",
                 },
                 {
                     t: "txt",
@@ -402,7 +402,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "2. Fusión de Personalidades" },
                 {
                     t: "txt",
-                    x: "Por cuidadosos y prudentes que hayan sido los cónyuges, pocas son las parejas que están perfectamente unidas al realizarse la ceremonia nupcial. La verdadera unión de ambos cónyuges es obra de toda la vida. Ambos inician una empresa común, pero teniendo su propia personalidad. Quizá provengan de hogares con enfoques diferentes ante los variados problemas de la vida, o quizá de distinto nivel cultural.",
+                    x: "Por cuidadosos y prudentes que hayan sido los cónyuges, pocas son las parejas que están perfectamente unidas al realizarse la ceremonia nupcial. <b>La verdadera unión de ambos cónyuges es obra de toda la vida.</b> Ambos inician una empresa común, pero teniendo su propia personalidad. Quizá provengan de hogares con enfoques diferentes ante los variados problemas de la vida, o quizá de distinto nivel cultural.",
                 },
                 {
                     t: "txt",
@@ -418,11 +418,11 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Ni el esposo ni la esposa deben fundir su individualidad en la del otro. Pero con el andar del tiempo dichos ajustes irán produciendo una armonía conyugal plena de satisfacción. Esta es una obra de toda la vida.",
+                    x: "Ni el esposo ni la esposa deben fundir su individualidad en la del otro. Pero con el andar del tiempo dichos ajustes irán produciendo una armonía conyugal plena de satisfacción. <b>Esta es una obra de toda la vida.</b>",
                 },
                 {
                     t: "txt",
-                    x: "Juntamente con los aspectos negativos, también descubrirán rasgos positivos desconocidos hasta entonces. La actitud serena y juiciosa a que aludiamos en el párrafo anterior incluye el descubrir y alentar las virtudes más bien que los defectos. Los corazones unidos por el amor procurarán con bondad y tacto limar los defectos y pulir las virtudes a fin de que brillen más. La Sagrada Escritura tiene un consejo oportuno para los esposos que pasan por esta situación: “Por lo demás, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si algo digno de alabanza, en esto pensad” ({{Filipenses 4:8}}).",
+                    x: "Juntamente con los aspectos negativos, también descubrirán rasgos positivos desconocidos hasta entonces. La actitud serena y juiciosa a que aludiamos en el párrafo anterior incluye el descubrir y alentar las virtudes más bien que los defectos. <b>Los corazones unidos por el amor procurarán con bondad y tacto limar los defectos y pulir las virtudes a fin de que brillen más.</b> La Sagrada Escritura tiene un consejo oportuno para los esposos que pasan por esta situación: “Por lo demás, todo lo que es verdadero, todo lo honesto, todo lo justo, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si algo digno de alabanza, en esto pensad” ({{Filipenses 4:8}}).",
                 },
                 {
                     t: "txt",
@@ -435,7 +435,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: 'Un experto ha dicho: "La acción más importante que un padre puede hacer por sus hijos es amar a la mujer que los trajo al mundo”. Las contiendas entre los padres enfrente de los hijos producen inseguridad e inestabilidad en el carácter de ellos.',
+                    x: 'Un experto ha dicho: "La acción más importante que un padre puede hacer por sus hijos es amar a la mujer que los trajo al mundo”. <b>Las contiendas entre los padres enfrente de los hijos producen inseguridad e inestabilidad en el carácter de ellos.</b>',
                 },
                 {
                     t: "txt",
@@ -468,7 +468,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El Creador de la raza humana deseó poner este impulso sexual para preservar la especie, y para hacer más completa la felicidad de la pareja. Por otra parte, el matrimonio es el estado ideal donde este noble instinto encuentra su expresión correcta,",
+                    x: "<b>El Creador de la raza humana deseó poner este impulso sexual para preservar la especie, y para hacer más completa la felicidad de la pareja.</b> Por otra parte, el matrimonio es el estado ideal donde este noble instinto encuentra su expresión correcta,",
                 },
                 {
                     t: "txt",
@@ -485,7 +485,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Además de esposos, los cónyuges deben ser verdaderos amigos y compañeros. Cuando el esposo se interesa en la labor de su esposa en el hogar, desde el arreglo de la casa hasta la dirección de los hijos y su progreso en la escuela, ella siente que él “está a su lado”, que no está sola en la tarea. Igual le ocurre al marido que siente el estimulo de su esposa, ya sea en su trabajo o en sus pasatiempos. Se ha dicho que hay personas que triunfan sin sus cónyuges, otros que triunfan a pesar de sus cónyuges, y otros que triunfan con sus cónyuges. Amigo o amiga, integre esta última advertencia a la cual debe tanto la sociedad.",
+                    x: "Además de esposos, los cónyuges deben ser verdaderos amigos y compañeros. <b>Cuando el esposo se interesa en la labor de su esposa en el hogar, desde el arreglo de la casa hasta la dirección de los hijos y su progreso en la escuela, ella siente que él “está a su lado”, que no está sola en la tarea.</b> Igual le ocurre al marido que siente el estimulo de su esposa, ya sea en su trabajo o en sus pasatiempos. Se ha dicho que hay personas que triunfan sin sus cónyuges, otros que triunfan a pesar de sus cónyuges, y otros que triunfan con sus cónyuges. Amigo o amiga, integre esta última advertencia a la cual debe tanto la sociedad.",
                 },
                 { t: "sec", x: "6. Reflexión Personal" },
                 {
@@ -609,40 +609,40 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "1. El genio violento y duro de parte de uno de los esposos.",
+                    x: "<b>1. El genio violento y duro de parte de uno de los esposos.</b>",
                 },
                 {
                     t: "txt",
-                    x: "2. El espíritu egoísta, el corazón frío y las palabras ásperas.",
+                    x: "<b>2. El espíritu egoísta</b>, el corazón frío y las palabras ásperas.",
                 },
                 {
                     t: "txt",
-                    x: "3. Los celos, la desconfianza y el rencor entre los cónyuges.",
+                    x: "<b>3. Los celos, la desconfianza y el rencor entre los cónyuges.</b>",
                 },
                 {
                     t: "txt",
-                    x: "4. Los intereses divididos, propios de los esposos que, absortos en ocupaciones e ideales diferentes, descuidan la vida matrimonial y familiar. Consecuencia: apatía, monotonía, convivencia sin atractivo.",
+                    x: "<b>4. Los intereses divididos</b>, propios de los esposos que, absortos en ocupaciones e ideales diferentes, descuidan la vida matrimonial y familiar. Consecuencia: apatía, monotonía, convivencia sin atractivo.",
                 },
                 {
                     t: "txt",
-                    x: "5. El desengaño y la desilusión por parte de uno de los esposos, al descubrir defectos y vicios en la conducta del cónyuge.",
+                    x: "<b>5. El desengaño y la desilusión</b> por parte de uno de los esposos, al descubrir defectos y vicios en la conducta del cónyuge.",
                 },
                 {
                     t: "txt",
-                    x: "6. La rutina conyugal producida por esposos desabridos, incapaces de convivir alegremente y de expresar el amor. Consecuencia: apatía monotonía, convivencia sin atractivo.",
+                    x: "<b>6. La rutina conyugal</b> producida por esposos desabridos, incapaces de convivir alegremente y de expresar el amor. Consecuencia: apatía monotonía, convivencia sin atractivo.",
                 },
                 {
                     t: "txt",
-                    x: "7. La abundancia material. La riqueza mal usada a menudo descompone el amor. Las estadísticas revelan que en cualquier país las disoluciones matrimoniales aumentan notablemente en las épocas de prosperidad, mientras que disminuyen cuando hay necesidad económica.",
+                    x: "<b>7. La abundancia material.</b> La riqueza mal usada a menudo descompone el amor. Las estadísticas revelan que en cualquier país las disoluciones matrimoniales aumentan notablemente en las épocas de prosperidad, mientras que disminuyen cuando hay necesidad económica.",
                 },
                 {
                     t: "txt",
-                    x: "8. La infidelidad y la falta de amor. Sin duda, ésta es la causa más común de rupturas conyugales.",
+                    x: "<b>8. La infidelidad y la falta de amor.</b> Sin duda, ésta es la causa más común de rupturas conyugales.",
                 },
                 { t: "sec", x: "2. El Clamor de un hijo" },
                 {
                     t: "txt",
-                    x: "No importa cuál sea la causa que produzca el rompimiento del vínculo conyugal —sea una de las ya señaladas o no —toda la familia enferma cuando los padres demuestran que no han aprendido a convivir armoniosamente bajo el mismo techo. Sin embargo, quienes más sufren frente al drama del naufragio familiar son inevitablemente los hijos, sean niños o adolescentes. Así lo indica el clamor de aquel niño de diez años, que un día le habló a su padre de esta manera:",
+                    x: "No importa cuál sea la causa que produzca el rompimiento del vínculo conyugal —sea una de las ya señaladas o no <b>—toda la familia enferma cuando los padres demuestran que no han aprendido a convivir armoniosamente bajo el mismo techo. Sin embargo, quienes más sufren frente al drama del naufragio familiar son inevitablemente los hijos</b>, sean niños o adolescentes. Así lo indica el clamor de aquel niño de diez años, que un día le habló a su padre de esta manera:",
                 },
                 {
                     t: "txt",
@@ -654,15 +654,15 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Quien cree que no puede continuar con su matrimonio y decide romperlo, debería tomar en cuenta no sólo sus intereses personales, sino también los de toda la familia, el futuro de sus hijos, y aun los nuevos problemas que surgirán después de la vida conyugal quebrantada. Cuántas veces la ceguera egoísta y el amor propio son los que provocan decisiones precipitadas, al dividir matrimonios que con un poco de calma y tolerancia podrían retomar la senda de la felicidad.",
+                    x: "Quien cree que no puede continuar con su matrimonio y decide romperlo, debería tomar en cuenta no sólo sus intereses personales, sino también los de toda la familia, el futuro de sus hijos, y aun los nuevos problemas que surgirán después de la vida conyugal quebrantada. <b>Cuántas veces la ceguera egoísta y el amor propio son los que provocan decisiones precipitadas, al dividir matrimonios que con un poco de calma y tolerancia podrían retomar la senda de la felicidad.</b>",
                 },
-                { t: "sec", x: "3. La base fundamental", },
+                { t: "sec", x: "3. La base fundamental",},
                 {
                     t: "txt",
-                    x: "El factor primordial del matrimonio, y el único que realmente lo justifica, es el amor. Y cuando éste falta no es de extrañar que toda la estructura del hogar se desplome. De ahí la necesidad de subrayar la importancia y el papel insustituible del amor." },
+                    x: "<b>El factor primordial del matrimonio, y el único que realmente lo justifica, es el amor.</b> Y cuando éste falta no es de extrañar que toda la estructura del hogar se desplome. De ahí la necesidad de subrayar la importancia y el papel insustituible del amor." },
                 { 
                     t: "txt", 
-                    x: "No de balde la divina Palabra aconseja: “Maridos, amad a vuestras mujeres” ({{Efesios 5:25}}). Y de la mujer se espera otro tanto con respecto a su esposo. Pero, ¿cuál es la clase de amor que deben dispensarse? ¿Pasajero y superficial, o estable y profundo? El apóstol Pablo define el amor verdadero, cuando dice que los hechos humanos, por más grandes que sean, carecen de valor si no van acompañados de amor. Y a continuación declara: “El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece; no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor; no se goza de la injusticia, mas se goza de la verdad. Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta. El amor nunca deja de ser” ({{1 Corintios 13:4-8}}),",
+                    x: "No de balde la divina Palabra aconseja: “Maridos, amad a vuestras mujeres” ({{Efesios 5:25}}). Y de la mujer se espera otro tanto con respecto a su esposo. Pero, ¿cuál es la clase de amor que deben dispensarse? ¿Pasajero y superficial, o estable y profundo? El apóstol Pablo define el amor verdadero, cuando dice que los hechos humanos, por más grandes que sean, carecen de valor si no van acompañados de amor. Y a continuación declara: <b>“El amor es sufrido, es benigno; el amor no tiene envidia, el amor no es jactancioso, no se envanece; no hace nada indebido, no busca lo suyo, no se irrita, no guarda rencor; no se goza de la injusticia, mas se goza de la verdad. Todo lo sufre, todo lo cree, todo lo espera, todo lo soporta. El amor nunca deja de ser”</b> ({{1 Corintios 13:4-8}}),",
                 },
                 {
                     t: "txt",
@@ -671,7 +671,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "4. El Amor y la Lengua",},
                 {
                     t: "txt",
-                    x: "La manera como se habla tiene una vital importancia en la vida matrimonial. Las peores tormentas y contiendas entre los esposos a menudo surgen porque alguno de ellos hirió al otro con su lengua. Una sola palabra ofensiva, de burla, de desprecio o de mentira puede dar origen a graves consecuencias. Pero felizmente, también unas pocas palabras de afecto y dulzura pueden llevar aliento y alegría al corazón del cónyuge. A un joven recién casado su suegro le regaló un hermoso reloj, sobre cuya esfera se leían estas palabras: “Dile a Sara algo amable”. Sara era el nombre de su flamante esposa. El regalo tenía por objeto recordar al joven que cada vez que mirara el reloj supiera que ése era un momento oportuno para expresarle algo amable a su esposa. Sí, siempre es grato al corazón recibir palabras de afecto íntimo. Son un alivio para las cargas de la esposa y un estímulo para la lucha diaria del marido.",
+                    x: "<b>La manera como se habla tiene una vital importancia en la vida matrimonial. Las peores tormentas y contiendas entre los esposos a menudo surgen porque alguno de ellos hirió al otro con su lengua.</b> Una sola palabra ofensiva, de burla, de desprecio o de mentira puede dar origen a graves consecuencias. Pero felizmente, también unas pocas palabras de afecto y dulzura pueden llevar aliento y alegría al corazón del cónyuge. A un joven recién casado su suegro le regaló un hermoso reloj, sobre cuya esfera se leían estas palabras: “Dile a Sara algo amable”. Sara era el nombre de su flamante esposa. El regalo tenía por objeto recordar al joven que cada vez que mirara el reloj supiera que ése era un momento oportuno para expresarle algo amable a su esposa. Sí, siempre es grato al corazón recibir palabras de afecto íntimo. Son un alivio para las cargas de la esposa y un estímulo para la lucha diaria del marido.",
                 },
                 {
                     t: "txt",
@@ -783,12 +783,12 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El propósito supremo del matrimonio es la formación de la familia, con hijos que alegren el corazón de sus padres. La conocida frase de que “un hogar sin hijos es como un jardín sin flores”, afirma que la felicidad conyugal sólo puede ser completa con la presencia de hijos debidamente formados. Esto, sin embargo, no significa que cuando un matrimonio carece de armonía, la solución consiste en traer hijos al mundo. “Cuando los cónyuges no congenian y tienen dificultades en fusionar su personalidad, es mejor que resuelvan sus diferencias antes de traer deliberadamente otras vidas al hogar para compartir sus desgracias. No es justo que a un niño se lo traiga a un hogar donde reina la discordia” (H. Shryock, El Secreto de la Dicha Conyugal, pág. 217).",
+                    x: "<b>El propósito supremo del matrimonio es la formación de la familia, con hijos que alegren el corazón de sus padres.</b> La conocida frase de que “un hogar sin hijos es como un jardín sin flores”, afirma que la felicidad conyugal sólo puede ser completa con la presencia de hijos debidamente formados. Esto, sin embargo, no significa que cuando un matrimonio carece de armonía, la solución consiste en traer hijos al mundo. <b>“Cuando los cónyuges no congenian y tienen dificultades en fusionar su personalidad, es mejor que resuelvan sus diferencias antes de traer deliberadamente otras vidas al hogar para compartir sus desgracias.</b> No es justo que a un niño se lo traiga a un hogar donde reina la discordia” (H. Shryock, El Secreto de la Dicha Conyugal, pág. 217).",
                 },
                 { t: "sec", x: "1. La paternidad" },
                 {
                     t: "txt",
-                    x: "La experiencia de ser padres produce un gozo desbordante. La llegada de cada hijo es como si se tratara de un valioso obsequio, de una pieza única, que brinda contentamiento a sus poseedores. Efectivamente, los hijos son un regalo de Dios a los padres. Pero la paternidad, además de ser un gozo, es un privilegio que proporciona madurez y bendición a los padres. El hombre y la mujer se vuelven más tiernos, comprensivos y joviales cuando se entregan de corazón a la tarea de criar a un hijo. Y como los niños deben aprender de los mayores, también éstos pueden aprender grandes lecciones de sus hijos acerca de la vida, mientras se ocupan en educarlos.",
+                    x: "La experiencia de ser padres produce un gozo desbordante. La llegada de cada hijo es como si se tratara de un valioso obsequio, de una pieza única, que brinda contentamiento a sus poseedores. Efectivamente, los hijos son un regalo de Dios a los padres. <b>Pero la paternidad, además de ser un gozo, es un privilegio que proporciona madurez y bendición a los padres.</b> El hombre y la mujer se vuelven más tiernos, comprensivos y joviales cuando se entregan de corazón a la tarea de criar a un hijo. Y como los niños deben aprender de los mayores, también éstos pueden aprender grandes lecciones de sus hijos acerca de la vida, mientras se ocupan en educarlos.",
                 },
                 {
                     t: "txt",
@@ -845,7 +845,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "5. Qué decir, qué hacer" },
                 {
                     t: "txt",
-                    x: "A veces los padres vacilan antes de ponerse a dialogar con sus hijos. “¿Qué tema conviene abordar? Y si los chicos preguntan algo sobre el sexo, ¿qué les diremos?” Tales algunas de las preguntas que suelen formularse los padres. Y sin embargo, no deberían ser motivo de preocupación, porque con los hijos se debe proceder con lealtad, franqueza, confianza y amistad, atendiendo sus inquietudes sin crear tabúes innecesariamente. Los hijos quieren saber y aprender. Y si los padres están capacitados para ser sus maestros, ¿por qué disminuir tan importante función? Y si no poseen esta capacidad, ¿no deberian esforzarse para poseerla? Tanto el niño como el adolescente necesitan encontrar respuestas satisfactorias -de acuerdo con su edada sus interrogantes y a su sed de conocer.",
+                    x: "A veces los padres vacilan antes de ponerse a dialogar con sus hijos. “¿Qué tema conviene abordar? Y si los chicos preguntan algo sobre el sexo, ¿qué les diremos?” Tales algunas de las preguntas que suelen formularse los padres. Y sin embargo, no deberían ser motivo de preocupación, porque con los hijos se debe proceder con lealtad, franqueza, confianza y amistad, atendiendo sus inquietudes sin crear tabúes innecesariamente. <b>Los hijos quieren saber y aprender. Y si los padres están capacitados para ser sus maestros, ¿por qué disminuir tan importante función?</b> Y si no poseen esta capacidad, ¿no deberian esforzarse para poseerla? <b>Tanto el niño como el adolescente necesitan encontrar respuestas satisfactorias -de acuerdo con su edada sus interrogantes y a su sed de conocer.</b>",
                 },
                 {
                     t: "txt",
@@ -858,11 +858,11 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "Cómo es mi hogar" },
                 {
                     t: "txt",
-                    x: "Después de haber considerado el tema de esta lección, usted como padre, o madre, comprenderá que el compañerismo con los hijos es indispensable para la felicidad familiar. El *vivir en familia” es una de las mayores delicias que puede experimentar un ser humano. Pero este clima de belleza hogareña no se produce por simple casualidad. Hay que crearlo y cultivarlo cada día, con espíritu de amor, de amistad, de comprensión y de perdón.",
+                    x: "Después de haber considerado el tema de esta lección, usted como padre, o madre, comprenderá que el compañerismo con los hijos es indispensable para la felicidad familiar. <b>El ”vivir en familia” es una de las mayores delicias que puede experimentar un ser humano.</b> Pero este clima de belleza hogareña no se produce por simple casualidad. Hay que crearlo y cultivarlo cada día, con espíritu de amor, de amistad, de comprensión y de perdón.",
                 },
                 {
                     t: "txt",
-                    x: "Y dicho espíritu debe existir primeramente en el corazón de los padres. Los esposos deben expresarse mutuamente amor, amistad y comprensión. Y cuando exista entre ellos esta dulce comunicación conyugal, entonces sí será fácil lograr que los hijos participen de la misma modalidad.",
+                    x: "Y dicho espíritu debe existir primeramente en el corazón de los padres. <b>Los esposos deben expresarse mutuamente amor, amistad y comprensión.</b> Y cuando exista entre ellos esta dulce comunicación conyugal, entonces sí será fácil lograr que los hijos participen de la misma modalidad.",
                 },
                 { t: "lbl", x: "Padre o madre, pregúntese usted:" },
                 {
@@ -998,7 +998,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Dichosos los hijos cuyos padres se dan cuenta cabal de que ellos son los maestros de la primera y más fundamental de todas las escuelas: el hogar. La Biblia ya señalaba esta función paterna con las siguientes palabras: “Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él” ({{Proverbios 22:6}})." 
+                    x: "Dichosos los hijos cuyos padres se dan cuenta cabal de que ellos son los maestros de la primera y más fundamental de todas las escuelas: el hogar. La Biblia ya señalaba esta función paterna con las siguientes palabras: <b>“Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él”</b> ({{Proverbios 22:6}})." 
                 },
                 { t:"sec", x: "1.1 ¿Cuándo Comenzar?"},
                 {
@@ -1007,12 +1007,12 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "¡Cuánta verdad contiene esta declaración del pedagogo! Desde las primeras horas de vida, el niño empieza a adquirir hábitos y costumbres que afectarán toda su vida en forma negativa o positiva. Y para ese momento transcendente ya la madre y el padre deben estar preparados para enseñar en esa escuela sin igual.",
+                    x: "¡Cuánta verdad contiene esta declaración del pedagogo! <b>Desde las primeras horas de vida, el niño empieza a adquirir hábitos</b> y costumbres que afectarán toda su vida en forma negativa o positiva. Y para ese momento transcendente ya la madre y el padre deben estar preparados para enseñar en esa escuela sin igual.",
                 },
                 { t: "sec", x: "1.2 ¿Qué enseñar?" },
                 {
                     t: "txt",
-                    x: "El hogar es la escuela donde se enseña el arte de vivir, que abarca toda la vida. Y por tratarse de un arte tan esencial, nos referiremos a él, aunque tocando sólo algunos aspectos prácticos. En la próxima lección trataremos algo más acerca del tema.",
+                    x: "<b>El hogar es la escuela donde se enseña el arte de vivir, que abarca toda la vida.</b> Y por tratarse de un arte tan esencial, nos referiremos a él, aunque tocando sólo algunos aspectos prácticos. En la próxima lección trataremos algo más acerca del tema.",
                 },
                 {
                     t: "txt",
@@ -1057,7 +1057,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Los hijos deben saber y sentir que se los ama. De este modo entenderán que toda exigencia es para su bien y para el bien del hogar. El padre que no corrige los malos hábitos de su hijo por no verlo sufrir, está practicando un amor mal entendido, y permitiendo que se desarrollen males que lo harán sufrir de veras en el futuro.",
+                    x: "Los hijos deben saber y sentir que se los ama. De este modo entenderán que toda exigencia es para su bien y para el bien del hogar. <b>El padre que no corrige los malos hábitos de su hijo por no verlo sufrir, está practicando un amor mal entendido</b>, y permitiendo que se desarrollen males que lo harán sufrir de veras en el futuro.",
                 },
                 {
                     t: "txt",
@@ -1069,12 +1069,12 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Felices los padres que siendo adultos pueden “hacerse niños”, para entender a sus hijos, descubrir sus puntos de vista y animarlos a expresar sus sentimientos. En tal caso podrán ser excelentes maestros del arte de vivir y contarán con la aprobación de Dios. Con todo, muchas veces sentirán la necesidad de la ayuda divina y de la sabiduría que viene de lo Alto. Para recibirlas sólo les bastará pedirlas. Así lo asegura la Sagrada Escritura: “Y si alguno de vosotros tiene falta de sabiduría, pídale a Dios, el cual da a todos abundante mente ... y le será dada” ({{Santiago 1:5}}).",
+                    x: "Felices los padres que siendo adultos pueden “hacerse niños”, para entender a sus hijos, descubrir sus puntos de vista y animarlos a expresar sus sentimientos. En tal caso podrán ser excelentes maestros del arte de vivir y contarán con la aprobación de Dios. Con todo, muchas veces sentirán la necesidad de la ayuda divina y de la sabiduría que viene de lo Alto. Para recibirlas sólo les bastará pedirlas. Así lo asegura la Sagrada Escritura: <b>“Y si alguno de vosotros tiene falta de sabiduría, pídale a Dios, el cual da a todos abundante mente ... y le será dada”</b> ({{Santiago 1:5}}).",
                 },
                 { t: "sec", x: "3. El hogar de José y María" },
                 {
                     t: "txt",
-                    x: 'Del hogar de José y la bienaventurada Virgen María podemos obtener una lección objetiva. Los padres de Jesús eran pobres y dependían de su trabajo diario para su sostén. Esto hizo que Jesús conociera la pobreza, la abnegación y las privaciones, lo cual redundó en salvaguardia para él. En su vida laboriosa no había momentos ociosos que invitasen a a perder el tiempo. No había horas vacías que prepararan el camino para compañias corruptas. En esta generación encontramos que los padres han descuidado peligrosamente educar a sus hijos en lo que es útil. A menudo la abundancia económica unida a la ociosidad, es la causa que lleva al vicio y a la delincuencia a un gran sector de la juventud moderna. Esto mismo motivó la ruina de la tristemente célebre ciudad de Sodoma, cuyo nombre ha servido para caracterizar una lamentable desviación humana. De ella dice la Biblia: "He aquí que esta fue la maldad de Sodoma... soberbia, hartura de pan, y abundancia de ociosidad...” ({{Ezequiel 16:49}}).',
+                    x: 'Del hogar de José y la bienaventurada Virgen María podemos obtener una lección objetiva. Los padres de Jesús eran pobres y dependían de su trabajo diario para su sostén. Esto hizo que Jesús conociera la pobreza, la abnegación y las privaciones, lo cual redundó en salvaguardia para él. En su vida laboriosa no había momentos ociosos que invitasen a a perder el tiempo. No había horas vacías que prepararan el camino para compañias corruptas. En esta generación encontramos que los padres han descuidado peligrosamente educar a sus hijos en lo que es útil. <b>A menudo la abundancia económica unida a la ociosidad, es la causa que lleva al vicio y a la delincuencia a un gran sector de la juventud moderna.</b> Esto mismo motivó la ruina de la tristemente célebre ciudad de Sodoma, cuyo nombre ha servido para caracterizar una lamentable desviación humana. De ella dice la Biblia: "He aquí que esta fue la maldad de Sodoma... soberbia, hartura de pan, y abundancia de ociosidad...” ({{Ezequiel 16:49}}).',
                 },
                 {
                     t: "txt",
@@ -1088,7 +1088,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "4.1 La vocacion" },
                 {
                     t: "txt",
-                    x: "Al conversar amigablemente con sus hijos, los padres deben intercambiar ideas y planes con ellos acerca del futuro. “¿Qué seré yo en la vida?”, tal la pregunta clave. En estas charlas se debe lograr que los hijos se pongan un ideal tan alto como sea posible. La vocación o carrera de la vida debe elegirse entre aquellas actividades por las cuales el joven o la señorita sienten una inclinación natural. Es peligroso que los padres elijan la carrera del hijo. Debido a este proceder abundan los profesionales, obreros y empleados fracasados. Despertar un ideal y planear junto con el hijo la manera de alcanzarlo, es una experiencia emocionante para todo padre.",
+                    x: "Al conversar amigablemente con sus hijos, los padres deben intercambiar ideas y planes con ellos acerca del futuro. “¿Qué seré yo en la vida?”, tal la pregunta clave. En estas charlas se debe lograr que los hijos se pongan un ideal tan alto como sea posible. La vocación o carrera de la vida debe elegirse entre aquellas actividades por las cuales el joven o la señorita sienten una inclinación natural. <b>Es peligroso que los padres elijan la carrera del hijo.</b> Debido a este proceder abundan los profesionales, obreros y empleados fracasados. Despertar un ideal y planear junto con el hijo la manera de alcanzarlo, es una experiencia emocionante para todo padre.",
                 },
                 { t: "sec", x: "4.2 El noviazgo" },
                 {
@@ -1166,7 +1166,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: 'Quizá en el fondo, ninguno de los esposos sea culpable. Probablemente él contrajo compromisos financieros por su cuenta, sin el conocimiento de su esposa, y otro tanto hizo ella. ¡Cuán importante es la administración adecuada del dinero! Es necesario que ambos esposos planeen los gastos y se pregunten: ¿Cuánto podemos gastar en alimentación, ropa, alquiler, viajes, salud, etc.? A medida que las cifras se van colocando en cada rubro, una sensación de realidad y responsabilidad se apodera de ambos. Se ha puesto orden en el caos. El torrente amenazador ha sido controlado y canalizado para estimular la gozosa cooperación de ambos cónyuges. Nuestro Señor se refirió a esta buena práctica de planear los gastos con estas palabras: "¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla?” ({{Lucas 14:28}}).',
+                    x: 'Quizá en el fondo, ninguno de los esposos sea culpable. Probablemente él contrajo compromisos financieros por su cuenta, sin el conocimiento de su esposa, y otro tanto hizo ella. ¡Cuán importante es la administración adecuada del dinero! <b>Es necesario que ambos esposos planeen los gastos y se pregunten: ¿Cuánto podemos gastar en alimentación, ropa, alquiler, viajes, salud, etc.?</b> A medida que las cifras se van colocando en cada rubro, una sensación de realidad y responsabilidad se apodera de ambos. Se ha puesto orden en el caos. El torrente amenazador ha sido controlado y canalizado para estimular la gozosa cooperación de ambos cónyuges. Nuestro Señor se refirió a esta buena práctica de planear los gastos con estas palabras: "¿Quién de vosotros, queriendo edificar una torre, no se sienta primero y calcula los gastos, a ver si tiene lo que necesita para acabarla?” ({{Lucas 14:28}}).',
                 },
                 {t:"sec",x: "2.2 El Tiempo"},
                 {
@@ -1175,11 +1175,11 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "En la administración del tiempo en el hogar se cometen a menudo dos errores. El primero de ellos es la falta de control. Los hijos gastan el tiempo como ly quieren, ya sea durmiendo, jugando, o paseando con amigos, etc. Nada está mal. No hay horarios para las comidas, el baño, o para ir a la cama.",
+                    x: "<b>En la administración del tiempo en el hogar se cometen a menudo dos errores. El primero de ellos es la falta de control. Los hijos gastan el tiempo como ly quieren, ya sea durmiendo, jugando, o paseando con amigos, etc.</b> Nada está mal. No hay horarios para las comidas, el baño, o para ir a la cama.",
                 },
                 {
                     t: "txt",
-                    x: "El otro no menos pernicioso es el excesivo control. Una orden sigue a la otra; una tarea agrega a la otra su carga de rutina. Pareciera como si un rato de esparcimiento estuviera fuera de lugar. En esto también los esposos debieran detenerse y planear con equilibrio las actividades de la familia. Un programa equilibrado incluirá estudio, trabajo, esparcimiento, cultivo espiritual, horas para comer y dormir, etc. También es necesario planear cuidadosamente las vacaciones.",
+                    x: "El otro no menos pernicioso es el excesivo control. Una orden sigue a la otra; una tarea agrega a la otra su carga de rutina. Pareciera como si un rato de esparcimiento estuviera fuera de lugar. En esto también los esposos debieran detenerse y planear con equilibrio las actividades de la familia. <b>Un programa equilibrado incluirá estudio, trabajo, esparcimiento, cultivo espiritual, horas para comer y dormir, etc.</b> También es necesario planear cuidadosamente las vacaciones.",
                 },
                 {
                     t: "txt",
@@ -1192,7 +1192,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El más alto honor concedido por Dios a la mujer es el privilegio de ser madre. Pobre o rica, ilustrada o ignorante, es capaz de heroísmos increíbles y hasta de dar su vida por los hijos.",
+                    x: "<b>El más alto honor concedido por Dios a la mujer es el privilegio de ser madre.</b> Pobre o rica, ilustrada o ignorante, es capaz de heroísmos increíbles y hasta de dar su vida por los hijos.",
                 },
                 {
                     t: "txt",
@@ -1235,11 +1235,11 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: 'La autoridad del padre no emana tanto de sus prerrogativas, sino de la fuerza que le otorga el ascendiente de una conducta ejemplar. Así podrá infundir seguridad y confianza en los suyos. Será un piloto en la tormenta, un amigo y compañero en la bonanza. En la familia del célebre compositor ruso Nicolás R. Korsakov se tenía este lema para un padre: "El padre debe ser un soberano para el hijo hasta los 10 años; un padre hasta los 20; un amigo hasta la muerte”.',
+                    x: '<b>La autoridad del padre no emana tanto de sus prerrogativas, sino de la fuerza que le otorga el ascendiente de una conducta ejemplar.</b> Así podrá infundir seguridad y confianza en los suyos. Será un piloto en la tormenta, un amigo y compañero en la bonanza. En la familia del célebre compositor ruso Nicolás R. Korsakov se tenía este lema para un padre: "El padre debe ser un soberano para el hijo hasta los 10 años; un padre hasta los 20; un amigo hasta la muerte”.',
                 },
                 {
                     t: "txt",
-                    x: "La principal tarea del padre no es mandar, sino conducir, guiar y orientar a su familia. Si el niño ama y respeta a su padre, éste también desarrollará en el hijo el amor a la justicia y el respeto por la autoridad constituida. De esta manera, cumplirá su deber para con la sociedad y recibirá la bendición divina. Y cuando un padre revela su afecto abnegado hacia su hijo, no hace más que ilustrar el amor infinito del Padre Celestial. “Dichosos los padres cuya ternura, justicia y longanimidad interpreten para niño, el amor, la justicia y la paciencia de Dios”",
+                    x: "La principal tarea del padre no es mandar, sino conducir, guiar y orientar a su familia. Si el niño ama y respeta a su padre, éste también desarrollará en el hijo el amor a la justicia y el respeto por la autoridad constituida. De esta manera, cumplirá su deber para con la sociedad y recibirá la bendición divina. Y cuando un padre revela su afecto abnegado hacia su hijo, no hace más que ilustrar el amor infinito del Padre Celestial. <b>“Dichosos los padres cuya ternura, justicia y longanimidad interpreten para niño, el amor, la justicia y la paciencia de Dios”</b>",
                 },
                 { t: "txt", x: "(El Hogar y la Salud, pág. 29)." },
                 {
@@ -1313,18 +1313,18 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Con su botella predilecta, el padre había provocado la muerte de su propia hija y de su novio. ¡Cuántas botellas semejantes a ésa, conservadas inocentemente en la casa, están siendo causa de ruina para un incontable número de hogares! El alcohol está ensangrentando nuestras carreteras, llevando miseria a familias enteras, provocando problemas sociales y estropeando la salud y la felicidad de sus consumidores. Aun utilizadas en “dosis moderadas”, las bebidas embriagantes constituyen una amenaza permanente contra el bienestar del individuo y de los hogares.",
+                    x: "Con su botella predilecta, el padre había provocado la muerte de su propia hija y de su novio. ¡Cuántas botellas semejantes a ésa, conservadas inocentemente en la casa, están siendo causa de ruina para un incontable número de hogares! <b>El alcohol está ensangrentando nuestras carreteras, llevando miseria a familias enteras, provocando problemas sociales y estropeando la salud y la felicidad de sus consumidores.</b> Aun utilizadas en “dosis moderadas”, las bebidas embriagantes constituyen una amenaza permanente contra el bienestar del individuo y de los hogares.",
                 },
                 { t: "sec", x: "1.2 Enemigo N° 2" },
                 { t: "txt", x: "Otro enemigo mp le salud es el tabaco. ¿Sabía usted que las dos principales causas de muerte en nuestros paises son las enfermedades cardiovasculares, el cáncer? Y además, ¿sabía que estos dos males guardan una estrecha relación con el consumo de tabaco? Esto significa que quien se abstiene de fumar conserva mejor su salud y prolonga su vida. En efecto, según la información estadística sobre la materia, una persona que fuma durante tres décadas de 30 a 35 cigarrillos por día acorta su vida en un promedio de 11 años, además de haber afectado su salud durante esas tres décadas. R",
                 },
                 {
                     t: "txt",
-                    x: "La nicotina contenida en el tabaco es un veneno casi tan fuerte como el cianuro, tanto que si se destilara la que hay en sólo tres cigarrillos, se obtendría una dosis letal para el organismo humano. Además, la nicotina es el alcaloide responsable del enviciamiento del fumador, del cual es tan dificil liberarse. Por otro lado, por el efecto vasoconstrictor que tiene, la nicotina enferma el sistema cardiovascular, recarga el trabajo del corazón y favorece el paro cardíaco.",
+                    x: "La nicotina contenida en el tabaco es un veneno casi tan fuerte como el cianuro, tanto que si se destilara la que hay en sólo tres cigarrillos, se obtendría una dosis letal para el organismo humano. <b>Además, la nicotina es el alcaloide responsable del enviciamiento del fumador</b>, del cual es tan dificil liberarse. Por otro lado, por el efecto vasoconstrictor que tiene, la nicotina enferma el sistema cardiovascular, recarga el trabajo del corazón y favorece el paro cardíaco.",
                 },
                 {
                     t: "txt",
-                    x: "Pero el tabaco no sólo contiene nicotina. También contiene el alquitrán que congestiona los pulmones del fumador, y que tantas veces produce el temible cáncer pulmonar. Y como si no bastaran la nicotina y el alquitrán, el tabaco trae consigo el monstruoso séquito de treinta venenos más.",
+                    x: "Pero el tabaco no sólo contiene nicotina. También contiene el alquitrán que congestiona los pulmones del fumador, y que tantas veces produce el temible cáncer pulmonar. <b>Y como si no bastaran la nicotina y el alquitrán, el tabaco trae consigo el monstruoso séquito de treinta venenos más.</b>",
                 },
                 {
                     t: "txt",
@@ -1333,7 +1333,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "1.3 Enemigo N° 3" },
                 {
                     t: "txt",
-                    x: "Otro enemigo que no podemos pasar por alto, son las drogas. La drogadicción constituye un dramático azote para muchos países. Está destruyendo hogares enteros, especialmente la vida de jóvenes que se inutilizan a sí mismos, cuando podrían disfrutar de buena salud h física, moral y mental. Cuánto deberían cuidar los padres las amistades ,.>, AS de sus hijos y el modo en que ¿35 a usan su tiempo libre, porque es entre las malas compañías y en los momentos de ocio , cuando el adolescente cs puede verse arrastrado hacia el vicio y la corrupción de las buenas costumbres.",
+                    x: "Otro enemigo que no podemos pasar por alto, son las drogas. La drogadicción constituye un dramático azote para muchos países. Está destruyendo hogares enteros, especialmente la vida de jóvenes que se inutilizan a sí mismos, cuando podrían disfrutar de buena salud h física, moral y mental. <b>Cuánto deberían cuidar los padres las amistades ,.>, AS de sus hijos y el modo en que ¿35 a usan su tiempo libre, porque es entre las malas compañías y en los momentos de ocio , cuando el adolescente cs puede verse arrastrado hacia el vicio y la corrupción de las buenas costumbres.</b>",
                 },
                 {
                     t: "txt",
@@ -1341,7 +1341,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Sí, nuestro cuerpo es morada del Espiritu divino; es santo; es propiedad de Dios. No podemos maltratarlo sin apenar al Creador. Cada vez que nuestro organismo recibe en su seno sustancias tóxicas, queda afectada nuestra relación con Dios, a la vez que enferma nuestra salud física y espiritual.",
+                    x: "Sí, nuestro cuerpo es morada del Espiritu divino; es santo; es propiedad de Dios. No podemos maltratarlo sin apenar al Creador. <b>Cada vez que nuestro organismo recibe en su seno sustancias tóxicas, queda afectada nuestra relación con Dios, a la vez que enferma nuestra salud física y espiritual.</b>",
                 },
                 { t: "sec", x: "2. Hábitos del buen vivir" },
                 {
@@ -1358,7 +1358,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "<b>c. Control sobre la mente.</b> Entre los hábitos del buen vivir, el modo de pensar es de capital importancia. En realidad, somos lo que pensamos. Si deseamos tener un hogar feliz, padres e hijos debemos tener pensamientos de esta naturaleza: optimistas, alegres, positivos. Es imposible labrar un hogar dichoso mientras abriguemos pensamientos tristes y negativos. Por otra parte, conviene recordar que la mente influye sobre el cuerpo. El espíritu alegre favorece la salud. En cambio, el espiritu amargado y el corazón angustiado alteran el buen funcionamiento del organismo.",
+                    x: "<b>c. Control sobre la mente.</b> Entre los hábitos del buen vivir, el modo de pensar es de capital importancia. En realidad, somos lo que pensamos. Si deseamos tener un hogar feliz, padres e hijos debemos tener pensamientos de esta naturaleza: optimistas, alegres, positivos. Es imposible labrar un hogar dichoso mientras abriguemos pensamientos tristes y negativos. Por otra parte, conviene recordar que la mente influye sobre el cuerpo. <b>El espíritu alegre favorece la salud.</b> En cambio, el espiritu amargado y el corazón angustiado alteran el buen funcionamiento del organismo.",
                 },
                 { t: "sec", x: "3. La Salud Espiritual" },
                 { t: "sec", x: "3.1 Qué yemos y leemos" },
@@ -1369,7 +1369,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "3.2 Qué amistades tenemos" },
                 {
                     t: "txt",
-                    x: "Y lo dicho acerca de libros, revistas y espectáculos indebidos, se aplica también a las compañías malsanas de las cuales se hacen los hijos, e incluso los padres. Muchos hijos dan su primer paso descendente por causa de un mal amigo. Y muchos esposos caen en infidelidad matrimonial porque no han sabido mantener su lugar con matrimonios amigos o con allegados del sexo opuesto. Que las amistades sean puras, edificantes y respetuosas; de lo contrario, mejor no tenerlas. Tal el principio más seguro en el cultivo de las amistades que tengan los hijos y los padres.",
+                    x: "Y lo dicho acerca de libros, revistas y espectáculos indebidos, se aplica también a las compañías malsanas de las cuales se hacen los hijos, e incluso los padres. Muchos hijos dan su primer paso descendente por causa de un mal amigo. Y muchos esposos caen en infidelidad matrimonial porque no han sabido mantener su lugar con matrimonios amigos o con allegados del sexo opuesto. <b>Que las amistades sean puras, edificantes y respetuosas; de lo contrario, mejor no tenerlas.</b> Tal el principio más seguro en el cultivo de las amistades que tengan los hijos y los padres.",
                 },
                 { t: "sec", x: "3.3 Cuidado del alma" },
                 {
@@ -1378,7 +1378,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: '¿No es parte de la responsabilidad paterna velar por la salud espiritual de la familia? Porque, ¿cuánto vale un cuerpo sano con un alma enferma? Ya lo dijo Jesús: "¿Cuánto le aprovecha al hombre si ganare todo el mundo, y perdiere su alma?" ({{Mateo 16:26}}). La salud y la alegría del hogar sólo se consiguen cuando padres e hijos buscan por igual la dirección del Altísimo.',
+                    x: '¿No es parte de la responsabilidad paterna velar por la salud espiritual de la familia? Porque, ¿cuánto vale un cuerpo sano con un alma enferma? Ya lo dijo Jesús: <b>"¿Cuánto le aprovecha al hombre si ganare todo el mundo, y perdiere su alma?"</b> ({{Mateo 16:26}}). <b>La salud y la alegría del hogar sólo se consiguen cuando padres e hijos buscan por igual la dirección del Altísimo.</b>',
                 },
                 {
                     t: "txt",
@@ -1488,14 +1488,14 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "Si la fe cristiana se cultivara en todos los hogares, no existiría rebeldía filial, ni delincuencia juvenil, ni afición a las drogas, ni prostitución, ni ninguno de los males característicos de nuestros días.",
                 },
-                { t: "sec", x: "1. Las Maravillas de la Fe"}
+                { t: "sec", x: "1. Las Maravillas de la Fe"},
                 { 
                     t: "txt", 
                     x: "En casi todos los casos, inicia ante el altar, cuando los cónyuges solicitan la bendición divina sobre su nueva vida. Pero es muy común advertir que poco después de esa hora sobreviene un olvido de Dios, y en el hogar recién formado se descuidan los valores espirituales y la fe en Dios comienza a agonizar." 
-                }                
+                },                
                 {
                     t: "txt",
-                    x: "La planta de la felicidad no puede alcanzar su máximo desarrollo en un hogar donde no exista el terreno propicio de la fe. Pero, ¿qué es la fe? Olvidemos definiciones teológicas, y digamos que la fe en Dios es confianza en él y la seguridad de que para todos los problemas de la vida podemos acudir a él y encontrar oportuno socorro. De ahí que en los hogares donde se cultiva esta clase de fe no existen el temor, la ansiedad o la desesperación. Siempre reinan la paz, la alegría y la convicción de que el mismo Dios que se buscó ante el altar sigue bendiciendo a toda la familia.",
+                    x: "La planta de la felicidad no puede alcanzar su máximo desarrollo en un hogar donde no exista el terreno propicio de la fe. Pero, ¿qué es la fe? <b>Olvidemos definiciones teológicas, y digamos que la fe en Dios es confianza en él y la seguridad de que para todos los problemas de la vida podemos acudir a él y encontrar oportuno socorro.</b> De ahí que en los hogares donde se cultiva esta clase de fe no existen el temor, la ansiedad o la desesperación. Siempre reinan la paz, la alegría y la convicción de que el mismo Dios que se buscó ante el altar sigue bendiciendo a toda la familia.",
                 },
                 {
                     t: "txt",
@@ -1507,9 +1507,9 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: 'La fe genuina, entonces, es más que una actitud mental por la que se aceptan principios y doctrinas. Es un poder que vitaliza el corazón, ennoblece el carácter de padres e hijos, y llena de felicidad a toda la familia. Por eso Jesús exhortó: "Tened fe en Dios” ({{Marcos 11:22}}).'
+                    x: '<b>La fe genuina</b>, entonces, es más que una actitud mental por la que se aceptan principios y doctrinas. <b>Es un poder que vitaliza el corazón, ennoblece el carácter de padres e hijos, y llena de felicidad a toda la familia.</b> Por eso Jesús exhortó: "Tened fe en Dios” ({{Marcos 11:22}}).'
                 },
-                { t: "sec", x: "2. El Diálogo de la Fe"}
+                { t: "sec", x: "2. El Diálogo de la Fe"},
                 {
                     t: "txt",
                     x: "Varios turistas extranjeros habían llegado al pie de los Alpes, con el deseo de conseguir unos ejemplares raros de flores que sólo crecían en la cumbre de dichos montes. Los forasteros estaban dispuestos a pagar una buena suma de dinero a quien pudiera recoger esas flores. Después de buscar intensamente, encontraron en una aldea vecina a un muchacho que se ofreció para escalar la montaña. Al día siguiente, el tierno muchacho regresaba de la cumbre con un gran manojo de aquellas flores tan codiciadas. Los turistas no pudieron menos que preguntarle cómo se había animado a subir tan alto, a correr ese riesgo. “¿No has tenido miedo?” volvieron a preguntarle. Y el muchacho con aire de valor y confianza, contestó: “No, miedo no, en casa somos pobres, y yo necesitaba ganar este dinero. Además, yo sabía que mi mamá estaría orando por mi”.",
@@ -1520,7 +1520,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: 'Orar es simplemente dialogar con Dios, e como lo dijera una reconocida aurora, “es el acto de abrir nuestro corazón a Dios como a un amigo”. rod Es la expresión espontánea de nuestras necesidades ante el omnipotente Ayudador, quien siempre está dispuesto a darnos lo que sea para nuestro bien. “Pedid, y se os dará”, declara Jesucristo, y añade: "¿Qué hombre hay de vosotros, que si su hijo le pide pan, le dará una piedra? pide un pescado, le dará una serpiente? Pues si vosotros, siendo malos, sabéis dar buenas dádivas a vuestros hijos, ¿cuánto más vuestro Padre que está en los cielos dará buenas cosas a los que le pidan?” ¿Podríamos pedir una promesa mejor que ésta?',
+                    x: '<b>Orar es simplemente dialogar con Dios, e como lo dijera una reconocida aurora, “es el acto de abrir nuestro corazón a Dios como a un amigo”.</b> Es la expresión espontánea de nuestras necesidades ante el omnipotente Ayudador, quien siempre está dispuesto a darnos lo que sea para nuestro bien. “Pedid, y se os dará”, declara Jesucristo, y añade: "¿Qué hombre hay de vosotros, que si su hijo le pide pan, le dará una piedra? pide un pescado, le dará una serpiente? Pues si vosotros, siendo malos, sabéis dar buenas dádivas a vuestros hijos, ¿cuánto más vuestro Padre que está en los cielos dará buenas cosas a los que le pidan?” ¿Podríamos pedir una promesa mejor que ésta?',
                 },
                 {
                     t: "txt",
@@ -1529,7 +1529,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "3. El libro de todos los Hogares" },
                 {
                     t: "txt",
-                    x: "La fe y la oración confieren belleza a la vida del hogar. Invitan a Dios a ser una realidad presente en el seno de la familia. Tal como lo decimos en el título de esta lección, constituyen “el factor supremo de la dicha familiar”. Pero para que estos dos pilares de la vida espiritual tengan real validez, deben apoyarse en el fundamento de la verdad divina, en la Revelación escrita del Creador, es decir, las Sagradas Escrituras. Es en sus páginas donde se encuentra el alimento que nutre y mantiene lozana la fe. Y es también en ese libro excepcional, la Biblia, donde el hombre se descubre a sí mismo, porque a manera de espejo le va mostrando cómo es —con sus errores y defectos— a la vez que le da vigor para transformar su corazón.",
+                    x: "La fe y la oración confieren belleza a la vida del hogar. Invitan a Dios a ser una realidad presente en el seno de la familia. Tal como lo decimos en el título de esta lección, constituyen “el factor supremo de la dicha familiar”. Pero para que estos dos pilares de la vida espiritual tengan real validez, deben apoyarse en el fundamento de la verdad divina, en <b>la Revelación escrita del Creador, es decir, las Sagradas Escrituras.</b> Es en sus páginas donde se encuentra el alimento que nutre y mantiene lozana la fe. Y es también en ese libro excepcional, la Biblia, donde el hombre se descubre a sí mismo, porque a manera de espejo le va mostrando cómo es —con sus errores y defectos— a la vez que le da vigor para transformar su corazón.",
                 },
                 {
                     t: "txt",
@@ -1545,7 +1545,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "La Biblia que transformó a ese hombre y a ese hogar, puede igualmente transformar la vida de todo aquel que se someta dócilmente a sus enseñanzas de amor y verdad. Entre dos esposos enemistados puede proporcionar amor y armonía; entre los hijos siembra fortaleza moral y amor hacia sus d padres. Con razón dijo Gabriela Mistral: “La Biblia es para mí el LIBRO de libros. No comprendo cómo alguien puede vivir sin ella, sin que empobrezca, ni cómo uno puede ser fuerte sin esa sustancia, ni dulce sin esa miel”.",
+                    x: "La Biblia que transformó a ese hombre y a ese hogar, puede igualmente transformar la vida de todo aquel que se someta dócilmente a sus enseñanzas de amor y verdad. <b>Entre dos esposos enemistados puede proporcionar amor y armonía; entre los hijos siembra fortaleza moral y amor hacia sus d padres.</b> Con razón dijo Gabriela Mistral: “La Biblia es para mí el LIBRO de libros. No comprendo cómo alguien puede vivir sin ella, sin que empobrezca, ni cómo uno puede ser fuerte sin esa sustancia, ni dulce sin esa miel”.",
                 },
                 {
                     t: "txt",
@@ -1554,7 +1554,7 @@ window.CURSOS["hogar-feliz"] = {
                 { t: "sec", x: "4. Un hogar modelo" },
                 {
                     t: "txt",
-                    x: "El cultivo de la vida espiritual es el mejor don que podamos ofrecer a nuestros hijos. Un hogar donde se conviva amistosamente con Dios redundará en feliz convivencia familiar. En un hogar tal, los padres serán amigos de sus hijos y reinará un clima de permanente comprensión.",
+                    x: "<b>El cultivo de la vida espiritual es el mejor don que podamos ofrecer a nuestros hijos. Un hogar donde se conviva amistosamente con Dios redundará en feliz convivencia familiar.</b> En un hogar tal, los padres serán amigos de sus hijos y reinará un clima de permanente comprensión.",
                 },
                 {
                     t: "txt",
@@ -1608,41 +1608,33 @@ window.CURSOS["hogar-feliz"] = {
             items: [
                 {
                     t: "txt",
-                    x: "/ 'on esta lección llegamos al fin de nuestro curso.",
-                },
-                {
-                    t: "txt",
-                    x: "En los temas ya tratados hemos expuesto los elementos básicos para la formación de un hogar feliz. Nuestra intención fue brindar un material práctico y provechoso para toda la familia —tanto padres como hijos— incluyendo a quienes aún no han formado su propio hogar.",
+                    x: "Con esta lección llegamos al fin de nuestro curso. En los temas ya tratados hemos expuesto los elementos básicos para la formación de un hogar feliz. Nuestra intención fue brindar un material práctico y provechoso para toda la familia —tanto padres como hijos— incluyendo a quienes aún no han formado su propio hogar.",
                 },
                 {
                     t: "txt",
                     x: "Hemos señalado la posesión de un hogar feliz como la meta máxima que puedan alcanzar los miembros de una familia. Sin embargo, ¿puede una persona alcanzar felicidad plena, por más que posea un hogar bien establecido? ¿No existe acaso en el hombre normal un deseo de una dicha mayor y perdurable? ¡Sí, todos la tenemos! Continuamente soñamos con un mundo mejor, con una vida más grata, sin dolor, ni chascos, ni maldad. Si alguna vez se produjera tal clase de vida, entonces sí todos los hogares gozarían de una alegría sin limite.",
                 },
-                { t: "txt", x: "1. ANS" },
+                { t: "sec", x: "1. Ansias del Hogar" },
                 {
                     t: "txt",
                     x: "En cumplimiento de sus deberes profesionales, un joven padre debió realizar su primer viaje al extranjero, donde permaneció por espacio de un mes. Al cabo de ese tiempo el deseo de regresar al hogar era irresistible. Soñaba con el momento dichoso de volver a ver a su esposa y a sus hijos, especialmente a la hijita nacida en los días de su ausencia. Por fin llegó el día. Unas pocas horas de vuelo, y en el aeropuerto se encontraría con su querida familia. Las formalidades de rigor parecían interminables: certificado de vacuna, policía, aduana. ¿Cómo estarían sus amados? Sobre todo, ¿cómo sería la nena? Por fin llegó el anhelado momento de la reunión. ¡Abrazos, besos, emociones! ¡Qué sensación más dichosa: estar todos nuevamente en casa, mientras el papá sostenía en sus brazos a su hermosa hijita recién nacida!",
                 },
                 {
                     t: "txt",
-                    x: "Como este buen padre ansiaba llegar a su hogar, existe en el corazón humano el intimo anhelo de llegar a un destino feliz, a lo que podríamos llamar el hogar imperecedero, o el reino eterno que Dios ha prometido a sus hijos. Y tan arraigado está este sentimiento universal, que de millones de corazones brota cada día la expresión del Padre Nuestro: “Venga tu reino”. Es decir, el cristiano",
+                    x: "Como este buen padre ansiaba llegar a su hogar, existe en el corazón humano el intimo anhelo de llegar a un destino feliz, a lo que podríamos llamar el hogar imperecedero, o el reino eterno que Dios ha prometido a sus hijos. Y tan arraigado está este sentimiento universal, que de millones de corazones brota cada día la expresión del Padre Nuestro: “Venga tu reino”. Es decir, el cristiano no sólo cree en el futuro establecimiento de un hogar perfecto e inmarcesible sino que también ruega al Altísimo que lo establezca en breve.",
                 },
                 {
                     t: "txt",
-                    x: "no sólo cree en el futuro establecimiento de un hogar perfecto e inmarcesible sino que también ruega al Altísimo que lo establezca en breve.",
+                    x: "<b>Cada vez que observamos la maldad de nuestro tiempo; cada vez que el vicio, la corrupción y el egoismo hacen naufragar la felicidad humana, vuelve a agitarse en el alma ese noble anhelo de vivir una vida mejor en un mundo mejor.</b>",
                 },
-                {
-                    t: "txt",
-                    x: "Cada vez que observamos la maldad de nuestro tiempo; cada vez que el vicio, la corrupción y el egoismo hacen naufragar la felicidad humana, vuelve a agitarse en el alma ese noble anhelo de vivir una vida mejor en un mundo mejor.",
-                },
-                { t: "sec", x: "Una casa en rebelión" },
+                { t: "sec", x: "2. Una casa en rebelión" },
                 {
                     t: "txt",
                     x: "En las páginas bíblicas del Génesis leemos que en un principio Dios creó perfecto al hombre. Lo hizo a su divina imagen y semejanza. No había en él nada de objetable. Junto a Eva, Adán disfrutaba de dicha plena en el hogar que el Creador les había dado. Allí todo era armonía y perfección, y mientras ambos siguieran las instrucciones del Hacedor, retendrian su condición de pureza y felicidad.",
                 },
                 {
                     t: "txt",
-                    x: "Pero el hombre, que había sido creado con libre albedrío, con capacidad para elegir y decidir por si mismo, desgraciadamente escogió el mal camino. Desobedeció las indicaciones precisas de soportar las inexorables consecuencias de su caída. Y hasta hoy, tantos siglos más tarde, el hombre continúa incurriendo en rebelión contra el Creador. Todos, por las tendencias heredadas y la influencia del ambiente circundante, seguimos repitiendo —-en mayor o menor grado— la desobediencia de la primera pareja humana.",
+                    x: "<b>Pero el hombre, que había sido creado con libre albedrío, con capacidad para elegir y decidir por si mismo, desgraciadamente escogió el mal camino.</b> Desobedeció las indicaciones precisas de soportar las inexorables consecuencias de su caída. Y hasta hoy, tantos siglos más tarde, el hombre continúa incurriendo en rebelión contra el Creador. Todos, por las tendencias heredadas y la influencia del ambiente circundante, seguimos repitiendo —-en mayor o menor grado— la desobediencia de la primera pareja humana.",
                 },
                 {
                     t: "txt",
@@ -1650,17 +1642,12 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Nuestro mundo se ha convertido en una extraña combinación de hospital, cárcel, campo de batalla y cementerio. La belleza y perfección originales de nuestro planeta han dado paso a tanta bajeza y perversión, que hoy no sabemos cómo remediar este cáncer moral que nos aflige. Y a todo este cuadro descorazonador se suma la indeleble rúbrica de la muerte, como el fin ineludible del hombre. Ante esta realidad, aun los mejores hogares ven empañada su felicidad si no poseen la esperanza de que finalmente el mal desaparecerá y el bien nuevamente reinará en la tierra.",
+                    x: "<b>Nuestro mundo se ha convertido en una extraña combinación de hospital, cárcel, campo de batalla y cementerio.</b> La belleza y perfección originales de nuestro planeta han dado paso a tanta bajeza y perversión, que hoy no sabemos cómo remediar este cáncer moral que nos aflige. Y a todo este cuadro descorazonador se suma la indeleble rúbrica de la muerte, como el fin ineludible del hombre. Ante esta realidad, aun los mejores hogares ven empañada su felicidad si no poseen la esperanza de que finalmente el mal desaparecerá y el bien nuevamente reinará en la tierra.",
                 },
-                { t: "sec", x: "Cia" },
-                { t: "sec", x: "Emia esp juiza" },
+                { t: "sec", x: "3. La Suprema Esperanza" },
                 {
                     t: "txt",
-                    x: "No hay razón para desmayar. La maldad humana y sus consecuencias están llamadas a desaparecer. Una dorada esperanza se cierne sobre la tierra.",
-                },
-                {
-                    t: "txt",
-                    x: "El propio Creador, dolorido con el actual orden de cosas, nos promete “cielos nuevos y tierra nueva, en los cuales mora la justicia” ({{2 Pedro 3:13}}).",
+                    x: "No hay razón para desmayar. La maldad humana y sus consecuencias están llamadas a desaparecer. <b>Una dorada esperanza se cierne sobre la tierra. El propio Creador, dolorido con el actual orden de cosas, nos promete “cielos nuevos y tierra nueva, en los cuales mora la justicia”</b> ({{2 Pedro 3:13}}).",
                 },
                 {
                     t: "txt",
@@ -1672,48 +1659,28 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Pero si su vida nos asombra, su muerte nos conmueve sobremanera.",
+                    x: "Pero si su vida nos asombra, su muerte nos conmueve sobremanera. Y esen esa hora culminante de su crucifixión cuando revela su infinita medida de amor y de sacrificio en nuestro favor. La muerte que nosotros mereciamos a causa de nuestras maldades, la sufrió voluntariamente él. Sólo su amor divino hacia nosotros puede explicar tal demostración de renunciamiento. Por eso todavía la cruz permanece como simbolo indiscutido del amor insondable de Dios.",
                 },
-                { t: "lbl", x: "Y esen esa hora culminante" },
+                { t: "sec", x: "4. Vislumbres del Hogar perenne" },
                 {
                     t: "txt",
-                    x: "de su crucifixión cuando revela su infinita medida de amor y de sacrificio en nuestro favor. La muerte que nosotros mereciamos a causa de nuestras maldades, la sufrió voluntariamente él.",
+                    x: "Poco antes de que Jesús ascendiera de regreso a su trono celestial, declaró: “No se turbe vuestro corazón; creéis en Dios, creed también en mí. En la casa de mi Padre muchas moradas hay; si así no fuera, yo os lo hubiera dicho; voy, pues, a preparar lugar para vosotros. Y si me fuere y os aparejare lugar, vendré otra vez, y os tomaré a mí mismo, para que donde yo estoy, vosotros también estéis” ({{Juan 14:1-3}})." 
                 },
-                {
-                    t: "txt",
-                    x: "Sólo su amor divino hacia nosotros puede explicar tal demostración de renunciamiento. Por eso todavía la cruz permanece como simbolo indiscutido del amor insondable de Dios.",
-                },
-                { t: "list", x: "", li: ["VISLUMBRES DEL"] },
-                { t: "sec", x: "Hogar pereénte" },
-                { t: "txt", x: "ds DMA Ss!" },
-                {
-                    t: "txt",
-                    x: "Poco antes de que Jesús ascendiera de regreso a su trono celestial, declaró: “No se turbe vuestro corazón; creéis en Dios, creed también en mí. En la casa de mi Padre muchas moradas hay; si así no fuera, yo os lo hubiera dicho; voy, pues, a preparar lugar para vosotros. Y si me fuere y os aparejare lugar, vendré otra vez, y os tomaré a mí mismo, para que donde yo estoy, vosotros también estéis”",
-                },
-                { t: "txt", x: "({{Juan 14:1-3}})." },
                 {
                     t: "txt",
                     x: "Con estas palabras, unidas a las muchas otras expresadas por él mismo, Jesús revela su firme propósito de prepararnos “moradas” y un “lugar” en su reino. Y añade que regresará a la tierra para llevarnos con él (si somos fieles y justos), a fin de que podamos habitar en sus mansiones de gloria. Entonces realizaremos el viaje espacial más espectacular de la historia, y “así —como dice Pablo— estaremos siempre con el Señor” ({{1 Tesalonicenses 4:17}}).",
                 },
                 {
                     t: "txt",
-                    x: "Frente a semejante perspectiva, surge naturalmente la pregunta:",
-                },
-                {
-                    t: "open",
-                    x: "¿Cuándo ocurrirá esto y cuándo regresará Jesús?",
+                    x: "Frente a semejante perspectiva, surge naturalmente la pregunta:\n¿Cuándo ocurrirá esto y cuándo regresará Jesús?\nEsta es exactamente la pregunta que una vez le formularon los discípulos al Maestro. Y su respuesta la encontramos registrada en el capítulo 24 de Mateo y en otros pasajes de los Evangelios. Alli Jesús habla de las “señales” anunciadoras de su segunda venida a la tierra, “con poder y gran gloria”. Es decir, de los hechos que ocurrirían inmediatamente antes de su-retorno. Y lo asombroso es que dichas “señales” se están cumpliendo enmuestros propios dias, delante de nuestros ojos. Exactamente como-el Maestro lo había predicho.",
                 },
                 {
                     t: "txt",
-                    x: "Esta es exactamente la pregunta que una vez le formularon los discípulos al Maestro. Y su respuesta la encontramos registrada en el capítulo 24 de Mateo y en otros pasajes de los Evangelios. Alli Jesús habla de las “señales” anunciadoras de su segunda venida a la tierra, “con poder y gran gloria”. Es decir, de los hechos que ocurrirían inmediatamente antes de su-retorno. Y lo asombroso es que dichas “señales” se están cumpliendo enmuestros propios dias, delante de nuestros ojos. Exactamente como-el Maestro lo había predicho.",
+                    x: 'Esto nos indica\n1) que la promesa del regreso es verdadera, y \n2) que estamos apenas a un paso del día feliz cuando la promesa se cumplirá.\nEchemos una mirada al mundo en sus aspectos moral, social, político, religioso y económico, La crisis que observemos nos dirá en lenguaje elocuente que "un poquito, y el que ha de venir vendrá, y no tardará” ({{Hebreos 10:37}}).',
                 },
                 {
                     t: "txt",
-                    x: 'Esto nos indica 1) que la promesa del regreso es verdadera, y 2) que estamos apenas a un paso del día feliz cuando la promesa se cumplirá. Echemos una mirada al mundo en sus aspectos moral, social, político, religioso y económico, La crisis que observemos nos dirá en lenguaje elocuente que "un poquito, y el que ha de venir vendrá, y no tardará” ({{Hebreos 10:37}}).',
-                },
-                {
-                    t: "txt",
-                    x: "Sí, estamos cerca del hogar imperecedero. Lo creamos o lo dudemos, el Señor volverá. Y cuando entremos en ese hogar, descubriremos que allí todo es perfecto. Las bellezas serán tantas y tan sublimes que pensando en ellas una vez el apóstol Pablo declaró: Cosas que ojo no vio, ni oído oyó, ni han subido en corazón de hombre, son las que Dios ha preparado para los que le aman” ({{1 Corintios 2:9}}). Allí no sólo desaparecerán la angustia, la enfermedad y la muerte, sino que los redimidos volverán a reunirse con sus seres amados separados por la muerte, para vivir unidos por siempre jamás. Padres, madres, hermanos, hermanas e hijos, volverán a estar juntos en medio de una felicidad inextinguible.",
+                    x: "Sí, estamos cerca del hogar imperecedero. Lo creamos o lo dudemos, el Señor volverá. Y cuando entremos en ese hogar, descubriremos que allí todo es perfecto. Las bellezas serán tantas y tan sublimes que pensando en ellas una vez el apóstol Pablo declaró: <b>”Cosas que ojo no vio, ni oído oyó, ni han subido en corazón de hombre, son las que Dios ha preparado para los que le aman”</b> ({{1 Corintios 2:9}}).\nAllí no sólo desaparecerán la angustia, la enfermedad y la muerte, sino que los redimidos volverán a reunirse con sus seres amados separados por la muerte, para vivir unidos por siempre jamás. Padres, madres, hermanos, hermanas e hijos, volverán a estar juntos en medio de una felicidad inextinguible.",
                 },
                 {
                     t: "txt",
@@ -1721,73 +1688,78 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "open",
-                    x: "Y en las dilatadas praderas de la tierra nueva no habrá desierto, ni animales feroces, ni plagas, ni espinas, ni hojas secas que hablen de muerte. Un jardín eternamente florido y una mansión de gloria nos esperan en breve. ¿Quién podrá despreciar un obsequio de tal magnitud?",
+                    x: "<b>Y en las dilatadas praderas de la tierra nueva no habrá desierto, ni animales feroces, ni plagas, ni espinas, ni hojas secas que hablen de muerte.</b> Un jardín eternamente florido y una mansión de gloria nos esperan en breve. ¿Quién podrá despreciar un obsequio de tal magnitud?",
                 },
-                { t: "sec", x: "¿Estamos preparados?" },
+                { t: "sec", x: "5. ¿Estamos preparados?" },
                 {
                     t: "txt",
                     x: 'Nuestro hogar aquí en la tierra no es más que el aula donde aprendemos a preparamos para el otro hogar: el imperecedero, el celestial. La vida, la muerte, la resurrección y la pronta venida del Salvador nos aseguran la herencia de dicho hogar, si confiamos en Dios y le obedecemos. De ahí que Pedro nos.aconseja: "Oh amados, estando en espera de estas cosas, procurad con diligenciaser hallados por él sin mancha e irreprensibles, en paz” ({{2 Pedro 3:14}}).',
                 },
+                {t: "sec", x: "6. ¿Hacia dónde va mi Hogar?"},
                 {
-                    t: "open",
+                    t: "q",
+                    n: 1,
                     x: "¿Existe entre los miembros de mi familia el deseo de morar en el hogar imperecedero?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 2,
                     x: "¿Valoro lo que Dios hizo y sigue haciendo para asegurarnos dicho hogar?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 3,
                     x: "¿Inculco en mis hijos el amor y la obediencia a Dios, como la mejor manera de prepararse para el hogar celestial?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 4,
                     x: "¿Reconozco que Jesús volverá pronto a la tierra? ¿Se prepara mi familia para la llegada de ese día?",
                 },
                 {
-                    t: "open",
+                    t: "q",
+                    n: 5,
                     x: "¿Vivo “sin mancha e irreprensible” delante de Dios y de los hombres? ¿Qué puedo esperar de este mundo si no me preparo para el mundo mejor que Dios prometió?",
                 },
                 {
+                    t: "txt",
+                    x: "Cuando llegue la hora final de la historia humana y se abran las puertas del hogar perenne, se cumplirán estas palabras:",
+                },
+                {
+                    t: "txt",
+                    x: "“El gran conflicto ha terminado. Ya no hay más pecado ni pecadores. Todo el universo está purificado. La misma pulsación de gozo y armonía late en toda la creación. De Aquel que todo lo creó manan vida, luz y contentamiento por toda la extensión del espacio infinito. Desde el átomo más imperceptible hasta el mundo más vasto, todas las cosas animadas e inanimadas, declaran en su belleza sin mácula y en júbilo perfecto, que Dios es amor” (E. G. White, C.S. pág. 737).",
+                },
+                {
                     t: "lbl",
-                    x: "Cuando llegue la hora final de la historia humana",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "txt",
-                    x: "y se abran las puertas del hogar perenne, se cumplirán estas palabras:",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "Cada vez que observamos la maldad de nuestro ___, cada vez que y el ___, la ___ y el ___ hacen naufragar la felicidad humana, vuelve a agitarse en el alma ese noble anhelo de ___ una vida mejor en un ___ mejor.",
                 },
                 {
-                    t: "txt",
-                    x: "“El gran conflicto ha terminado. Ya no hay más pecado ni pecadores. Todo el universo está purificado. La misma pulsación de gozo y armonía late en toda la creación. De Aquel que todo lo creó manan vida, luz y contentamiento por toda la extensión del espacio infinito.",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "“Cosas que ___ no ___, ni ___ oyó, ni han subido en el ___ del hombre, son las que ___ ha preparado para los que le ___.“ ({{1 Corintios 2:9}})",
                 },
                 {
-                    t: "txt",
-                    x: "Desde el átomo más imperceptible hasta el mundo más vasto, todas las cosas animadas e inanimadas, declaran en su belleza sin mácula y en júbilo perfecto, que Dios es amor” (E. G. White, C.S. pág. 737).",
-                },
-                { t: "txt", x: "¿Prueba > escrita" },
-                {
-                    t: "open",
-                    x: "Cada vez que observamos la maldad de <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 3,
+                    x: "Complete la siguiente frase:",
+                    blank: "En las dilatadas praderas de la tierra nueva no habrá ___ ni ___ feroces, ni ___, ni ___, ni hojas secas que hablen de muerte.",
                 },
                 {
-                    t: "txt",
-                    x: "nuestro , cada vez que y el hacen naufragar la felicidad humana, vuelve a agitarse en el alma ese noble anhelo de una vida mejor en un mejor. b. “Cosas que no ¿hi oyó, ni han subido en el del hombre, son las que ha preparado para los que le c. En las dilatadas praderas de la tierra nueva no habrá ni feroces, ni ni , ni hojas secas que hablen de muerte.",
-                },
-                {
-                    t: "txt",
-                    x: "Si la declaración es verdadera, escriba Y; y sies falsa, escriba F.",
-                },
-                {
-                    t: "open",
-                    x: "El hombre creado con capacidad de elegir y decidir por sí mismo, escogió desgraciadamente el mal camino. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "Por el pecado nuestro mundo se convirtió en una combinación de hospital, cárcel, campo de batalla y cementerio. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: 'Dios nos promete "cielos nuevos y tierra nueva, en los cuales mora la justicia”. <i>(escriba las palabras que faltan)</i>',
+                    t: "vf",
+                    n: 4,
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    li: [
+                        "El hombre creado con capacidad de elegir y decidir por sí mismo, escogió desgraciadamente el mal camino.",
+                        "Por el pecado nuestro mundo se convirtió en una combinación de hospital, cárcel, campo de batalla y cementerio.",
+                        'Dios nos promete "cielos nuevos y tierra nueva, en los cuales mora la justicia”.',
+                    ],
                 },
             ],
             actividades: [
