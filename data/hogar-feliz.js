@@ -1,12 +1,12 @@
 window.CURSOS = window.CURSOS || {};
 window.CURSOS["hogar-feliz"] = {
     id: "hogar-feliz",
-    titulo: "Tenga un Hogar Feliz",
+    titulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
     lecciones: [
         {
             n: 1,
             titulo: "La formación del hogar",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p001.webp",
             portadaArte: true,
             items: [
@@ -160,7 +160,7 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 2,
             titulo: "La belleza del matrimonio",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p003.webp",
             portadaArte: true,
             items: [
@@ -374,7 +374,7 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 3,
             titulo: "Y fueron felices",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p005.webp",
             portadaArte: true,
             items: [
@@ -586,7 +586,7 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 4,
             titulo: "Hacia una dicha sin sombras",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p007.webp",
             portadaArte: true,
             items: [
@@ -769,7 +769,7 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 5,
             titulo: "La belleza de vivir en familia",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p009.webp",
             portadaArte: true,
             items: [
@@ -979,20 +979,15 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 6,
             titulo: "La escuela del hogar",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p011.webp",
             portadaArte: true,
             items: [
-                { t: "sec", x: "Su familia lo merece" },
                 {
                     t: "txt",
-                    x: "Ya: qué ladra el perro? ¿Cómo es la casita del",
+                    x: "¿Por qué ladra el perro? ¿Cómo es la casita del grillo cantor? ¿Quién estiró el pescuezo de la jirafa? Tales son algunas de las preguntas infantiles que al darles repuesta transforman a todo hogar en una escuela. Y no pocas veces los improvisados maestros y los padres se ven en apuros para contestar otras preguntas, como las siguientes: “¿Qué hace el viento cuando no corre?” “¿Por qué una rosa es blanca y la otra roja?” A medida que los hijos crecen, las preguntas se hacen más complejas, y el hogar se transforma en una escuela formativa donde los padres actúan como maestros y consejeros, tal como lo veremos en la presente lección.",
                 },
-                {
-                    t: "txt",
-                    x: "2 grillo cantor? ¿Quién estiró el pescuezo de la jirafa? Tales son algunas de las preguntas infantiles que al darles repuesta transforman a todo hogar en una escuela. Y no pocas veces los improvisados maestros y los padres se ven en apuros para contestar otras preguntas, como las siguientes: “¿Qué hace el viento cuando no corre?” “¿Por qué una rosa es blanca y la otra roja?” A medida que los hijos crecen, las preguntas se hacen más complejas, y el hogar se transforma en una escuela formativa donde los padres actúan como maestros y consejeros, tal como lo veremos en la presente lección.",
-                },
-                { t: "sec", x: "El papel educativo y formativo del hogar" },
+                { t: "sec", x: "1. El papel educativo y formativo del hogar" },
                 {
                     t: "txt",
                     x: "El hogar no suplanta a la escuela, así como tampoco ésta puede reemplazar al hogar. Ambos deben colaborar estrechamente para una educación integral. En las aulas de las escuelas y los colegios se le impartirán al niño mayormente conocimientos en forma sistemática. En el hogar recibirá de sus padres un modelo para aplicar esos conocimientos en la vida. La escuela instruye; el hogar forma y educa desarrollando hábitos correctos.",
@@ -1003,17 +998,18 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Dichosos los hijos cuyos padres se dan cuenta cabal de que ellos son los maestros de la primera y más fundamental de todas las escuelas: el hogar.",
+                    x: "Dichosos los hijos cuyos padres se dan cuenta cabal de que ellos son los maestros de la primera y más fundamental de todas las escuelas: el hogar. La Biblia ya señalaba esta función paterna con las siguientes palabras: “Instruye al niño en su camino, y aun cuando fuere viejo no se apartará de él” ({{Proverbios 22:6}})." 
                 },
+                { t:"sec", x: "1.1 ¿Cuándo Comenzar?"},
                 {
                     t: "txt",
-                    x: "La Biblia ya señalaba esta función paterna con las siguientes palabras: “Instruye al niño en su camino, y aun cuando fuere viejo no se",
+                    x: "Cierta vez una joven madre concurrió con su hijito a consultar a un pedagogo.\n—Deseo saber —dijo la señora- ¿Cuándo debo iniciar la educación de Carlitos?\n—¿Qué edad tiene su niño, Sra. Gutiérrez? —preguntó el profesional\n—Cinco años —repuso la madre.\nEl pedagogo hizo una pequeña cuenta y repuso:\n—Calculo que la educación de Carlitos debió haber empezado hace 20 años.\n—¿Cómo? No entiendo —dijo extrañada la madre.\n-Si señora, la educación de su hijo debió haber empezado muchos años atrás con la preparación suya, para ser la primera maestra de Carlitos.",
                 },
                 {
                     t: "txt",
                     x: "¡Cuánta verdad contiene esta declaración del pedagogo! Desde las primeras horas de vida, el niño empieza a adquirir hábitos y costumbres que afectarán toda su vida en forma negativa o positiva. Y para ese momento transcendente ya la madre y el padre deben estar preparados para enseñar en esa escuela sin igual.",
                 },
-                { t: "sec", x: "¿Qué enseñar?" },
+                { t: "sec", x: "1.2 ¿Qué enseñar?" },
                 {
                     t: "txt",
                     x: "El hogar es la escuela donde se enseña el arte de vivir, que abarca toda la vida. Y por tratarse de un arte tan esencial, nos referiremos a él, aunque tocando sólo algunos aspectos prácticos. En la próxima lección trataremos algo más acerca del tema.",
@@ -1024,53 +1020,27 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "El orden, que abarcará desde cómo guardar sus juguetes, libros, etc., hasta la forma de usar su ropa y peinar su cabello.",
+                    x: "El <b>orden</b>, que abarcará desde cómo guardar sus juguetes, libros, etc., hasta la forma de usar su ropa y peinar su cabello.",
                 },
                 {
                     t: "txt",
-                    x: "Higiene y limpieza, acerca de lo cual depende todo comentario.",
+                    x: "<b>Higiene y limpieza</b>, acerca de lo cual depende todo comentario.",
                 },
                 {
                     t: "txt",
-                    x: "Sentimientos humanitarios, ya sea cultivando una planta o cuidando un animalito doméstico, o compartiendo los juguetes o la merienda con el compañero.",
+                    x: "<b>Sentimientos humanitarios</b>, ya sea cultivando una planta o cuidando un animalito doméstico, o compartiendo los juguetes o la merienda con el compañero.",
                 },
                 {
                     t: "txt",
-                    x: "Manejo del dinero, con la finalidad de desarrollar en los hijos el sentido de responsabilidad y administración, es bueno que ellos reciban una compensación monetaria por algún trabajito bien realizado.",
+                    x: "<b>Manejo del dinero</b>, con la finalidad de desarrollar en los hijos el sentido de responsabilidad y administración, es bueno que ellos reciban una compensación monetaria por algún trabajito bien realizado. De esa manera comprenderán que el dinero se obtiene mediante un esfuerzo definido, en el que se debe dar lo mejor de sí. Luego, debe animárselos a formular un plan de gastos y ahorro. Esto les permitirá llevar sus cuentas, les dará nociones de cómo orientar las compras, etc.",
                 },
                 {
                     t: "txt",
-                    x: "De esa manera comprenderán que el dinero se obtiene mediante un esfuerzo definido, en el que se debe dar lo mejor de sí. Luego, debe animárselos a",
+                    x: "<b>Arte culinario</b>, la madre y el padre que enseñan a sus hijos el valor de los alimentos y la forma de presentar un menú sabroso y equilibrado, les harán un gran legado para el futuro. Así mismo, el cultivo de un hobby o la enseñanza de un oficio les proporcionará un pasatiempo provechoso y los alejará de las influencias dañinas de la calle",
                 },
                 {
                     t: "txt",
-                    x: 'Neboy ¡a ua super pepjen6i euajd ua sorg uos ueJjuensuea es Jaínu eun Á aelquuoy un epuop Jeboy ja ua sy "pepa1dos e] ep ouIs/u UOZEJOS ja se Jeboy 13',
-                },
-                { t: "sec", x: "Curso bíblico de" },
-                { t: "txt", x: "apartará de él” ({{Proverbios 22:6}})." },
-                {
-                    t: "txt",
-                    x: "formular un plan de gastos y ahorro. Esto les o LA A REESE ZA ¡CUÁNDO COMENZAR? permitirá llevar sus cuentas, les dará nociones de Derechos reservados 2016 ¿ y cómo orientar las compras, etc.",
-                },
-                {
-                    t: "txt",
-                    x: "hz Cierta vez una joven madre concurrió con su Arte culinario, la madre y el padre que enseñan y hijito a consultar a un pedagogo. a sus hijos el valor de los alimentos y la forma de 4) —Deseo saber —dijo la señora- ¿Cuándo debo presentar un menú sabroso y equilibrado, les harán o iniciar la educación de Carlitos? un gran legado para el futuro. Así mismo, el cultivo pr —¿Qué edad tiene su niño, Sra. Gutiérrez? de un hobby o la enseñanza de un oficio les OQ —preguntó el profesional. proporcionará un pasatiempo",
-                },
-                {
-                    t: "txt",
-                    x: "El pedagogo hizo una pequeña cuenta y repuso: influencias dañinas de la —Calculo que la educación de Carlitos debió 5 /Programas 0, 2 calle.",
-                },
-                {
-                    t: "txt",
-                    x: 'haber empezado hace 20 años. fadialos me La fe, también es una de —¿Cómo? No entiendo —dijo extrañada la madre. La vos de e a "<= las grandes lecciones que',
-                },
-                {
-                    t: "txt",
-                    x: "-Si señora, la educación de su hijo debió haber ==: 1 deben impartirse en el hogar, empezado muchos años atrás con la preparación -— pues enriquece la vida con el suya, para ser la primera maestra de Carlitos. optimismo y la confianza.",
-                },
-                {
-                    t: "txt",
-                    x: "Cinco años —repuso la madre. 446 Mug provechoso y los alejará de las",
+                    x: "<b>La fe</b>, también es una de las grandes lecciones que deben impartirse en el hogar, pues enriquece la vida con el optimismo y la confianza.",
                 },
                 {
                     t: "txt",
@@ -1087,11 +1057,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "txt",
-                    x: "Los hijos deben saber y sentir que se los ama.",
-                },
-                {
-                    t: "txt",
-                    x: "De este modo entenderán que toda exigencia es para su bien y para el bien del hogar. El padre que no corrige los malos hábitos de su hijo por no verlo sufrir, está practicando un amor mal entendido, y permitiendo que se desarrollen males que lo harán sufrir de veras en el futuro.",
+                    x: "Los hijos deben saber y sentir que se los ama. De este modo entenderán que toda exigencia es para su bien y para el bien del hogar. El padre que no corrige los malos hábitos de su hijo por no verlo sufrir, está practicando un amor mal entendido, y permitiendo que se desarrollen males que lo harán sufrir de veras en el futuro.",
                 },
                 {
                     t: "txt",
@@ -1101,16 +1067,11 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: 'Pero al cumplir esta delicada misión, no olviden que el hijo es una persona y que debe ser tratado como tal. Un niño no es un objeto, y su trato debe merecer toda consideración. Muchas veces "los niños oyen hablar a los mayores abiertamente de ellos, ventilar sus defectos, divertirse de su sinceridad o manifestar sorpresa por ella. Sienten que a veces se rien de ellos, y otras veces los pasan por alto. Los regañan cuando no tienen la menor noción de haber hecho algo malo, y los instan a que actúen delante de otras personas, sin ningún motivo que ellos puedan comprender. Con un programa tal, creen vivir en un mundo aparte del de los mayores, y su sentimiento subconsciente es que los adultos son seres diferentes de ellos, de los que conviene aprovecharse y mantenerse en guardia” (¿Basta el Amor?, pág. 31).',
                 },
-                { t: "lbl", x: "Felices los padres que siendo adultos pueden" },
                 {
                     t: "txt",
-                    x: "“hacerse niños”, para entender a sus hijos, descubrir sus puntos de vista y animarlos a expresar sus sentimientos. En tal caso podrán ser excelentes maestros del arte de vivir y contarán con la aprobación de Dios. Con todo, muchas veces sentirán la necesidad de la ayuda divina y de la sabiduría que viene de lo Alto. Para recibirlas sólo les bastará pedirlas. Así lo asegura la Sagrada Escritura:",
+                    x: "Felices los padres que siendo adultos pueden “hacerse niños”, para entender a sus hijos, descubrir sus puntos de vista y animarlos a expresar sus sentimientos. En tal caso podrán ser excelentes maestros del arte de vivir y contarán con la aprobación de Dios. Con todo, muchas veces sentirán la necesidad de la ayuda divina y de la sabiduría que viene de lo Alto. Para recibirlas sólo les bastará pedirlas. Así lo asegura la Sagrada Escritura: “Y si alguno de vosotros tiene falta de sabiduría, pídale a Dios, el cual da a todos abundante mente ... y le será dada” ({{Santiago 1:5}}).",
                 },
-                {
-                    t: "txt",
-                    x: "“Y si alguno de vosotros tiene falta de sabiduría, pídale a Dios, el cual da a todos abundante mente ... y le será dada” ({{Santiago 1:5}}).",
-                },
-                { t: "sec", x: "El hogar de josé y maría" },
+                { t: "sec", x: "3. El hogar de José y María" },
                 {
                     t: "txt",
                     x: 'Del hogar de José y la bienaventurada Virgen María podemos obtener una lección objetiva. Los padres de Jesús eran pobres y dependían de su trabajo diario para su sostén. Esto hizo que Jesús conociera la pobreza, la abnegación y las privaciones, lo cual redundó en salvaguardia para él. En su vida laboriosa no había momentos ociosos que invitasen a a perder el tiempo. No había horas vacías que prepararan el camino para compañias corruptas. En esta generación encontramos que los padres han descuidado peligrosamente educar a sus hijos en lo que es útil. A menudo la abundancia económica unida a la ociosidad, es la causa que lleva al vicio y a la delincuencia a un gran sector de la juventud moderna. Esto mismo motivó la ruina de la tristemente célebre ciudad de Sodoma, cuyo nombre ha servido para caracterizar una lamentable desviación humana. De ella dice la Biblia: "He aquí que esta fue la maldad de Sodoma... soberbia, hartura de pan, y abundancia de ociosidad...” ({{Ezequiel 16:49}}).',
@@ -1119,62 +1080,55 @@ window.CURSOS["hogar-feliz"] = {
                     t: "txt",
                     x: "El hábito del trabajo útil, cuyo ejemplo nos dejó Jesús, es un aliado poderoso de los padres para librar a sus hijos de los malos pasos.",
                 },
-                { t: "sec", x: "Los padres como consejeros" },
+                { t: "sec", x: "4. Los padres como consejeros" },
                 {
                     t: "txt",
                     x: "Una de las mayores satisfacciones de los padres es la de ser amigos y consejeros de sus hijos. Para eso, todo padre y madre debe ganar la confianza de sus hijos. Una buena forma de lograrlo es contestando sus preguntas por embarazosas que sean, y mostrando sumo interés por ellas. Si no se procede asi, los hijos perderán la confianza y buscarán consejos y orientación en la calle, donde a menudo los recibirán distorsionados y bajo los aspectos más negativos. Es muy vasta la gama de situaciones en la que los padres deben ser hábiles consejeros. Aquí trataremos sólo dos.",
                 },
-                { t: "sec", x: "La vocacion" },
+                { t: "sec", x: "4.1 La vocacion" },
                 {
                     t: "txt",
                     x: "Al conversar amigablemente con sus hijos, los padres deben intercambiar ideas y planes con ellos acerca del futuro. “¿Qué seré yo en la vida?”, tal la pregunta clave. En estas charlas se debe lograr que los hijos se pongan un ideal tan alto como sea posible. La vocación o carrera de la vida debe elegirse entre aquellas actividades por las cuales el joven o la señorita sienten una inclinación natural. Es peligroso que los padres elijan la carrera del hijo. Debido a este proceder abundan los profesionales, obreros y empleados fracasados. Despertar un ideal y planear junto con el hijo la manera de alcanzarlo, es una experiencia emocionante para todo padre.",
                 },
-                { t: "sec", x: "El noviazgo" },
+                { t: "sec", x: "4.2 El noviazgo" },
                 {
                     t: "txt",
                     x: "Una vez elegida la manera en que servirá a la sociedad, ya sea en carreras profesionales, técnicas, u oficios comunes, la siguiente pregunta del hijo será: “¿Con quién me casaré?” Siendo que a veces es difícil razonar con un enamorado, esta situación pone a prueba toda la capacidad de diálogo de un padre o de una madre, pero si se ha ganado la confianza del hijo desde sus tiernos años, la tarea se verá facilitada. ¡Dichosos los hijos que ante tan dificil elección pueden escuchar buenos consejos de padres comprensivos y respetuosos! ¡Felices también los padres que pueden ayudar a sus hijos en este paso tan importante de la vida!",
                 },
-                { t: "lbl", x: "Prueba A" },
                 {
-                    t: "open",
-                    x: "“Instruye al en su a y aun cuando fuere viejo, de él” ({{Proverbios 22:6}}) <i>(escriba las palabras que faltan)</i>",
+                    t: "lbl",
+                    x: "Conteste esta prueba escrita para reforzar lo leído.",
                 },
                 {
-                    t: "txt",
-                    x: "bh. “Y si alguno de vosotros tiene falta de , pídale a abundantemente...",
-                },
-                { t: "txt", x: "el cual da a y le será ({{Santiago 1:5}})." },
-                {
-                    t: "txt",
-                    x: "IL. Si la declaración es verdadera, escriba Y; y si es falsa, escriba F.",
+                    t: "q",
+                    n: 1,
+                    x: "Complete la siguiente frase:",
+                    blank: "“Instruye al ___ en su ___, y aun cuando fuere viejo, ___ de él” ({{Proverbios 22:6}})",
                 },
                 {
-                    t: "open",
-                    x: "Desde las primeras horas de vida el niño comienza a adquirir hábitos. <i>(escriba las palabras que faltan)</i>",
+                    t: "q",
+                    n: 2,
+                    x: "Complete la siguiente frase:",
+                    blank: "“Y si alguno de vosotros tiene falta de ___, pídale a ___ el cual da a ___ abundantemente... y le será ({{Santiago 1:5}}).",
                 },
                 {
-                    t: "txt",
-                    x: "b, El hogar es la escuela donde se enseña el arte de vivir, que abarca toda la vida.",
+                    t: "vf",
+                    n: 3,
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
+                    li: [
+                        "Desde las primeras horas de vida el niño comienza a adquirir hábitos.",
+                        "El hogar es la escuela donde se enseña el arte de vivir, que abarca toda la vida.",
+                        "El padre que no corrige los malos hábitos de sus hijos es porque tiene real amor por ellos.",
+                        "A menudo la abundancia económica unida a la ociosidad, lleva al vicio y la delincuencia a muchos jóvenes.",
+                        "Los padres deben elegir la profesión para sus hijos.",
+                    ],
                 },
                 {
-                    t: "open",
-                    x: "El padre que no corrige los malos hábitos de sus hijos es porque tiene real amor por ellos. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "A menudo la abundancia económica unida a la ociosidad, lleva al vicio y la delincuencia a muchos jóvenes. <i>(escriba las palabras que faltan)</i>",
-                },
-                {
-                    t: "open",
-                    x: "Los padres deben elegir la profesión para sus hijos. <i>(escriba las palabras que faltan)</i>",
-                },
-                { t: "lbl", x: "Man o. 1.11" },
-                {
-                    t: "txt",
+                    t: "lbl",
                     x: "Invite a sus amigos y famliares a estudiar este curso “Hogar Feliz”.",
                 },
                 {
-                    t: "txt",
+                    t: "lbl",
                     x: "Envíe una notita con el nombre y dirección de la persona que quiere inscribir. Será un placer atender su pedido.",
                 },
             ],
@@ -1187,15 +1141,10 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 7,
             titulo: "El equilibrio del hogar",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p013.webp",
             portadaArte: true,
             items: [
-                { t: "sec", x: "Curso bíblico de" },
-                {
-                    t: "lbl",
-                    x: "LA VOZ DE LA ESPERANZA Derechos reservados 2016",
-                },
                 {
                     t: "txt",
                     x: "Na lección anterior nos mostró al hogar como un aula bulliciosa, como un taller de aprendizaje, como una fragua que forja los espíritus, como un faro que orienta y encauza por buenos rumbos las energías de los hijos. En la presente haremos resaltar en forma más destacada, el sublime papel de los empresarios del hogar: los padres, ese hombre y esa mujer.",
@@ -1390,18 +1339,10 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 8,
             titulo: "Salud y alegría en el hogar",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p015.webp",
             portadaArte: true,
             items: [
-                { t: "open", x: "¿opeipn]sa 0/19q8u opepnAe ey 3/?" },
-                { t: "txt", x: "“mbe eysey cosino oJ3senu" },
-                { t: "txt", x: "“erluouosa e" },
-                { t: "sec", x: "Curso bíblico de" },
-                {
-                    t: "lbl",
-                    x: "LA VOZ DE LA ESPERANZA Derechos reservados 2016",
-                },
                 {
                     t: "txt",
                     x: "e todos los tesoros que poseemos los mortales, ninguno tiene mayor valor que la vida misma y la salud que de ella se deriva. Por eso cuando los padres y los hijos gozan de buena salud, pueden considerarse dichosos y poseedores de una gran fortuna. Pero cuando la enfermedad llama a la puerta del hogar, desgasta las energías y agota la economía de la familia, entonces la felicidad también se afecta.",
@@ -1593,12 +1534,10 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 9,
             titulo: "El factor supremo de la dicha familiar",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p017.webp",
             portadaArte: true,
             items: [
-                { t: "lbl", x: "TENGA Un" },
-                { t: "lbl", x: "Ho gar" },
                 {
                     t: "txt",
                     x: "0 ace algún tiempo una revista de la ciudad de Nueva York publicó el estudio hecho acerca de dos familias norteamericanas. Por un lado estaba el hogar de Maximiliano Jukes, hombre incrédulo casado con una joven tan irreligiosa como él. Hasta la fecha en que se completó el citado estudio, se observó que sus descendientes fueron 1,026, de los cuales 300 murieron muy pronto; 100 fueron encarcelados por diversos delitos; 109 se entregaron al vicio y a la inmoralidad; 102 se dieron a la bebida, toda esta familia costó al estado de Nueva York millones de dólares.",
@@ -1780,7 +1719,7 @@ window.CURSOS["hogar-feliz"] = {
                 },
                 {
                     t: "vf",
-                    x: "Marque V (verdadero) o F (falso)",
+                    x: "Verdadero o Falso.\nSi la declaración es verdadera, escriba V; si es falsa, escriba F.",
                     li: [
                         "La fe genuina es un poder que vitaliza el corazón, ennoblece el carácter de los padres e hijos, y llena de felicidad a toda la familia.",
                         "Orar es el acto de abrir nuestro corazón a Dios como un amigo.",
@@ -1799,18 +1738,10 @@ window.CURSOS["hogar-feliz"] = {
         {
             n: 10,
             titulo: "El hogar imperecedero",
-            subtitulo: "Tenga un Hogar Feliz",
+            subtitulo: "Tenga un Hogar Feliz\nSu Familia se lo merece",
             portada: "img/hogar-feliz/p019.webp",
             portadaArte: true,
             items: [
-                {
-                    t: "txt",
-                    x: "souleledald e sowsapuelde spuop ejenosa eun anb seu sa ou 211317 €, us ¿eboy 0.1I59NN",
-                },
-                { t: "txt", x: "642 X09 \"O'd ezuejsds3 e] 8p z0A e7" },
-                { t: "sec", x: "Curso bíblico de" },
-                { t: "txt", x: "OZ DE LA ESPERANZA Derechbs reservados 2016" },
-                { t: "lbl", x: ": Lección" },
                 {
                     t: "txt",
                     x: "/ 'on esta lección llegamos al fin de nuestro curso.",
